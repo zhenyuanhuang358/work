@@ -1,7 +1,49 @@
 {
- "trigger": "scan-2026-11-30-v2-production",
- "updated_at": "2026-11-30T14:47:08+00:00",
+ "trigger": "scan-2026-11-30-manual-midday",
+ "updated_at": "2026-11-30T16:51:05+00:00",
  "market": [
+  {
+   "time_utc": "2026-11-30T16:33+00:00",
+   "source": "CNBC",
+   "headline": "We're booking profits in an industrial stock hovering near record highs",
+   "summary": "This marks our third trim of the stock this month.",
+   "url": "https://www.cnbc.com/investingclub/2026/11/30/were-booking-profits-in-an-industrial-stock-hovering-near-record-highs-.html"
+  },
+  {
+   "time_utc": "2026-11-30T15:57+00:00",
+   "source": "CNBC",
+   "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+   "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
+   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+  },
+  {
+   "time_utc": "2026-11-30T15:41+00:00",
+   "source": "Reuters",
+   "headline": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+   "summary": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5"
+  },
+  {
+   "time_utc": "2026-11-30T15:32+00:00",
+   "source": "CNBC",
+   "headline": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+   "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+   "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+  },
+  {
+   "time_utc": "2026-11-30T15:05+00:00",
+   "source": "Reuters",
+   "headline": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe - Reuters",
+   "summary": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE1VRHEwU0s3NzQ3cDJSRTBiWGR0bDhhdDhpYkVDNTJNWWlPQW9OYXExWm5BdzNPN1M3WERsWFNqbGhIV1FGX29fOS1zNGJRcWhsNWpxQUdJV2Z5TGxCWFhCZFQ4MVM4RXVkanl3ZEZMeEwwV19yMnZtTHZJNFozSFBUS282eWZpbUNuOHVYa2NOYXoxZWFpM2M5SVFmaWFweXJSN182dEpnenYwc19yWFY0WHpseEdRanotd194WHM1SjYxckZB?oc=5"
+  },
+  {
+   "time_utc": "2026-11-30T15:00+00:00",
+   "source": "CNBC",
+   "headline": "The workplace benefits Gen Z values more than older generations—'Pretty soon, they're going to be the managers in the room'",
+   "summary": "Gen Zers make up 24% of the workforce, and they want their employers to provide free food and flexible hours.",
+   "url": "https://www.cnbc.com/make-it/2026/11/30/gen-z-workplace-benefits-free-food-flexibility-mentorship.html"
+  },
   {
    "time_utc": "2026-11-30T13:52+00:00",
    "source": "CNBC",
@@ -10,11 +52,18 @@
    "url": "https://www.cnbc.com/investingclub/2026/11/30/were-making-a-second-buy-in-our-other-chip-stock.html"
   },
   {
-   "time_utc": "2026-11-30T12:05+00:00",
+   "time_utc": "2026-11-30T13:23+00:00",
    "source": "Reuters",
-   "headline": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe - Reuters",
-   "summary": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe  Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE1VRHEwU0s3NzQ3cDJSRTBiWGR0bDhhdDhpYkVDNTJNWWlPQW9OYXExWm5BdzNPN1M3WERsWFNqbGhIV1FGX29fOS1zNGJRcWhsNWpxQUdJV2Z5TGxCWFhCZFQ4MVM4RXVkanl3ZEZMeEwwV19yMnZtTHZJNFozSFBUS282eWZpbUNuOHVYa2NOYXoxZWFpM2M5SVFmaWFweXJSN182dEpnenYwc19yWFY0WHpseEdRanotd194WHM1SjYxckZB?oc=5"
+   "headline": "Tehran plans daily power cuts as Iran faces energy shortages - Reuters",
+   "summary": "Tehran plans daily power cuts as Iran faces energy shortages  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDgwWk5vNzh2WFBPb3hTTjdsTkZkd3ZuYVctSjNzUXpfQmpYM3hsVGYybGFMZGMwbjltNGdiOUY1X2hBd2pvbnUzV0k3aEUtQkl3QkNoV0RVZHNxdGtyOU8wVThtUUZ4Q0NOd0N3UmgyVnlHNDFiTjM1MU9xbVhyS1owVTJTMC04TFdwdDRJSEZaQUJRMDBPTkgzWm9RSDRvYlAtNTlkTHF5Q2Vmb2c?oc=5"
+  },
+  {
+   "time_utc": "2026-11-30T11:43+00:00",
+   "source": "Reuters",
+   "headline": "India stocks roar back as foreign cash, earnings revive Nifty - Reuters",
+   "summary": "India stocks roar back as foreign cash, earnings revive Nifty  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUViSGJEVURvMm0xcEZNMWExOXlvYnV1a3hyNFJiSG1mUFp4Q1NhOEx3NTlGc2VPdm54TDBPNW5qdEVTTnIzLURRZHpLTFhNcGxxUXNzNG0yek96VU5Yc3U2NGJvNW5qWlpJRmgyTmZhUGZyRUFyRnZ0SUMzODJuLWpodDloTzYwNjQ2Q3I4YV8yb1dURndBTW5QMGNDVnJONExGTE9Od2k?oc=5"
   },
   {
    "time_utc": "2026-11-30T11:40+00:00",
@@ -108,6 +157,13 @@
    "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
   },
   {
+   "time_utc": "2026-11-29T15:46+00:00",
+   "source": "Reuters",
+   "headline": "Gunmen kill 11 coal miners in Pakistan's Balochistan - Reuters",
+   "summary": "Gunmen kill 11 coal miners in Pakistan's Balochistan  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTdJbjhDN0EyQmNWM2dfNHltQzFiLUZCSTdXcW9udnJKLTJ1LXZHbmRrR0xqVGp5ZGhXTkdaQ18yLXJTQk5Ld2hZaTdRUXZLVVk2MHp0VTlTMXFUUVJVLW1VeTJ3NktoYmFpM2k1U3Y1ZkxCMXVLUXJnSWtDelREZ3ZZTVZJMnFyT0g5V2NCVHNwZGlLTW9TWExHbWwxbXFYMnlVa05R?oc=5"
+  },
+  {
    "time_utc": "2026-11-29T14:35+00:00",
    "source": "Reuters",
    "headline": "Iran presses for border security as Iraqi security official visits Tehran - Reuters",
@@ -148,6 +204,13 @@
    "headline": "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
    "summary": "Iran's supreme leader orders intelligence ministry overhaul  Reuters",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5"
+  },
+  {
+   "time_utc": "2026-11-29T12:20+00:00",
+   "source": "Reuters",
+   "headline": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash - Reuters",
+   "summary": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEMzTmtSVlJMOWcxZmprS0pkei0xOUtBbE1nX2pUYXNWVlJCaXY2YlREaUJKLTFmck1qN1FhOTZoRWpkYk1KMHdEbkhmTnFwUFVwNFd0c3p1UGR4YzI0eW9rVzNGS3ZGNXRYUThtcG1leFc1LXIwajZrMWVWWkpFZmhGMUMxSVR4VnV5Ulh4VHB5aV9EdkZmQnlubmR4NzhvZUdJdXdFd2lSemNYbGc?oc=5"
   },
   {
    "time_utc": "2026-11-29T12:06+00:00",
@@ -223,63 +286,70 @@
  "tickers": {
   "INTC": [
    {
+    "time_utc": "2026-11-30T15:45+00:00",
+    "source": "Yahoo",
+    "headline": "Global Embedded Graphics Processing Unit (GPU) Module Market Report 2026 | NVIDIA, Intel, AMD and Advantech Accelerate Edge AI, Robotics and Rugged Modules Toward $6.56B by 2030",
+    "summary": "NVIDIA, Intel, AMD, Curtiss-Wright and Advantech are profiled, covering embedded GPU modules, rugged edge-AI boards, graphics acceleration and automation uses.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Embedded General Processing Units (GPU) Module Market Global Report 2026\" has been added to Resear",
+    "url": "https://finnhub.io/api/news?id=971be528f6ce4a4073a3c8ec45d02d54674c03d12c385bb4028194c32f079d1f"
+   },
+   {
+    "time_utc": "2026-11-30T15:44+00:00",
+    "source": "Yahoo",
+    "headline": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
+    "summary": "Profiles Google, Samsung, NVIDIA, Intel and Qualcomm, covering edge AI processors, IoT demand, product innovation, M&A, trends and regional activity.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Edge Artificial Intelligence (AI) Processor Market Global Report 2026\" has been added to ResearchAndMarkets.",
+    "url": "https://finnhub.io/api/news?id=cc3b6debe41a23a22a271fc2caa1c007dd4ce281e049851714839b832248d621"
+   },
+   {
+    "time_utc": "2026-11-30T15:43+00:00",
+    "source": "Yahoo",
+    "headline": "Global Hybrid Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 17.5% CAGR Through 2030 as NVIDIA, AMD, Intel, Apple and Arm Accelerate AI, Edge and Cloud Computing",
+    "summary": "Boost ROI via AI workload balancing, unified memory, low-power GPUs, edge acceleration, cloud virtualization, and CPU-GPU partnerships that reduce energy use and overhead.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Hybrid Graphics Processing Unit (GPU) Market Global Report 2026\" has been added to Res",
+    "url": "https://finnhub.io/api/news?id=ce678b069837fc184a33ef65fc6ceb2ea308f1f918e635fd0fc3aae0b241c4a7"
+   },
+   {
+    "time_utc": "2026-11-30T15:13+00:00",
+    "source": "Yahoo",
+    "headline": "SK hynix shares jump 7% as buybacks double and Ohio factory plan emerges",
+    "summary": "SK Hynix Inc (NASDAQ:SKHY) shares rose 7% to $128 after the company doubled its share buyback programme and announced plans for its first memory chip factory in the United States. The South Korean memory chipmaker increased its daily share buyback orders from 350,000 shares to 700,000 shares to...",
+    "url": "https://finnhub.io/api/news?id=efdc3ce77e09bedc1b3d627206c8027344a338aa5c90a76efb6951fd7604dc15"
+   },
+   {
+    "time_utc": "2026-11-30T15:00+00:00",
+    "source": "Yahoo",
+    "headline": "How Much Should Intel Stock's Friday Rise Count?",
+    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+    "url": "https://finnhub.io/api/news?id=05a5c60ce35879f296c3fed2d1470a8108a0be0aad9fe0ec4d763582dfa3312b"
+   },
+   {
+    "time_utc": "2026-11-30T14:57+00:00",
+    "source": "Yahoo",
+    "headline": "NVIDIA Is Down 28% in a Month Despite Cathie Wood’s 25% Return Forecast as Jensen Huang Heads to Congress: Is NVDA Stock a Buy or Sell Now?",
+    "summary": "Bullish forecasts keep pouring in, yet NVIDIA keeps sliding while AMD and Intel climb. With Jensen Huang facing two congressional appearances over a suspected spy, one analyst says peak fear could be the moment to pounce.",
+    "url": "https://finnhub.io/api/news?id=46731e357ac3cd3f0a935d45457efed313f6e156162abf40cc5d845d892fe9ff"
+   },
+   {
+    "time_utc": "2026-11-30T14:00+00:00",
+    "source": "Yahoo",
+    "headline": "HPE Introduces Mission-critical Systems With Analytics and Enhanced Data Protection",
+    "summary": "HOUSTON, November 30, 2026--HPE (NYSE: HPE) today announced three fault-tolerant systems, powered by Intel Xeon 6 processors, designed to help organizations modernize the mission-critical infrastructure supporting always-on operations. HPE Nonstop Compute T40 X6, T50 X6, and T90 X6 introduce new com",
+    "url": "https://finnhub.io/api/news?id=dd86db03f9ab59ac2a361894dfb4a8b73061fe6ade018614d3e959c43419b361"
+   },
+   {
     "time_utc": "2026-11-30T12:55+00:00",
     "source": "Yahoo",
     "headline": "5 Best Nancy Pelosi Stocks to Buy for 2027",
     "summary": "Nancy Pelosi’s family stock disclosures have become an investment genre of their own, and the performance record reinforces that. Quiver Quantitative’s model of the family’s disclosed common-stock holdings has returned 886.4% since May 16, 2014, compared with 281.1% for SPY, the S&P 500 ETF. That wo",
     "url": "https://finnhub.io/api/news?id=a2d4bc19db1a767dd0f99f781d5a888e4460afdf4649d4dd40b23d91aa49170d"
-   },
-   {
-    "time_utc": "2026-11-30T12:20+00:00",
-    "source": "Yahoo",
-    "headline": "SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report",
-    "summary": "SK Hynix reportedly plans to begin construction at Intel's delayed Ohio campus by the end of this year, according to South Korea’s Maeil Business Newspaper.",
-    "url": "https://finnhub.io/api/news?id=246e6dc4b1c6aa6dde83a3ece5597f42684f6d70ba7bb6cbffd9a4fb786abbc8"
-   },
-   {
-    "time_utc": "2026-11-30T12:15+00:00",
-    "source": "Yahoo",
-    "headline": "SanDisk’s 85.1% Flash Margins Trump Intel’s $1.9B Foundry Loss—For Now",
-    "summary": "Two chipmakers rode the same AI boom to opposite results on the same day. One sells the memory that stores the data, the other still bankrolls a foundry that bleeds cash. Which bet looks safer once NAND prices cool?",
-    "url": "https://finnhub.io/api/news?id=f4f8f16934494e27331891dd61c1b740dd4f9e67ee77b9294d189f8878c58375"
-   },
-   {
-    "time_utc": "2026-11-30T11:07+00:00",
-    "source": "Yahoo",
-    "headline": "Google Reportedly Picks Intel’s EMIB-T Packaging for Its 9th-Gen TPU. Good News for Intel’s Foundry",
-    "summary": "Key TakeawaysIntel shares rose 5. 4% on Friday after a Korean report said Alphabet’s Google plans to use Intel’s EMIB-T packaging starting with its ninth-generation TPU.",
-    "url": "https://finnhub.io/api/news?id=f87b5fb622dfb573d47088cee7c9118013b82fd5230f454c3365d461a43f17aa"
-   },
-   {
-    "time_utc": "2026-11-30T11:00+00:00",
-    "source": "Yahoo",
-    "headline": "Acorns CEO: You should get to decide where your tax dollars go",
-    "summary": "Acorns CEO Noah Kerner explains his bold new startup, Accountable, to Yahoo Finance Executive Editor Brian Sozzi, which shows Americans exactly what their tax dollars fund and eventually lets them direct where that money goes.",
-    "url": "https://finnhub.io/api/news?id=dbaeb2ed3f18e5dddd2e8620390cad0bb3d992a677b6e75b0263086258b1d62e"
-   },
-   {
-    "time_utc": "2026-11-30T10:30+00:00",
-    "source": "Yahoo",
-    "headline": "Quantum Computing Has a Manufacturing Problem. Inside Washington’s Push to Fix It.",
-    "summary": "Leaders from Infleqtion and IQM say moving from research prototypes to commercial scale is the quantum computing industry’s toughest test yet.",
-    "url": "https://finnhub.io/api/news?id=3166cbd5633962ee17d796b7b90c50b0d2199a6c8848d6f639bd579be088b9eb"
-   },
-   {
-    "time_utc": "2026-11-30T09:20+00:00",
-    "source": "Yahoo",
-    "headline": "Bull of the Day: Celestica (CLS)",
-    "summary": "How many tech companies do you know that are going to \"comp\" 90% top & bottom growth next year?",
-    "url": "https://finnhub.io/api/news?id=d1f00e2e5ef2b916a0329378c28dba98c60251fc8ba54651d81ec48960d6877e"
-   },
-   {
-    "time_utc": "2026-11-30T08:32+00:00",
-    "source": "Benzinga",
-    "headline": "Micron Stock Rises 4% as Chipmakers Rebound Ahead of Key December Earnings",
-    "summary": "Micron stock gained about 4% in Monday premarket trading as semiconductor shares rebounded from recent NVIDIA-led losses and export worries. See what Wall Street’s forecasts and Dec. 17 earnings mean for MU.",
-    "url": "https://finnhub.io/api/news?id=75572944dab90ced07d9c1bdb6b70663025e7f2b44d9eeb1870902108909b962"
    }
   ],
   "TLT": [
+   {
+    "time_utc": "2026-11-30T11:05+00:00",
+    "source": "SeekingAlpha",
+    "headline": "Time To Buy These Leading Stocks",
+    "summary": "Thanks to the price action on Wednesday and Friday, last week ended with leading and lagging stocks bouncing. The trading pattern of suggests that the market has put in a tradable low.",
+    "url": "https://finnhub.io/api/news?id=5bfc508c79fd287f79d8ca9c3769626d4402024882435c75e52cb48bfa228b67"
+   },
    {
     "time_utc": "2026-11-30T07:17+00:00",
     "source": "SeekingAlpha",
@@ -328,13 +398,6 @@
     "headline": "Energy Prices Cooled But Core Inflation Stayed Hot",
     "summary": "The Fedâs preferred inflation measure rose 3.8 percent from a year earlier. Core inflation and spending figures give us hints about the Fedâs next move.",
     "url": "https://finnhub.io/api/news?id=40cdf03b22fa4fd452afb851bbf3947b68651abd1ad0f090068f0a423dbaab88"
-   },
-   {
-    "time_utc": "2026-11-27T20:40+00:00",
-    "source": "SeekingAlpha",
-    "headline": "Two Measures Of Inflation: October 2026",
-    "summary": "Core PCE inflation reached 3.3% in October and core CPI inflation reached 2.6% in September.",
-    "url": "https://finnhub.io/api/news?id=7aab2b7ab390e4066950083be74b63bbacc418d7fb3e75024bf1f7aa4c26b523"
    }
   ],
   "RIOT": [],
@@ -509,6 +572,13 @@
   ],
   "USO": [
    {
+    "time_utc": "2026-11-30T07:59+00:00",
+    "source": "Benzinga",
+    "headline": "Iraq Considering Suspension Of OPEC Membership Amid Dispute With Saudi Arabia Over Capacity",
+    "summary": "– Reuters ",
+    "url": "https://finnhub.io/api/news?id=e07f3c231a58946d5fc2529f77c17b9c4331947c204e779b5852f29370fe3b34"
+   },
+   {
     "time_utc": "2026-11-30T06:58+00:00",
     "source": "Benzinga",
     "headline": "'Houthis say proposal sent to Oman for mediation with Saudis' - Al Jazeera",
@@ -523,6 +593,13 @@
     "url": "https://finnhub.io/api/news?id=f45a544c4d4d5723dabdcb074e7cf6de4faafba0179a3ebeac1cd31cef62aff0"
    },
    {
+    "time_utc": "2026-11-30T05:54+00:00",
+    "source": "Benzinga",
+    "headline": "Reported Earlier, 'Pakistan Deploys Troops to Saudi Arabia as Houthi Attacks Mount' - Bloomberg",
+    "summary": "https://www.bloomberg.com/news/articles/2026-11-30/pakistan-deploys-troops-to-saudi-arabia-as-houthi-attacks-mount",
+    "url": "https://finnhub.io/api/news?id=1200d6cf71f5c14d2f65e1123131c87334c8d74040c5e0bb3aa59bfc955c2d9b"
+   },
+   {
     "time_utc": "2026-11-30T03:56+00:00",
     "source": "SeekingAlpha",
     "headline": "Commodities: OPEC+ Delays Production Quota Decision",
@@ -530,39 +607,25 @@
     "url": "https://finnhub.io/api/news?id=ef63c54e5245cb48f6f4109393679cc1db5a0b33496786481d42e2da62ff328d"
    },
    {
+    "time_utc": "2026-11-30T02:14+00:00",
+    "source": "Benzinga",
+    "headline": "US Destroys Iranian Vessel Trying to Lay Mines in Strait of Hormuz, Bessent Slams ‘Worthless’ Rial — Crude Oil Prices Rise",
+    "summary": "CENTCOM says it struck an Iranian mine-laying vessel in Hormuz as tensions rise; Bessent blasts Iran’s collapsing rial and U.S. blockade.",
+    "url": "https://finnhub.io/api/news?id=4bef8cc41f07eec18ee3d321d220e28c44dcfd997c1c27b76be8e4f6833bd173"
+   },
+   {
+    "time_utc": "2026-11-29T12:30+00:00",
+    "source": "Benzinga",
+    "headline": "OPEC+ Said Decision On Required Oil Production Levels To Be Made By June 2027; Full Group Statement Does Not List Oil Output Quotas Applying From January 2027",
+    "summary": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+    "url": "https://finnhub.io/api/news?id=c62866ebcb6c991b8add7d9c5d8ed22083b8a946cba7c2c5fc015b986f63a3d0"
+   },
+   {
     "time_utc": "2026-11-27T22:40+00:00",
     "source": "SeekingAlpha",
     "headline": "Short-Term Energy Outlook, November 2026",
     "summary": "OPEC liquids output is expected to increase by 3.9 MMb/d in 2027 from the average 2026 level.",
     "url": "https://finnhub.io/api/news?id=17f16ba6ca3a44a0bf34f95e4ad969cdc4ed6f7e454cdea58c057bae0ffc3ec3"
-   },
-   {
-    "time_utc": "2026-11-27T17:27+00:00",
-    "source": "Yahoo",
-    "headline": "Exchange-Traded Funds Higher as US Equities Advance in Friday Trading",
-    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
-    "url": "https://finnhub.io/api/news?id=02783b00199da52f6cefdf1d18209c36218a7633d21c87e10198291025fe7acc"
-   },
-   {
-    "time_utc": "2026-11-27T14:24+00:00",
-    "source": "Yahoo",
-    "headline": "Sector Update: Energy Stocks Advance Premarket Friday",
-    "summary": "Energy stocks were advancing premarket Friday, with the State Street Energy Select Sector SPDR ETF (",
-    "url": "https://finnhub.io/api/news?id=5ef5bcbeba22c640f4f154d52f04b38766e3bc78bbc5eabf87a5fcb1b082666f"
-   },
-   {
-    "time_utc": "2026-11-27T08:56+00:00",
-    "source": "Benzinga",
-    "headline": "Iraqi Oil Minister Says That We Are In Talks With OPEC To Raise Iraq’s Production Ceiling",
-    "summary": "– Reuters ",
-    "url": "https://finnhub.io/api/news?id=02173c4411188f5bccef98394f9eed291752ed143f5064447a6026555276d749"
-   },
-   {
-    "time_utc": "2026-11-27T07:22+00:00",
-    "source": "Benzinga",
-    "headline": "Reported Earlier, 'Iraqi Oil Loadings Get Pushed Back as Buyers Weigh Alternatives' - Bloomberg",
-    "summary": "https://www.bloomberg.com/news/articles/2026-11-27/iraqi-oil-loadings-get-pushed-back-as-buyers-weigh-alternatives",
-    "url": "https://finnhub.io/api/news?id=82b1291d6b26c3ddafd4cc1e07f0cf57f3107b7125924b5a6c055ea5f9388dd1"
    }
   ],
   "SMCI": [
@@ -579,6 +642,13 @@
     "headline": "Dell Is Down 40% in a Month but Still Up Nearly 119% This Year. Where’s the Price Target?",
     "summary": "Dell posted the biggest quarter in its history, and investors still dumped the stock. Why does a company with a record backlog and soaring profits trade like a hardware business in decline, and what could finally close that gap?",
     "url": "https://finnhub.io/api/news?id=c11d67e7ef2b72d83db03e6add170df1d00da92185a4185043b5aa84535f4d8b"
+   },
+   {
+    "time_utc": "2026-11-30T10:48+00:00",
+    "source": "SeekingAlpha",
+    "headline": "Super Micro: Too Cheap To Ignore",
+    "summary": "The bull case for SuperMicro: at 3.4x FY2028 earnings, shares could gain about 134% at 8x; DCBBS may improve capital efficiency.",
+    "url": "https://finnhub.io/api/news?id=1e0f4ca93037bc6853b18459f4ab1544ca13164a959bbf07066b99f6e844543e"
    },
    {
     "time_utc": "2026-11-29T18:07+00:00",
@@ -614,16 +684,16 @@
     "headline": "Super Micro Computer Fell While Profit Rose",
     "summary": "If you bought into Super Micro Computer as AI enthusiasm surged and analysts talked up its Data Center Building Block Solutions, you probably expected a smoother ride. Holding Super Micro Computer over the past year would have meant a 29.8% loss, including dividends. If you had committed fresh capit",
     "url": "https://finnhub.io/api/news?id=3476a1cb308a6510e0f971ad4b4a8ee4698006faea0c75941a0318b7eaf67028"
-   },
-   {
-    "time_utc": "2026-11-27T21:03+00:00",
-    "source": "Yahoo",
-    "headline": "How NVIDIA’s new export restrictions could impact neoclouds like CoreWeave, Nebius",
-    "summary": "NVIDIA suppliers have reportedly suspended AI server shipments to Singapore, Malaysia, Thailand, and Indonesia following new US export restrictions targeting Chinese access to advanced computing infrastructure overseas. The measures could…",
-    "url": "https://finnhub.io/api/news?id=8abdaf112397efeb1fec1b8457656794ff46b64094a1e8e5fb34e8e10a70878d"
    }
   ],
   "UAL": [
+   {
+    "time_utc": "2026-11-30T13:30+00:00",
+    "source": "Yahoo",
+    "headline": "Brokers Suggest Investing in United (UAL): Read This Before Placing a Bet",
+    "summary": "The average brokerage recommendation (ABR) for United (UAL) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
+    "url": "https://finnhub.io/api/news?id=725abe3c8923b82420cc28c6ba7badae527830f2b9694b60975a0a9b718e7c73"
+   },
    {
     "time_utc": "2026-11-30T00:28+00:00",
     "source": "Benzinga",
@@ -672,13 +742,6 @@
     "headline": "Could United Airlines Holdings (UAL) Be 30% Undervalued After The Freight Demand Story?",
     "summary": "United Airlines Holdings (UAL) is back in focus after a reported surge in air freight demand for servers and semiconductors, highlighting how cargo linked to high-value technology hardware intersects with the airline’s passenger network. The latest freight story comes in a mixed year for United Airl",
     "url": "https://finnhub.io/api/news?id=edfb9ead62672ad0a9efa6ffaf5eb052c8a7133d1c05c30c294730ecc26061e3"
-   },
-   {
-    "time_utc": "2026-11-27T02:52+00:00",
-    "source": "Yahoo",
-    "headline": "SkyWest Is the Real Loser in the U.S. Duty on Embraer Jets",
-    "summary": "Key TakeawaysThe U. S. proposed a 10% duty on finished Brazilian aircraft, which could hit Embraer’s E175s as soon as January.",
-    "url": "https://finnhub.io/api/news?id=358ba4026989606e723225d57fbdfd4ab4f9ce24e0f9f579f1db3e5eee4493cc"
    }
   ],
   "SOFI": [
@@ -741,6 +804,20 @@
   ],
   "HOOD": [
    {
+    "time_utc": "2026-11-30T15:17+00:00",
+    "source": "Yahoo",
+    "headline": "What Will Decide Robinhood Stock Over The Next Six Months?",
+    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+    "url": "https://finnhub.io/api/news?id=743166bf428e07b05ca98d06a7fd3fb238586b8fda41810e73e2c61009751bcc"
+   },
+   {
+    "time_utc": "2026-11-30T13:49+00:00",
+    "source": "Yahoo",
+    "headline": "Bitcoin Is Struggling but Coinbase Has Found Other Ways to Grow",
+    "summary": "Jefferies upgrades Coinbase, citing a rebound in trading volumes and a growing contribution from prediction markets.",
+    "url": "https://finnhub.io/api/news?id=206f9375a0246194b3226b7a07ee56e0f465dc3eeb9f65d439a9051845eabf24"
+   },
+   {
     "time_utc": "2026-11-30T12:20+00:00",
     "source": "Yahoo",
     "headline": "Robinhood Stock Near 52-Week Low: Should You Buy the Dip?",
@@ -781,23 +858,44 @@
     "headline": "DraftKings Sinks 14% in a Month on Predictions Spending, but Its CEO Sees “No Discernible Impact” on the Sportsbook",
     "summary": "Key TakeawaysDraftKings stock is down 14% in the past month after it more than doubled its Predictions budget and cut its 2026 adjusted EBITDA guidance. Robinhood and Coinbase are chasing the same traders, but DraftKings’ CEO says the sportsbook hasn’t felt it.",
     "url": "https://finnhub.io/api/news?id=964ef529bb57ba54a8d044475c8949ae9e906813b001edb5037063911ae64919"
-   },
-   {
-    "time_utc": "2026-11-28T00:12+00:00",
-    "source": "Yahoo",
-    "headline": "Did Prediction Market Push Just Shift Cboe Stock's Investment Narrative?",
-    "summary": "Cboe Global Markets has moved into prediction markets through a framework launched in March 2026 and a partnership with Robinhood to list Mini-SPX and KPI-based earnings-linked contracts that generate fees from trading, data, and clearing. The push into KPI-based prediction contracts with Robinhood ",
-    "url": "https://finnhub.io/api/news?id=0b109682003acd9985b07e3c14fe1c9a32958bbd35cb1aa3b8e9d7f85d90494b"
-   },
-   {
-    "time_utc": "2026-11-28T00:01+00:00",
-    "source": "Yahoo",
-    "headline": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages",
-    "summary": "Holiday retail momentum lifted payment infrastructure stocks during the Thanksgiving-shortened week of November 23–27, 2026.",
-    "url": "https://finnhub.io/api/news?id=19ab1aa6a503e3ce1a5b23096b964b45d5eef551fb92ff998be68fe0ea64eb42"
    }
   ],
   "ORCL": [
+   {
+    "time_utc": "2026-11-30T15:32+00:00",
+    "source": "Yahoo",
+    "headline": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+    "summary": "Sozzi Unleashed host Brian Sozzi kicks off the last trading day of a brutal November with the Nasdaq on pace for its worst November since 2008, and lays out what to watch as Jensen Huang testifies before lawmakers this week, from the stock's reaction to Huang taking it on the chin.",
+    "url": "https://finnhub.io/api/news?id=0718a72ec28b3bd1831e7d4e95e7cd74dd8bd58344d4f43eff86d89682b49d18"
+   },
+   {
+    "time_utc": "2026-11-30T15:18+00:00",
+    "source": "Yahoo",
+    "headline": "Wall Street’s AI Borrowing Binge Looks Like the Telecom Boom. Here’s How That One Ended.",
+    "summary": "AI borrowing has jumped fivefold since 2023, and the last time companies took on debt this fast to build ahead of demand, the lenders collected first. Which of today's spenders look most like the telecom casualties, and which have the cash to survive?",
+    "url": "https://finnhub.io/api/news?id=93adec88f064a55a6d1fc340512b39dd55f810d700f1e45c3fe1f9940ebebe4c"
+   },
+   {
+    "time_utc": "2026-11-30T15:14+00:00",
+    "source": "Yahoo",
+    "headline": "CPI FIM (BDL:ORCL) Stock May Be Below Fair Value On Earnings",
+    "summary": "CPI FIM has seen its share price move around in recent years, and the question now is whether the current €0.77 level is in step with what its earnings actually support. With the spotlight squarely on the income the business can generate, investors are asking if the recent share performance lines up",
+    "url": "https://finnhub.io/api/news?id=95e0580392a1839dd5e32d977366730c4a9db62a18b3525cb21a56f02fc75cc5"
+   },
+   {
+    "time_utc": "2026-11-30T14:30+00:00",
+    "source": "Yahoo",
+    "headline": "AI in Clinical Workflow Market to Worth USD 11.08 Billion by 2030, at a CAGR of 31.9% – MarketsandMarkets™",
+    "summary": "Delray Beach, FL, Nov. 30, 2026 (GLOBE NEWSWIRE) -- MarketsandMarkets™ projects the global AI in clinical workflow market will grow from USD 2.78 billion in 2025 to USD 11.08 billion by 2030, at a CAGR of 31.9% during the forecast period. Market growth is fueled by increasing clinical workloads, ris",
+    "url": "https://finnhub.io/api/news?id=5f88806bc596ec0ae5310c44b6cb429027aff8b93677ee72731e493355fae4e5"
+   },
+   {
+    "time_utc": "2026-11-30T13:00+00:00",
+    "source": "Yahoo",
+    "headline": "Who pays for the AI revolution?",
+    "summary": "Credit may determine the pace of the AI revolution",
+    "url": "https://finnhub.io/api/news?id=1e222a0c3aa52f25959dd690bf046e5a6e5f150278ca69f88991b43f621599ac"
+   },
    {
     "time_utc": "2026-11-30T12:55+00:00",
     "source": "Yahoo",
@@ -818,41 +916,6 @@
     "headline": "Brand Engagement Network's Cataneo MYDAS Platform Now Available on Oracle Cloud Marketplace",
     "summary": "Brand Engagement Network, Inc. (Nasdaq: BNAI) (\"BEN\") today announced that MYDAS, the advertising sales, scheduling, traffic, and order-management platform of its media subsidiary Cataneo GmbH, is now available on Oracle Cloud Marketplace.",
     "url": "https://finnhub.io/api/news?id=e51bd1f7eb9f1e7eb9093c68a866cde09d8d016d4dd020c3072190d26d940926"
-   },
-   {
-    "time_utc": "2026-11-30T11:01+00:00",
-    "source": "Yahoo",
-    "headline": "Will The Nasdaq Jump Before Dec 31?",
-    "summary": "Today's big story: Why Can't Google, Microsoft And Amazon Slow Down.",
-    "url": "https://finnhub.io/api/news?id=d4c95b07227e61904412324d7eaf506f73d9c370b13afade6e2d19d05ead5aa5"
-   },
-   {
-    "time_utc": "2026-11-30T10:08+00:00",
-    "source": "Benzinga",
-    "headline": "What Is Going on With Oracle Stock on Monday?",
-    "summary": "Oracle stock gained more than 2% in Monday premarket trading as tech shares rebounded and Ariel Investments&#39; Charlie Bobrinskoy called its valuation compelling after a steep drop. See what Wall Street’s forecasts and debt concerns mean for ORCL.",
-    "url": "https://finnhub.io/api/news?id=253e27cf10a617c39ce7aa17e0b563f4058be5cd2d8c591c5f477ed5acb8ba28"
-   },
-   {
-    "time_utc": "2026-11-30T07:05+00:00",
-    "source": "SeekingAlpha",
-    "headline": "The One Chart That Completely Changed How I'm Investing For 2027",
-    "summary": "Analyst sees a neglected sector potentially outperforming into 2027, with three areas to capture AI upside and hedge a possible bubble burst.",
-    "url": "https://finnhub.io/api/news?id=364c96ffb1b1cc8be8272590bcf115ecbb2207dbf7778342b1c483b368d17f39"
-   },
-   {
-    "time_utc": "2026-11-30T05:29+00:00",
-    "source": "Yahoo",
-    "headline": "Fed Says Banks Have Nearly $1 Trillion Riding on AI. JPMorgan and Peers Has Spent 6 Months Trying to Sell $38 Billion",
-    "summary": "Key TakeawaysThe Fed puts the largest U. S.",
-    "url": "https://finnhub.io/api/news?id=a0058817cc8ead07826eaae472eecdf846cc1b3ce24d7173a534a121fbc57983"
-   },
-   {
-    "time_utc": "2026-11-30T04:58+00:00",
-    "source": "Benzinga",
-    "headline": "Reported November 29, 'Democrats to target tax loophole beloved by US tech billionaires; Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down' - FT Exclusive",
-    "summary": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
-    "url": "https://finnhub.io/api/news?id=4d5f9693f8e8079baea8c76446311552741e8feda7e9efdde6a1eb2ba5af991d"
    }
   ],
   "XLF": [
@@ -924,6 +987,27 @@
   ],
   "UBER": [
    {
+    "time_utc": "2026-11-30T15:15+00:00",
+    "source": "Yahoo",
+    "headline": "Jason Calacanis Pencils “$500k in Total Revenue” per Robotaxi. That’s the Math Behind Uber’s 35,000 Lucids",
+    "summary": "Key TakeawaysUber and its fleet partners have committed to at least 35,000 Lucid robotaxis, and driverless Bay Area tests began Nov. 24.",
+    "url": "https://finnhub.io/api/news?id=14752a04ad13633f02f112c74dd6162ffc429573ced432ae193098c82cc3b46b"
+   },
+   {
+    "time_utc": "2026-11-30T14:59+00:00",
+    "source": "Yahoo",
+    "headline": "Uber secures 87% of Delivery Hero shares following takeover offer",
+    "summary": "The stake was confirmed after the offer’s additional acceptance period ended on 24 November.",
+    "url": "https://finnhub.io/api/news?id=9dfc6bb8f509de315fa844d876c2126b68166fa1852e9371b06c9ada08dee490"
+   },
+   {
+    "time_utc": "2026-11-30T14:33+00:00",
+    "source": "Yahoo",
+    "headline": "Cathie Wood, Brad Gerstner and 2 Other Famous Investors Own Tesla. Here’s Who Bought Recently",
+    "summary": "Key TakeawaysBrad Gerstner’s Altimeter Capital opened a 1. 92 million-share Tesla position in the third quarter, and Cathie Wood’s ARK Invest added 22% to a stake that was already its biggest.",
+    "url": "https://finnhub.io/api/news?id=0cafef01d5b8916ca7df1e3628f588e5b416fb10cc49a03e375eebbabfe931d7"
+   },
+   {
     "time_utc": "2026-11-30T12:56+00:00",
     "source": "Yahoo",
     "headline": "Uber Expects More Than 2,000 Driverless Vehicles in 2027. Who Keeps the Economics?",
@@ -957,30 +1041,44 @@
     "headline": "Trump Warns Europe Off a 3% Digital Tax on Google, Meta and Amazon. Here’s Who Has the Most to Lose",
     "summary": "Key TakeawaysThe EU’s draft 2028-2034 budget includes a 3% digital revenue levy, which Washington opposes. Margins decide the hit: about 7% of Meta’s and 9% of Alphabet’s operating profit on covered sales.",
     "url": "https://finnhub.io/api/news?id=cfa56d9c1944c99feb658f9c73bffbba9a16729d9d329908dfead8454e62683c"
-   },
-   {
-    "time_utc": "2026-11-29T12:35+00:00",
-    "source": "Yahoo",
-    "headline": "California Waymos Drove Empty 47.9% of the Time in Q3. That’s Good News for Uber",
-    "summary": "Key TakeawaysAlphabet’s Waymo robotaxis in California drove 47. 9% of their third-quarter miles with no passenger aboard, up from 41.",
-    "url": "https://finnhub.io/api/news?id=b8fa7162ebf14bf24f4b8a5a9125d640825232b3f90f216b5c10f178938d7bd9"
-   },
-   {
-    "time_utc": "2026-11-28T20:46+00:00",
-    "source": "Yahoo",
-    "headline": "Rivian Soars 18% in a Week, Tesla Up 16%, as Tech Rebounds. Autonomy & AI Day Is Next",
-    "summary": "Key TakeawaysRivian stock rose 18% in the past week as tech rebounded and Tesla rallied on new self-driving software. Seaport Research initiated coverage with a Buy, and rival Lucid began driverless robotaxi tests with Uber.",
-    "url": "https://finnhub.io/api/news?id=f132f1ce7c0511ab16e8085500b2a3888ca1d9cbb3fe5c32c928fec486fe8228"
-   },
-   {
-    "time_utc": "2026-11-28T14:02+00:00",
-    "source": "Yahoo",
-    "headline": "Booking vs. Uber: Which Consumer Stock Is a Better Buy for 2027?",
-    "summary": "Booking's $7.2 billion in GAAP net income and Uber's 13.9% revenue growth frame a tight race, but the valuation gap may settle it.",
-    "url": "https://finnhub.io/api/news?id=70731f9fa6861bf17f4d7eaf21185564be13eab486e691096b891b39966c5234"
    }
   ],
   "NKE": [
+   {
+    "time_utc": "2026-11-30T16:00+00:00",
+    "source": "Yahoo",
+    "headline": "Black Friday recap: Nike, Lululemon, & more of retail's biggest winners and losers",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at the holiday season's retail winners and losers so far.",
+    "url": "https://finnhub.io/api/news?id=3a49af85a6b3886b9a308d3d5743448b7721aa996e46b75cef468734fbca5d88"
+   },
+   {
+    "time_utc": "2026-11-30T15:54+00:00",
+    "source": "Yahoo",
+    "headline": "Baseball Equipment - Global Strategic Business Report 2026: Capitalize on $5.5 Billion in New Revenue by 2032 as Adidas, Nike, ASICS, and Under Armour Accelerate Smart, Customized Gear",
+    "summary": "Prioritize smart, customized and safety-focused gear, expand direct-to-consumer channels, and capture demand from youth leagues and global tournaments.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Baseball Equipment - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's off",
+    "url": "https://finnhub.io/api/news?id=f80cceb5de40ccad128778e04a3a49e501eb894b7bb784ac89347d4465d6214f"
+   },
+   {
+    "time_utc": "2026-11-30T15:32+00:00",
+    "source": "Yahoo",
+    "headline": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+    "summary": "Sozzi Unleashed host Brian Sozzi kicks off the last trading day of a brutal November with the Nasdaq on pace for its worst November since 2008, and lays out what to watch as Jensen Huang testifies before lawmakers this week, from the stock's reaction to Huang taking it on the chin.",
+    "url": "https://finnhub.io/api/news?id=0718a72ec28b3bd1831e7d4e95e7cd74dd8bd58344d4f43eff86d89682b49d18"
+   },
+   {
+    "time_utc": "2026-11-30T15:21+00:00",
+    "source": "Yahoo",
+    "headline": "Stock Market Today: Dow Up, Nvidia Dips Ahead Of Jensen Huang Testimony; Chip Stocks Pop (Live Coverage)",
+    "summary": "Stock Market Today: The Dow Jones index rises Monday, but Nvidia slips ahead of Jensen Huang's congressional testimony. Chip plays pop.",
+    "url": "https://finnhub.io/api/news?id=8124a05f6148642b1f11245eaf6d8b54c77e3fe03df17b32be6a344b8c0697e2"
+   },
+   {
+    "time_utc": "2026-11-30T14:40+00:00",
+    "source": "Yahoo",
+    "headline": "NIKE Faces Shifting Consumer Trends: Can Innovation Help?",
+    "summary": "NKE is betting on product innovation and revamped Sportswear assortments to revive consumer demand as shifting preferences weigh on lifestyle footwear sales.",
+    "url": "https://finnhub.io/api/news?id=c967aad26457b38e08aaea2e77b2258b11b8c77f44a7bbb8e2dedcd69a3378f1"
+   },
    {
     "time_utc": "2026-11-30T05:14+00:00",
     "source": "SeekingAlpha",
@@ -1001,41 +1099,6 @@
     "headline": "Mastercard Among 15 Dividend Growth Companies To Announce Annual Dividend Increases In First Half Of December",
     "summary": "Balchem, Eli Lilly, Raymond James, and Nucor could join Mastercard with double-digit dividend increases in early December.",
     "url": "https://finnhub.io/api/news?id=b68f74647f2f2851802eabca25384bd4826600632e30c3bd91002a3b972afea4"
-   },
-   {
-    "time_utc": "2026-11-27T21:52+00:00",
-    "source": "SeekingAlpha",
-    "headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
-    "summary": "Dividend Champions, Contenders and Challengers: this week's roundup lists companies that changed payouts and upcoming ex-dividend dates and pay dates.",
-    "url": "https://finnhub.io/api/news?id=7f5a7e214d69d543468aa4db0db96e64820b5ebff89b1a65861a47c9e5b89edc"
-   },
-   {
-    "time_utc": "2026-11-27T14:20+00:00",
-    "source": "Yahoo",
-    "headline": "JPMorgan Drops Stark Warning on Adidas, Puma Stocks",
-    "summary": "The battle for athletic footwear customers is getting tougher.",
-    "url": "https://finnhub.io/api/news?id=2e5e3963a114a60bbd49c690ac0e2bca5dcf3aca35922a85dea5e29e2119b689"
-   },
-   {
-    "time_utc": "2026-11-27T12:42+00:00",
-    "source": "CNBC",
-    "headline": "Nike's turnaround story looks attractive after selloff, says Morningstar's David Swartz",
-    "summary": "David Swartz, Morningstar senior consumer equity research analyst, joins 'Squawk on the Street' to talk the state of retail as holiday shopping kicks off.",
-    "url": "https://finnhub.io/api/news?id=ff61bc1825c3251c7396b3ac63fc5e4564baa31ae9581c0ff17b9bfe9b825526"
-   },
-   {
-    "time_utc": "2026-11-27T12:00+00:00",
-    "source": "Benzinga",
-    "headline": "Health Care Only Sector Lower In Friday Trading As Growth Leads",
-    "summary": "Ten of 11 sectors are higher in Friday’s regular session, with growth sectors holding the top three positions. The leaders are clustered rather than separated, with the top three within a narrow range of one another.",
-    "url": "https://finnhub.io/api/news?id=84671d80aa3c67eaff7663f614c9abf7aaa0cc1028846ba57e6d9be965653582"
-   },
-   {
-    "time_utc": "2026-11-27T12:00+00:00",
-    "source": "Yahoo",
-    "headline": "For Nike, a comeback is a marathon and not a sprint",
-    "summary": "Nike CEO Elliott Hill is clear-eyed about his company’s problems, bluntly telling a packed room at the company’s first investor event in a decade: “We’re not where we want to be.”",
-    "url": "https://finnhub.io/api/news?id=822616140904fef6bc8cdd2772b6a145554a62b2a0c81f8949c612f8f0d3cead"
    }
   ],
   "BABA": [
@@ -1098,11 +1161,46 @@
   ],
   "WMT": [
    {
+    "time_utc": "2026-11-30T15:02+00:00",
+    "source": "Yahoo",
+    "headline": "Best Buy led holiday-week returns among Black Friday retailers",
+    "summary": "Investing.com -- Among the Black Friday-linked companies covered, Best Buy Co Inc (BBY) did best over the holiday week, rising 7.40% over one week, as of Nov 30, 2026 at 9:30 AM EST. Its stock traded at $104.08.",
+    "url": "https://finnhub.io/api/news?id=4a98d2f4a7d4c8eb7cb4b10b6cd90362b6ebc1a991ee0e65d780f18941e37cbe"
+   },
+   {
+    "time_utc": "2026-11-30T14:14+00:00",
+    "source": "Yahoo",
+    "headline": "Black Friday Spending Record Masks Uncomfortable Reality",
+    "summary": "Strong holiday sales may not tell the entire story.",
+    "url": "https://finnhub.io/api/news?id=4a2f55c41cbd3782f522ea942d9d653f026a4f20405ac02bab85bfaa82562137"
+   },
+   {
+    "time_utc": "2026-11-30T14:00+00:00",
+    "source": "Yahoo",
+    "headline": "More Reasons to Gather: Walmart Announces Holiday Ham Meal Basket, Feeds 10 for $35 —$3.50 Per Person1",
+    "summary": "BENTONVILLE, Ark., November 30, 2026--The celebrations don’t end after Thanksgiving, and neither does Walmart’s commitment to help customers save money. Walmart’s new Holiday Ham Meal Basket, available beginning December 1, gives customers one more affordable way to bring a holiday meal to the table",
+    "url": "https://finnhub.io/api/news?id=b51ebc1c03c2705787b83e68a0adac475e704667565caa275172a8bc26f4e1d1"
+   },
+   {
+    "time_utc": "2026-11-30T13:46+00:00",
+    "source": "Yahoo",
+    "headline": "Is AI Frenzy Pushing Investors Toward Consumer Staples? See Via ETF Lens",
+    "summary": "AI volatility is driving a shift toward defensive consumer staples, with four ETFs offering diversified exposure to the sector's strong rally.",
+    "url": "https://finnhub.io/api/news?id=c1a37ac0d237d322ec8eb402ae68bad98b6aad5cafaf151c6d85656ed154b3db"
+   },
+   {
     "time_utc": "2026-11-30T13:09+00:00",
     "source": "Yahoo",
     "headline": "3 ETFs That Hold Walmart In Very Different Ways",
     "summary": "You can own Walmart directly or hold it through a fund that owns a basket of businesses. Owning just Walmart leaves you carrying company specific issues on your own. Simply Wall St flags a high level of debt and pressure on profit margins from loss making online operations and grocery delivery. A fu",
     "url": "https://finnhub.io/api/news?id=2e8d9e0674bd14d3c03fe9ac0f74864fdf588c8c05c2b4e630c4fa07b589fc89"
+   },
+   {
+    "time_utc": "2026-11-30T13:03+00:00",
+    "source": "Yahoo",
+    "headline": "Can Walmart Sustain Its 23% US E-commerce Sales Growth in FY28?",
+    "summary": "Walmart's 23% U.S. e-commerce sales growth highlights the strength of faster deliveries and marketplace expansion, supporting its growth outlook for FY28.",
+    "url": "https://finnhub.io/api/news?id=508125fa15fa9e447f977a11f55b835a58fa1ac776aba2cfa8f07137b91a2c68"
    },
    {
     "time_utc": "2026-11-30T11:21+00:00",
@@ -1112,46 +1210,11 @@
     "url": "https://finnhub.io/api/news?id=e5270585b91208d2c89f51683255c6a839c85b52a123bcc567833c230cfeaf37"
    },
    {
-    "time_utc": "2026-11-30T11:00+00:00",
+    "time_utc": "2026-11-30T11:20+00:00",
     "source": "Yahoo",
-    "headline": "Acorns CEO: You should get to decide where your tax dollars go",
-    "summary": "Acorns CEO Noah Kerner explains his bold new startup, Accountable, to Yahoo Finance Executive Editor Brian Sozzi, which shows Americans exactly what their tax dollars fund and eventually lets them direct where that money goes.",
-    "url": "https://finnhub.io/api/news?id=dbaeb2ed3f18e5dddd2e8620390cad0bb3d992a677b6e75b0263086258b1d62e"
-   },
-   {
-    "time_utc": "2026-11-30T07:50+00:00",
-    "source": "Benzinga",
-    "headline": "Where Do Patients Go When Employers Drop Coverage For GLP-1 Drugs Like Wegovy? One Doctor Says Patients Follow These 2 Options",
-    "summary": "Employers cut GLP-1 weight-loss coverage for 2027 while maintaining diabetes coverage, raising questions about future drug demand.",
-    "url": "https://finnhub.io/api/news?id=623e23f42c5819b7c9483aaf039c9329f2c4df639bb1079874960f89078ea880"
-   },
-   {
-    "time_utc": "2026-11-30T02:07+00:00",
-    "source": "Yahoo",
-    "headline": "What Could Walmart (WMT) Gain From Adding Joe Creed To Its Board?",
-    "summary": "Walmart (NasdaqGS:WMT) has appointed Joseph E. Creed, Chairman and CEO of Caterpillar Inc., to its Board of Directors. Creed is set to join Walmart's board in a non executive capacity, adding large scale industrial and manufacturing experience. His background at Caterpillar brings exposure to global",
-    "url": "https://finnhub.io/api/news?id=4e6c86dde6498f4698d591ca9be72ef53d611c989131472fd4c87d1a3330045d"
-   },
-   {
-    "time_utc": "2026-11-30T00:42+00:00",
-    "source": "Yahoo",
-    "headline": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?",
-    "summary": "Amazon dominates cloud computing but is spending aggressively on AI, while Walmart's store network and grocery business anchor its retail reach but bring about its own set of challenges.",
-    "url": "https://finnhub.io/api/news?id=b8ba204cc294b528a9e45fcf31de3fe116e31f01a10bfde13675f86278236432"
-   },
-   {
-    "time_utc": "2026-11-30T00:17+00:00",
-    "source": "Yahoo",
-    "headline": "Walmart, Amazon, and Target set holiday returns policies",
-    "summary": "Some retailers offer more time, and some have gotten stricter due to return fraud.",
-    "url": "https://finnhub.io/api/news?id=144d719a3938451e5caacc8f549086bdeb1d6fa91555a5d8ab51bbfd70a16551"
-   },
-   {
-    "time_utc": "2026-11-29T19:17+00:00",
-    "source": "Yahoo",
-    "headline": "Apple, Microsoft, and Google share their best Cyber Monday deals",
-    "summary": "The three technology giants very rarely offer sales in their own stores.",
-    "url": "https://finnhub.io/api/news?id=807ad3f34e1d415a9d067253476af045f3b460c4a3c44b8c11b8d7f681a10736"
+    "headline": "AI Shoppers Spent Over 2x More per Order Than Humans in Cyber Week, per Forter. That’s a Big Problem for Amazon",
+    "summary": "Key TakeawaysOn Forter’s merchant network, AI agents placed 113x as many orders from Nov. 26 to Nov.",
+    "url": "https://finnhub.io/api/news?id=442410bded658be55ffca7f6a30a7d8ed679a2886e8bdb0628aeecfe8d45ec55"
    }
   ],
   "AAL": [
@@ -1193,6 +1256,13 @@
   ],
   "PFE": [
    {
+    "time_utc": "2026-11-30T15:06+00:00",
+    "source": "Yahoo",
+    "headline": "Musculoskeletal Collaboration and Licensing Deals 2016-2026 | Turn 527 Real-World Deals into Financial Benchmarks, Partner Targets, and Negotiation-Ready Contract Intelligence",
+    "summary": "300-Page Report Reveals How Deals Are Structured and Valued, With Headline, Upfront, Milestone and Royalty Terms, Leading Dealmakers, and Access to Actual Contract Documents Involving Companies Such as Pfizer, Novartis, Stryker and Zimmer BiometDublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Musculoskele",
+    "url": "https://finnhub.io/api/news?id=0d8b8f64898bce61cd18d808e03e43a3a1b90fe47755301724ca02eaf39425e4"
+   },
+   {
     "time_utc": "2026-11-30T13:08+00:00",
     "source": "Yahoo",
     "headline": "Where Did Pfizer Stock Fall Behind Viatris?",
@@ -1205,6 +1275,13 @@
     "headline": "Ibex Expands Biopharma Advisory Board with Precision Medicine and Companion Diagnostics Leaders Dr. Hakan Sakul and Lou Welebob",
     "summary": "TEL AVIV, Israel & BOSTON, November 30, 2026--Ibex Medical Analytics, the global leader in clinical-grade AI-powered pathology, today announced the appointment of Hakan Sakul, PhD, and Lou Welebob to its Biopharma Advisory Board. Their additions mark an important milestone in Ibex’s commercial expan",
     "url": "https://finnhub.io/api/news?id=537d55096906ecf55c28820282cc0260a3f28e3224bceeb227f31510b439976e"
+   },
+   {
+    "time_utc": "2026-11-30T10:38+00:00",
+    "source": "SeekingAlpha",
+    "headline": "Viking Therapeutics: My Take On Rumored M&A Interest From 3 Major Players (Upgrade)",
+    "summary": "Analyst rates Viking Therapeutics, Inc. a Buy as a credible acquisition target amid rumored M&A interest; VK2735 data showed 22% mean weight loss.",
+    "url": "https://finnhub.io/api/news?id=e4998fb6aa65901e3afdf487a9f0b47b5658852f98526ab21275b30f5855fa03"
    },
    {
     "time_utc": "2026-11-29T10:45+00:00",
@@ -1233,20 +1310,6 @@
     "headline": "The Anti-obesity Medication Market 2026-2033 | GLP-1 Innovation Drives 31.7% CAGR, Unlocking a $176.4 Billion Market by 2033 | Features Profiles of Novo Nordisk, Lilly USA, Amgen, Pfizer, Viking Therapeutics and More",
     "summary": "Dublin, Nov. 27, 2026 (GLOBE NEWSWIRE) -- \"Anti-obesity Medication Market Size, Share & Trends Analysis Report 2026-2033\" has been added to ResearchAndMarkets.com's offering. The global anti-obesity medication market was valued at USD 19.5 billion in 2025 and is projected to increase from USD 25.7 b",
     "url": "https://finnhub.io/api/news?id=37a8f9b33446d2e1f498530a3e9184372d6ceadc36b609de18381139ce32dae9"
-   },
-   {
-    "time_utc": "2026-11-27T14:12+00:00",
-    "source": "Yahoo",
-    "headline": "Kymera Therapeutics’ Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
-    "summary": "Kymera Therapeutics (NASDAQ:KYMR) said its experimental once-daily oral treatment KT-621 met the primary endpoint in a Phase 2b trial for moderate to severe atopic dermatitis, with all three doses producing statistically significant improvements in disease severity compared with placebo. The compan",
-    "url": "https://finnhub.io/api/news?id=26032f40df9234d88ad858c8f844279b0aa985cfd7d97e90f1233cd7d09c8a16"
-   },
-   {
-    "time_utc": "2026-11-27T12:47+00:00",
-    "source": "Yahoo",
-    "headline": "Pfizer and Bristol Myers Are Up About 20% This Year, but Their Dividends Face a Major Test",
-    "summary": "One drugmaker pays a fatter yield, the other has paid dividends for 94 straight years, and both are staring down patent expirations that can wipe out a blockbuster's sales in a single quarter. Which payout can retirees actually trust?",
-    "url": "https://finnhub.io/api/news?id=cd6c26e70da1283c6919c18ef96f76b4c3de9d456064304c47551563ccc73104"
    }
   ],
   "RIVN": [
@@ -1408,6 +1471,41 @@
   ],
   "BAC": [
    {
+    "time_utc": "2026-11-30T15:31+00:00",
+    "source": "Yahoo",
+    "headline": "The Dividend Stocks Berkshire Hathaway Owns, Ranked by Yield",
+    "summary": "Buffett's biggest dividend check comes from a stock whose payout hasn't grown since 2019, while a safer pick quietly raises its dividend every year. Before you copy Berkshire's playbook, see which of its five payers actually deserves your income dollars.",
+    "url": "https://finnhub.io/api/news?id=f94d8cdaf06faefc63e52e35c39273878c616a68dadaf66cb6d9d79ff400a96f"
+   },
+   {
+    "time_utc": "2026-11-30T14:50+00:00",
+    "source": "Yahoo",
+    "headline": "Dan Loeb Bought These 3 Dividend Stocks Last Quarter",
+    "summary": "Key TakeawaysDan Loeb’s Third Point opened positions in Unum and Bank of America and roughly tripled its Ares Management stake in the third quarter, per its latest 13F. All three pay dividends, yielding between 2.",
+    "url": "https://finnhub.io/api/news?id=9e309ab5e90573ab23062abaae349371055a350f2b4467981e2a3610d519ffe7"
+   },
+   {
+    "time_utc": "2026-11-30T14:45+00:00",
+    "source": "Yahoo",
+    "headline": "Truist Financial's Portfolio Overhaul: Can it Boost Profitability?",
+    "summary": "TFC's portfolio overhaul targets stronger profitability through asset repositioning, debt reduction and a shift toward relationship-driven banking.",
+    "url": "https://finnhub.io/api/news?id=4f643bb25a6636219cf4e1678845bb46702513763c41ed382ed7b54985ae56a9"
+   },
+   {
+    "time_utc": "2026-11-30T14:38+00:00",
+    "source": "Yahoo",
+    "headline": "The 3 Highest-Yielding Dividend Stocks Among Dan Loeb’s Top Holdings",
+    "summary": "Key TakeawaysDan Loeb’s Third Point held Ares Management, Bank of America and Unum among its top positions at Sept. 30, with dividend yields of 4.",
+    "url": "https://finnhub.io/api/news?id=c97854825f3b429b53fcbe35a32268b3fdaf365f35930b21b0b08a34c7950fb8"
+   },
+   {
+    "time_utc": "2026-11-30T12:56+00:00",
+    "source": "Yahoo",
+    "headline": "JPMorgan Shares Trade at a Premium: Is the Valuation Justified?",
+    "summary": "JPM's superior profitability, diversified revenues and capital strength support its premium valuation, but rising costs and slowing earnings growth weigh.",
+    "url": "https://finnhub.io/api/news?id=e2d7f3a727b989760ae653732b80c9644fb42ac69ac7c9a7be6d29c9aa197cf0"
+   },
+   {
     "time_utc": "2026-11-30T10:48+00:00",
     "source": "Yahoo",
     "headline": "The Zacks Analyst Blog Highlights Alphabet, Meta, Bank of America, Comstock and Expion",
@@ -1427,41 +1525,6 @@
     "headline": "Why JPMorgan, Goldman Sachs, and Bank of America Are Bullish on the S&P 500 for 2027",
     "summary": "The S&amp;P 500 Index has bounced back in recent days, rising from this month&#39;s low of 6,886 to 7,297 and analysts see it rising further.",
     "url": "https://finnhub.io/api/news?id=3dce9e7945192e9248ffd7016e4b23ced9e94fd46a1e89d3f9e3b4639a660a71"
-   },
-   {
-    "time_utc": "2026-11-29T03:33+00:00",
-    "source": "Yahoo",
-    "headline": "Bank of America resets 2027 S&P 500 target after market pullback",
-    "summary": "Major risks still cloud the road ahead.",
-    "url": "https://finnhub.io/api/news?id=0f1596348a84dff4a34289ca53b9e1deda858460743895a251f4e402b01c3620"
-   },
-   {
-    "time_utc": "2026-11-28T22:07+00:00",
-    "source": "Yahoo",
-    "headline": "3 Bank Stocks Investors Are Watching After The United Fidelity Failure",
-    "summary": "When a large U.S. bank like United Fidelity collapses and regulators step in, attention swings quickly to the biggest institutions that might absorb stress or benefit from shifting deposits. That kind of shake up can reshape where capital flows, and investors who study the ripple effects instead of ",
-    "url": "https://finnhub.io/api/news?id=f5d763fc4a9bc0fb0ab0daf2801d4182ccc99defbc5ec4274a4a940ead2f10df"
-   },
-   {
-    "time_utc": "2026-11-28T16:20+00:00",
-    "source": "Yahoo",
-    "headline": "How Many Shares of Wells Fargo or Bank of America Pay $1,000 a Month in Dividends?",
-    "summary": "Key TakeawaysAt today’s prices, $1,000 a month in dividends takes 6,000 shares of Wells Fargo, about $493,700, or 9,375 shares of Bank of America, about $460,000. Both dividends are well-covered: Wells Fargo paid out 27% of its fiscal 2025 normalized EPS, and Bank of America paid out 28%.",
-    "url": "https://finnhub.io/api/news?id=8cf6c68075732ca77079bf5ffd9b93ecc048b0683f2e7a1aac7fb6e22f4b5bb1"
-   },
-   {
-    "time_utc": "2026-11-28T14:32+00:00",
-    "source": "Yahoo",
-    "headline": "Here is BofA’s 2027 outlook for the U.S. economy",
-    "summary": "Investing.com -- The U.S. economy is expected to maintain solid growth in 2027, supported by resilient consumer spending and continued investment in artificial intelligence infrastructure, although persistent inflation and rising government debt are likely to remain challenges, Bank of America said.",
-    "url": "https://finnhub.io/api/news?id=185eb920346e1b5751e42103ed0b7419cdbc0ea5764543440504a6c0d7dbd09e"
-   },
-   {
-    "time_utc": "2026-11-27T21:52+00:00",
-    "source": "SeekingAlpha",
-    "headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
-    "summary": "Dividend Champions, Contenders and Challengers: this week's roundup lists companies that changed payouts and upcoming ex-dividend dates and pay dates.",
-    "url": "https://finnhub.io/api/news?id=7f5a7e214d69d543468aa4db0db96e64820b5ebff89b1a65861a47c9e5b89edc"
    }
   ],
   "CLF": [
@@ -1505,6 +1568,20 @@
   ],
   "F": [
    {
+    "time_utc": "2026-11-30T15:37+00:00",
+    "source": "Yahoo",
+    "headline": "Ford CEO hints at new performance vehicles that could surprise buyers",
+    "summary": "Ford CEO Jim Farley says Raptor lineup is among Ford’s most profitable vehicles.",
+    "url": "https://finnhub.io/api/news?id=134cc6bf68d3d7cf5605193f5c185d6cd6d91d53ffd81e48759ed1766637a5aa"
+   },
+   {
+    "time_utc": "2026-11-30T14:29+00:00",
+    "source": "Yahoo",
+    "headline": "Ford eyes Venezuela import rebound, rules out plant restart - Bloomberg",
+    "summary": "Investing.com -- Ford Motor Company (NYSE:F) is positioning itself for a gradual recovery in Venezuela’s auto market while recalibrating its manufacturing and product strategy across South America, according to Bloomberg. Following a recent trip to the country, South America President Martín Galdean",
+    "url": "https://finnhub.io/api/news?id=7e4a57cecfadc7439dfe3f83e3967dd5b2af12cf2f45f68d9a2476a4d3fae7a7"
+   },
+   {
     "time_utc": "2026-11-30T10:04+00:00",
     "source": "Yahoo",
     "headline": "73% of rich Americans say wealth sparks family conflict",
@@ -1545,13 +1622,6 @@
     "headline": "US Could Ban China-Linked Connected Cars as Bipartisan Push Gathers Steam: What It Means for Tesla, Ford and GM",
     "summary": "Bipartisan Senate bill targeting China-linked vehicle components may face a December vote after revisions ease industry concerns.",
     "url": "https://finnhub.io/api/news?id=05cadd2dc3318326574f29693bac9bf6569a2dbd3c00f934dbd6633ae3ea5b53"
-   },
-   {
-    "time_utc": "2026-11-27T00:30+00:00",
-    "source": "Yahoo",
-    "headline": "This Dividend Stock Yields 5% and Trades Near 52-Week Lows. Buy It for 2027 and Beyond.",
-    "summary": "Ford stock fell to its 52-week low last week and offers a dividend yield of over 5%. The stock could fit into portfolios of investors seeking high-dividend stocks.",
-    "url": "https://finnhub.io/api/news?id=b7d4727dc0ca7e32190d6a4a924b475c10f883816d7925b19564743bf378fd20"
    }
   ],
   "XYZ": [
@@ -1613,6 +1683,13 @@
    }
   ],
   "KHC": [
+   {
+    "time_utc": "2026-11-30T15:31+00:00",
+    "source": "Yahoo",
+    "headline": "The Dividend Stocks Berkshire Hathaway Owns, Ranked by Yield",
+    "summary": "Buffett's biggest dividend check comes from a stock whose payout hasn't grown since 2019, while a safer pick quietly raises its dividend every year. Before you copy Berkshire's playbook, see which of its five payers actually deserves your income dollars.",
+    "url": "https://finnhub.io/api/news?id=f94d8cdaf06faefc63e52e35c39273878c616a68dadaf66cb6d9d79ff400a96f"
+   },
    {
     "time_utc": "2026-11-29T16:47+00:00",
     "source": "Yahoo",
@@ -1814,6 +1891,13 @@
   "EEM": [],
   "BMY": [
    {
+    "time_utc": "2026-11-30T13:26+00:00",
+    "source": "Yahoo",
+    "headline": "4 Oncology Stocks to Watch This World Stomach Cancer Awareness Day",
+    "summary": "AZN, MRK, BMY and LLY advance gastric cancer care with marketed drugs and promising pipeline candidates targeting new treatment opportunities.",
+    "url": "https://finnhub.io/api/news?id=15d1e02bca299d78bd611c6008247e7cabe00d9522e2b5521c4901c14cb4db3d"
+   },
+   {
     "time_utc": "2026-11-29T21:12+00:00",
     "source": "SeekingAlpha",
     "headline": "Mastercard Among 15 Dividend Growth Companies To Announce Annual Dividend Increases In First Half Of December",
@@ -1902,6 +1986,41 @@
   ],
   "C": [
    {
+    "time_utc": "2026-11-30T15:53+00:00",
+    "source": "Yahoo",
+    "headline": "Citi’s Top Global Smartphone Stocks to Watch in a Downcycle",
+    "summary": "Investing.com -- Citi has released its updated outlook on global smartphone stocks, adjusting shipment forecasts and identifying its preferred picks as the sector navigates a downcycle.",
+    "url": "https://finnhub.io/api/news?id=6df11ac213b3fa372e34f80eed72ea03b5bc104e4ef6bcbae03e473a08b90672"
+   },
+   {
+    "time_utc": "2026-11-30T15:45+00:00",
+    "source": "Yahoo",
+    "headline": "Every Big Wall Street Deal Runs Through These Banks, and $90,000 Across These 3 Pays $1,980 a Year",
+    "summary": "Goldman, Citi and JPMorgan all raised their payouts this year, yet one of them is sitting on a thinning capital cushion and a shrinking deal backlog. Before you chase the dividend, see which bank carries the risk.",
+    "url": "https://finnhub.io/api/news?id=64fc815f35e14b3681d3bde6da239544db66ad1c4924309089fe517f50939dd9"
+   },
+   {
+    "time_utc": "2026-11-30T15:03+00:00",
+    "source": "Yahoo",
+    "headline": "S&P 500 technical outlook: 7,600 and the 50 SMA are the next test",
+    "summary": "Investing.com -- Stabilization could unlock the next leg higher, with the S&P 500 potentially setting its sights on 7,600.",
+    "url": "https://finnhub.io/api/news?id=e37001eeef8efa91292ac4a3241c3ff195e6c7c81b7faa7a5cd910a90d347f05"
+   },
+   {
+    "time_utc": "2026-11-30T14:23+00:00",
+    "source": "Yahoo",
+    "headline": "8 Big Funds Bought Citigroup Last Quarter, While 8 Sold. Who’s Right?",
+    "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, eight bought Citigroup and eight sold it, and Bill Nygren’s Harris Associates was the biggest buyer.",
+    "url": "https://finnhub.io/api/news?id=b5cc467b20523ef3961206eef7bab73db45e0e688b9349a1566411c1c10b4c3d"
+   },
+   {
+    "time_utc": "2026-11-30T12:56+00:00",
+    "source": "Yahoo",
+    "headline": "JPMorgan Shares Trade at a Premium: Is the Valuation Justified?",
+    "summary": "JPM's superior profitability, diversified revenues and capital strength support its premium valuation, but rising costs and slowing earnings growth weigh.",
+    "url": "https://finnhub.io/api/news?id=e2d7f3a727b989760ae653732b80c9644fb42ac69ac7c9a7be6d29c9aa197cf0"
+   },
+   {
     "time_utc": "2026-11-30T12:00+00:00",
     "source": "Yahoo",
     "headline": "Veradermics to Present at Citi’s 2026 Global Healthcare Conference",
@@ -1909,53 +2028,18 @@
     "url": "https://finnhub.io/api/news?id=07beb49f370328a7a26cde57a2c6a54e3c51bb7a9ea8d8e9c066e31c94e80ef4"
    },
    {
+    "time_utc": "2026-11-30T10:30+00:00",
+    "source": "Benzinga",
+    "headline": "TD Cowen Reiterates Buy on Citigroup, Maintains $148 Price Target",
+    "summary": "TD Cowen  analyst R. Scott Siefers   reiterates Citigroup (NYSE:C) with a Buy and maintains $148 price target.",
+    "url": "https://finnhub.io/api/news?id=53d89b747bc74966eb59365e9b3f0163e1423b4b5ea36bd39209728c3d9ea7bb"
+   },
+   {
     "time_utc": "2026-11-30T09:18+00:00",
     "source": "Benzinga",
     "headline": "This Citigroup Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Monday",
     "summary": "Analysts initiated Buy ratings on Citigroup ($150), Tower Hill ($3), Prenetics ($15), Vicore Pharma ($26), and JPMorgan ($390).",
     "url": "https://finnhub.io/api/news?id=4a535564e70c98508fc1b0a024c54bcddcda639f030eb331acbfca318cba141a"
-   },
-   {
-    "time_utc": "2026-11-29T16:07+00:00",
-    "source": "Yahoo",
-    "headline": "B3 (BOVESPA:B3SA3) Stock Sees Fair Value Cut As Analysts Turn More Cautious",
-    "summary": "The analyst fair value estimate for B3 Brasil Bolsa Balcão has changed from R$21.86 to R$17.89, while current price targets now fall within a narrower range of about R$15 to R$17.50. This revision indicates more cautious perspectives on how restrictive monetary conditions and softer confidence could",
-    "url": "https://finnhub.io/api/news?id=eb99d807352ade19086c60d7974a11a85ad21168247a1ea97703efcfe49e72c2"
-   },
-   {
-    "time_utc": "2026-11-29T05:57+00:00",
-    "source": "Benzinga",
-    "headline": "Reported November 28, 'Citigroup’s $35 Billion Bookkeeping Snafu Sparks Shake-Up in Upper Ranks' - WSJ Exclusive",
-    "summary": "https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9",
-    "url": "https://finnhub.io/api/news?id=53808f83966f595398dbecf106228b725b8580c89d5ddac96989ebc1a319bddc"
-   },
-   {
-    "time_utc": "2026-11-29T04:27+00:00",
-    "source": "Yahoo",
-    "headline": "A $4.3 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-    "summary": "Key TakeawaysA $4. 3 billion fund added to Citigroup, Target and AIG last quarter, three dividend payers yielding 2.",
-    "url": "https://finnhub.io/api/news?id=a32bf9534166d9cc0976959182717b303149faa0075554d5319f7c100f2d0a5d"
-   },
-   {
-    "time_utc": "2026-11-27T21:45+00:00",
-    "source": "Yahoo",
-    "headline": "Citigroup (C) Outperforms Broader Market: What You Need to Know",
-    "summary": "In the latest trading session, Citigroup (C) closed at $115.59, marking a +1.99% move from the previous day.",
-    "url": "https://finnhub.io/api/news?id=d5721d67aa7864f9f61719bfa048997a604ea2f0679a1d4fff8516a08c4b07ab"
-   },
-   {
-    "time_utc": "2026-11-27T19:00+00:00",
-    "source": "Yahoo",
-    "headline": "3 Stocks With Rising Earnings Estimates to Buy Before 2027",
-    "summary": "Three stocks across energy, banking and healthcare are seeing rising earnings estimates, backed by strong results and growth opportunities heading into 2027.",
-    "url": "https://finnhub.io/api/news?id=d70256482db5714345f41b5e97c75a23052fe516d828cb2b6a8bee760e2ab904"
-   },
-   {
-    "time_utc": "2026-11-27T17:11+00:00",
-    "source": "Yahoo",
-    "headline": "Qfin Holdings (QFIN) Stock Sees Fair Value Cut As Analysts Turn More Neutral",
-    "summary": "The updated fair value for Qfin Holdings has shifted from US$14.82 to US$13.12, and some analysts have also lowered price targets to levels such as US$11 and US$5.20. These changes sit alongside a move toward more neutral ratings, as recent research frames the stock as more balanced on risk and rewa",
-    "url": "https://finnhub.io/api/news?id=9bd64a0e42c920728ad25bdaeeb8411b161ad3dc951f814ca02d9a6a29adab72"
    }
   ],
   "DKNG": [
@@ -1983,63 +2067,84 @@
   ],
   "VZ": [
    {
-    "time_utc": "2026-11-30T12:57+00:00",
+    "time_utc": "2026-11-30T15:47+00:00",
     "source": "Yahoo",
-    "headline": "Why Can't Google, Microsoft And Amazon Slow Down?",
-    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-    "url": "https://finnhub.io/api/news?id=50ad724e5d841a218d084d7103cbe41b72e4c4d9a3fdae6b283c5d6aeb777615"
+    "headline": "The 2026 Roth IRA Deadline Isn’t December 31. These 6 Dividend Stocks Show Why It Matters",
+    "summary": "Most savers assume the 2026 Roth window slams shut at year-end, and that misconception could cost them thousands in taxes. Six familiar dividend payers reveal how much a single account choice quietly takes from your income every year.",
+    "url": "https://finnhub.io/api/news?id=97f2fff03d4ec73ac7657dba44eb0228792ed42f08b57e0fc95b498b48fd928b"
    },
    {
-    "time_utc": "2026-11-30T12:30+00:00",
+    "time_utc": "2026-11-30T14:50+00:00",
     "source": "Yahoo",
-    "headline": "Telecom Stocks Face SpaceX Threat — Arete Sees New Entrant Taking 8% Of US Postpaid Phone Gross Adds By 2030",
-    "summary": "SpaceX's entry could pressure market share, churn, and pricing for the three largest U.S. telecom providers, according to Arete.",
-    "url": "https://finnhub.io/api/news?id=1303c7b7b3b12e87c9bede9e82e426b9499b362571ef52638ff9c48155e8d966"
+    "headline": "Is Arete Wrong to Give Up on Verizon? It Sees SpaceX Winning 8% of Postpaid Phone Sign-Ups by 2030",
+    "summary": "Key TakeawaysArete Research downgraded Verizon to Neutral from Buy with a $50 price target because SpaceX could enter as a fourth US mobile carrier. The same note cut AT&T to Sell and named T-Mobile as a company SpaceX might buy.",
+    "url": "https://finnhub.io/api/news?id=0ace49d53f94914bfa4917cfab92ea9ca165c0efbb6230647392a2724318c5e5"
    },
    {
-    "time_utc": "2026-11-30T01:48+00:00",
+    "time_utc": "2026-11-30T14:49+00:00",
     "source": "Yahoo",
-    "headline": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
-    "summary": "Last week's tech headlines highlighted major corporate shake-ups, intensifying AI competition, and telecom expansion plans.",
-    "url": "https://finnhub.io/api/news?id=0e7f62247016274e8363eef0a8fb22184d9e92a6bde2a8de67639590076b0401"
+    "headline": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat",
+    "summary": "The firm sees SpaceX launching as a fourth U.S. carrier in late 2028",
+    "url": "https://finnhub.io/api/news?id=1762698d4cfeddbd7a01d610351bba0f24bdf0bbd573d7b4bee5a8fac91d579e"
    },
    {
-    "time_utc": "2026-11-29T18:33+00:00",
+    "time_utc": "2026-11-30T14:41+00:00",
     "source": "Yahoo",
-    "headline": "WhatsApp and Verizon team up to fix a costly travel headache",
-    "summary": "One of the biggest U.S. carriers just partnered with WhatsApp on a feature that could cut into its own roaming revenue.",
-    "url": "https://finnhub.io/api/news?id=b74be183d52e71b8b461cc40c0842c72aacc055854476223aababed52a6913c3"
+    "headline": "Nike downgraded, Affirm upgraded: Wall Street's top analyst calls",
+    "summary": "Nike downgraded, Affirm upgraded: Wall Street's top analyst calls",
+    "url": "https://finnhub.io/api/news?id=6e96303de5f6dad844eb7868427c0bb213472da9938bca4c8df34c62f5d6ac34"
    },
    {
-    "time_utc": "2026-11-29T17:47+00:00",
+    "time_utc": "2026-11-30T14:31+00:00",
     "source": "Yahoo",
-    "headline": "Reinvesting Dividends Inside a Roth IRA: How Tax-Free Compounding Adds Up",
-    "summary": "Reinvesting every dividend dollar sounds like it dodges the IRS, but the agency still wants its cut. Six familiar stocks reveal how big the yearly bill gets, and which one costs more than its yield suggests.",
-    "url": "https://finnhub.io/api/news?id=b7a782b50f17de6d2765bc22680bf9b3309b3d5af552140d228b3f55ff831ecc"
+    "headline": "Why Boomers Ignored Amazon on Cyber Monday to Buy These 4 High-Yield Value Stocks",
+    "summary": "While shoppers chase doorbusters, retirees hunt a different kind of bargain: checks that arrive every month and keep growing. Four high-yield stocks fit the bill, but each hides a risk that could squeeze its payout.",
+    "url": "https://finnhub.io/api/news?id=1e11df4d9fb95a75134377be04b80a3c14016042e14b6435833ed5a6cd3c7082"
    },
    {
-    "time_utc": "2026-11-29T15:04+00:00",
+    "time_utc": "2026-11-30T14:26+00:00",
     "source": "Yahoo",
-    "headline": "Forget Electronics: These 4 High-Yield Dividend Stocks Are the Real Cyber Monday Steals",
-    "summary": "A new TV loses value the moment it ships, but some Cyber Monday buys pay you back every quarter. Four income stocks span tobacco, pipelines, real estate, and telecom, and each one faces a risk worth knowing before you click buy.",
-    "url": "https://finnhub.io/api/news?id=24367cde460d9375606ae8f55ffcb84f12112804e77fcda670abb03f233e25cc"
+    "headline": "7 Big Funds Bought AT&T Last Quarter, While 9 Sold. Who’s Right?",
+    "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the third quarter, 7 bought AT&T and 9 sold. GQG Partners’ sale of about $1.",
+    "url": "https://finnhub.io/api/news?id=0b5c47dc69ab0a75e8b772df25eec7fd990e4531061ff4d4723ba1906b68c658"
    },
    {
-    "time_utc": "2026-11-29T10:52+00:00",
-    "source": "SeekingAlpha",
-    "headline": "Verizon Earnings Reaffirm The Income Thesis",
-    "summary": "The bull case for Verizon: earnings, cash flow and guidance support the writer's bullish view after mid-single-digit gains and $1,420 in fresh income.",
-    "url": "https://finnhub.io/api/news?id=50ec52f41b7af94d486b1518f8267188f52e7ae7f9f3f97d775dbfa05386d9ff"
+    "time_utc": "2026-11-30T14:17+00:00",
+    "source": "Yahoo",
+    "headline": "AST SpaceMobile Just Dropped 36% in a Month: Should You Buy or Sell ASTS Stock After the Barclays Upgrade and Price Target Cut to $30?",
+    "summary": "Barclays just softened its stance on AST SpaceMobile, but a SpaceX push into phone service could turn carrier partners into rivals. Which side of the satellite-to-smartphone race does the stronger bet sit on?",
+    "url": "https://finnhub.io/api/news?id=61b392c90ff24646c3b594ff4b6bf218a7a02cf78af26fad1621d86891d27b25"
    },
    {
-    "time_utc": "2026-11-29T10:45+00:00",
-    "source": "SeekingAlpha",
-    "headline": "8 Barron's Big Better Bets (Than T-Bills) Outclass 15 'Safer' November DiviDogs",
-    "summary": "",
-    "url": "https://finnhub.io/api/news?id=298792463dba94a1dcfaf31a912dea6cb429e182cde3b859c3c426830b6baafc"
+    "time_utc": "2026-11-30T14:12+00:00",
+    "source": "Yahoo",
+    "headline": "Arete Sees 18% Downside in AT&T as SpaceX Comes for Its Phone Customers",
+    "summary": "Key TakeawaysArete Research downgraded AT&T to Sell from Neutral with a $19 price target, 18% below the stock’s price, and cut Verizon to Neutral the same day. Arete expects SpaceX to enter U.",
+    "url": "https://finnhub.io/api/news?id=9e4ea6c036f1545dff26fd5de9d3c202601df21e76525538412d2f4f6f3d4c87"
    }
   ],
   "PYPL": [
+   {
+    "time_utc": "2026-11-30T15:34+00:00",
+    "source": "Yahoo",
+    "headline": "Online Shoppers Spend a Record $13.1 Billion on Black Friday",
+    "summary": "Equity Insider News Commentary - E-commerce heads into Cyber Monday on a high. According to Reuters, shoppers spent a total of $13.1 billion online on Black Friday, up 11.1% from last year and ahead of Adobe's initial forecast of around $12.9 billion, as they splurged on electronics and toys. Active",
+    "url": "https://finnhub.io/api/news?id=1974a3321faf372f233d1d138642283dc67551e7454176a6a2a5758b815a4f5d"
+   },
+   {
+    "time_utc": "2026-11-30T15:03+00:00",
+    "source": "Yahoo",
+    "headline": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
+    "summary": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley outline the latest developments on a potential merger between Elon Musk's SpaceX (SPCX) and Tesla (TSLA).",
+    "url": "https://finnhub.io/api/news?id=5d4656a8137cd3f1ccce5f8778ac38d601d1100e6f4c975d069ae936cda8a97a"
+   },
+   {
+    "time_utc": "2026-11-30T14:56+00:00",
+    "source": "Yahoo",
+    "headline": "Brookfield Closes 10% Stake in $3.5B Hudson Square Portfolio",
+    "summary": "Brookfield now owns 10% of the $3.5 billion Hudson Square Properties portfolio and takes over operations from Hines after a decade.",
+    "url": "https://finnhub.io/api/news?id=69ebb2d50d10ee2fe4efc926d1324e8bb64cf5dee23194f8b438ddc2e54a5534"
+   },
    {
     "time_utc": "2026-11-30T12:21+00:00",
     "source": "Yahoo",
@@ -2074,16 +2179,16 @@
     "headline": "Why Is Wex (WEX) Up 0.5% Since Last Earnings Report?",
     "summary": "Wex (WEX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
     "url": "https://finnhub.io/api/news?id=c6d26d86751a057e4beba35648e732b8f472c2fdb726c40e63aad867ea851590"
-   },
-   {
-    "time_utc": "2026-11-27T13:00+00:00",
-    "source": "Benzinga",
-    "headline": "Mastercard Short Interest Rises Near August Peak",
-    "summary": "Mastercard Inc. (NYSE:MA) saw short sellers add to their positions as of the latest settlement date.Short interest rose 6.37% to 7.56 million shares as of the Nov. 13 settlement date, from 7.11 million at the Oct. 30",
-    "url": "https://finnhub.io/api/news?id=d197aaafcaba82f70e9045330896d2af926be4109d8b1c8c0c27fda51a422e63"
    }
   ],
   "GM": [
+   {
+    "time_utc": "2026-11-30T15:13+00:00",
+    "source": "Yahoo",
+    "headline": "Was Tesla Stock's Friday Rise Mostly Tesla's Own?",
+    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+    "url": "https://finnhub.io/api/news?id=09dc818e18dc6ca5a7ab6b6ba1697f27d1680b29a91c88389fffde124211b33c"
+   },
    {
     "time_utc": "2026-11-30T13:38+00:00",
     "source": "Yahoo",
@@ -2132,138 +2237,152 @@
     "headline": "Is the U.S. tariff wall here to stay? ING weighs in",
     "summary": "Investing.com -- U.S. protectionism is becoming increasingly difficult to reverse, with the Trump administration preparing another round of tariffs and legal challenges unlikely to dismantle existing trade barriers, according to ING.",
     "url": "https://finnhub.io/api/news?id=dc9108aae8f666d8362d705c021008965af6af5ca23109de02468074b5a8c6d5"
-   },
-   {
-    "time_utc": "2026-11-27T12:02+00:00",
-    "source": "Yahoo",
-    "headline": "Detroit’s Old Boys network met its match in General Motor's Mary Barra",
-    "summary": "From GM lifers to self-appointed pundits and garden variety misogynists, Barra’s appointment to CEO in 2014 brought out the worst in a lot of people.",
-    "url": "https://finnhub.io/api/news?id=12d59b2c5c30f52d86e343f27e14be0e23f62124fc8b71cf8e63c74573f9bf37"
    }
   ],
   "T": [
+   {
+    "time_utc": "2026-11-30T14:50+00:00",
+    "source": "Yahoo",
+    "headline": "Is Arete Wrong to Give Up on Verizon? It Sees SpaceX Winning 8% of Postpaid Phone Sign-Ups by 2030",
+    "summary": "Key TakeawaysArete Research downgraded Verizon to Neutral from Buy with a $50 price target because SpaceX could enter as a fourth US mobile carrier. The same note cut AT&T to Sell and named T-Mobile as a company SpaceX might buy.",
+    "url": "https://finnhub.io/api/news?id=0ace49d53f94914bfa4917cfab92ea9ca165c0efbb6230647392a2724318c5e5"
+   },
+   {
+    "time_utc": "2026-11-30T14:49+00:00",
+    "source": "Yahoo",
+    "headline": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat",
+    "summary": "The firm sees SpaceX launching as a fourth U.S. carrier in late 2028",
+    "url": "https://finnhub.io/api/news?id=1762698d4cfeddbd7a01d610351bba0f24bdf0bbd573d7b4bee5a8fac91d579e"
+   },
+   {
+    "time_utc": "2026-11-30T14:41+00:00",
+    "source": "Yahoo",
+    "headline": "Nike downgraded, Affirm upgraded: Wall Street's top analyst calls",
+    "summary": "Nike downgraded, Affirm upgraded: Wall Street's top analyst calls",
+    "url": "https://finnhub.io/api/news?id=6e96303de5f6dad844eb7868427c0bb213472da9938bca4c8df34c62f5d6ac34"
+   },
+   {
+    "time_utc": "2026-11-30T14:26+00:00",
+    "source": "Yahoo",
+    "headline": "7 Big Funds Bought AT&T Last Quarter, While 9 Sold. Who’s Right?",
+    "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the third quarter, 7 bought AT&T and 9 sold. GQG Partners’ sale of about $1.",
+    "url": "https://finnhub.io/api/news?id=0b5c47dc69ab0a75e8b772df25eec7fd990e4531061ff4d4723ba1906b68c658"
+   },
+   {
+    "time_utc": "2026-11-30T14:17+00:00",
+    "source": "Yahoo",
+    "headline": "AST SpaceMobile Just Dropped 36% in a Month: Should You Buy or Sell ASTS Stock After the Barclays Upgrade and Price Target Cut to $30?",
+    "summary": "Barclays just softened its stance on AST SpaceMobile, but a SpaceX push into phone service could turn carrier partners into rivals. Which side of the satellite-to-smartphone race does the stronger bet sit on?",
+    "url": "https://finnhub.io/api/news?id=61b392c90ff24646c3b594ff4b6bf218a7a02cf78af26fad1621d86891d27b25"
+   },
+   {
+    "time_utc": "2026-11-30T14:12+00:00",
+    "source": "Yahoo",
+    "headline": "Arete Sees 18% Downside in AT&T as SpaceX Comes for Its Phone Customers",
+    "summary": "Key TakeawaysArete Research downgraded AT&T to Sell from Neutral with a $19 price target, 18% below the stock’s price, and cut Verizon to Neutral the same day. Arete expects SpaceX to enter U.",
+    "url": "https://finnhub.io/api/news?id=9e4ea6c036f1545dff26fd5de9d3c202601df21e76525538412d2f4f6f3d4c87"
+   },
+   {
+    "time_utc": "2026-11-30T13:30+00:00",
+    "source": "Yahoo",
+    "headline": "Is It Worth Investing in Tutor Perini (TPC) Based on Wall Street's Bullish Views?",
+    "summary": "According to the average brokerage recommendation (ABR), one should invest in Tutor Perini (TPC). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
+    "url": "https://finnhub.io/api/news?id=9b8aa2c936471de784455de081ec71abb993af1a5c26082e9fcb0ac41b21bd43"
+   },
    {
     "time_utc": "2026-11-30T12:53+00:00",
     "source": "Yahoo",
     "headline": "Should You Buy AT&T Stock For Its Cash Flow?",
     "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
     "url": "https://finnhub.io/api/news?id=d9218898185ee75f0a675928348ce4d0d22129ee65ae396100abfb8fd7166928"
-   },
-   {
-    "time_utc": "2026-11-30T12:30+00:00",
-    "source": "Yahoo",
-    "headline": "Telecom Stocks Face SpaceX Threat — Arete Sees New Entrant Taking 8% Of US Postpaid Phone Gross Adds By 2030",
-    "summary": "SpaceX's entry could pressure market share, churn, and pricing for the three largest U.S. telecom providers, according to Arete.",
-    "url": "https://finnhub.io/api/news?id=1303c7b7b3b12e87c9bede9e82e426b9499b362571ef52638ff9c48155e8d966"
-   },
-   {
-    "time_utc": "2026-11-30T04:01+00:00",
-    "source": "SeekingAlpha",
-    "headline": "AT&T: The Investment Case Goes Beyond The Dividend",
-    "summary": "AT&T is a moderate-conviction Buy at $23.21, with a $27â$30 fair value and 12.85% projected annualized five-year returns.",
-    "url": "https://finnhub.io/api/news?id=8409f3d66a03face2113d36266561f2bcc7d379e19a08741aa2dc135ebc93572"
-   },
-   {
-    "time_utc": "2026-11-29T20:31+00:00",
-    "source": "Yahoo",
-    "headline": "EchoStar's Return on Capital Looks Incredible. Look Closer.",
-    "summary": "EchoStar turned a nine-month profit of $11.1 billion on a shrinking business. Where did the money actually come from?",
-    "url": "https://finnhub.io/api/news?id=7557d9f6335237b6969058d2b347b23a652ed7fe997bfd5d775e852801d2f5b2"
-   },
-   {
-    "time_utc": "2026-11-29T18:31+00:00",
-    "source": "Yahoo",
-    "headline": "Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
-    "summary": "Point72 piled into Microsoft last quarter, yet the move barely registers inside its enormous portfolio. What does a multi-manager giant know about sizing a big AI bet, and what can everyday retirement investors borrow from it?",
-    "url": "https://finnhub.io/api/news?id=dd0d8093c151a8ea16995fc842151242cf1b18a859417d747ac1eb372b983d38"
-   },
-   {
-    "time_utc": "2026-11-29T17:47+00:00",
-    "source": "Yahoo",
-    "headline": "Reinvesting Dividends Inside a Roth IRA: How Tax-Free Compounding Adds Up",
-    "summary": "Reinvesting every dividend dollar sounds like it dodges the IRS, but the agency still wants its cut. Six familiar stocks reveal how big the yearly bill gets, and which one costs more than its yield suggests.",
-    "url": "https://finnhub.io/api/news?id=b7a782b50f17de6d2765bc22680bf9b3309b3d5af552140d228b3f55ff831ecc"
-   },
-   {
-    "time_utc": "2026-11-29T10:45+00:00",
-    "source": "SeekingAlpha",
-    "headline": "8 Barron's Big Better Bets (Than T-Bills) Outclass 15 'Safer' November DiviDogs",
-    "summary": "",
-    "url": "https://finnhub.io/api/news?id=298792463dba94a1dcfaf31a912dea6cb429e182cde3b859c3c426830b6baafc"
-   },
-   {
-    "time_utc": "2026-11-29T09:36+00:00",
-    "source": "SeekingAlpha",
-    "headline": "AT&T Is A Black Friday Bargain With A Nice Dividend Yield",
-    "summary": "",
-    "url": "https://finnhub.io/api/news?id=1795470c8fd3a76746bf7d6c8e1f2c38fcf18fc8e7fb717e0be09bb5c32ca3af"
    }
   ],
   "KO": [
    {
-    "time_utc": "2026-11-30T13:33+00:00",
+    "time_utc": "2026-11-30T15:50+00:00",
     "source": "Yahoo",
-    "headline": "Coca-Cola Stock Rose Nearly 40% This Year. PepsiCo Didn't",
-    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-    "url": "https://finnhub.io/api/news?id=3fffa06b5b48dbf6d3311fd38edb23688042fd07c61769bc7e7bc9335d401984"
+    "headline": "I'd Put $1,000 Into This Dividend King to Start December and Never Sell",
+    "summary": "This shareholder-friendly company has stood the test of time.",
+    "url": "https://finnhub.io/api/news?id=e886a1168a2d6c0dbd8c43a211bcfc273b895df0a9819f311f21b03e4f2d942b"
    },
    {
-    "time_utc": "2026-11-30T12:37+00:00",
+    "time_utc": "2026-11-30T15:32+00:00",
     "source": "Yahoo",
-    "headline": "Heritage Foods CEO exits India dairy company",
-    "summary": "In a stock-exchange filing, the Indian dairy company said Kesavan will conclude his tenure at the close of business on 31 December.",
-    "url": "https://finnhub.io/api/news?id=98c85ac16ecc969d401dc8798b66ac33f544114e13708b17d5072d166352b6bf"
+    "headline": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+    "summary": "Sozzi Unleashed host Brian Sozzi kicks off the last trading day of a brutal November with the Nasdaq on pace for its worst November since 2008, and lays out what to watch as Jensen Huang testifies before lawmakers this week, from the stock's reaction to Huang taking it on the chin.",
+    "url": "https://finnhub.io/api/news?id=0718a72ec28b3bd1831e7d4e95e7cd74dd8bd58344d4f43eff86d89682b49d18"
    },
    {
-    "time_utc": "2026-11-30T12:17+00:00",
+    "time_utc": "2026-11-30T15:32+00:00",
     "source": "Yahoo",
-    "headline": "Coca-Cola, Chevron and Caterpillar Keep Raising Dividends Through Different Economic Cycles",
-    "summary": "Retirees who lean on a single industry for income risk a pay cut whenever it stumbles. Three Dow components spread that bet across soda, oil, and heavy machinery, but one of them swings far harder than the others.",
-    "url": "https://finnhub.io/api/news?id=dcbe9b63bf34e3ad8f170735c30a2676aa86c58305399bcfa5d81e2caa96ada8"
+    "headline": "Want Reliable Income? These 4 Consumer Staples Giants Have Raised Dividends for Over 50 Years",
+    "summary": "Toothpaste, soda, and snack chips keep selling in any economy, but not every dividend streak is equally safe. One of these four payout machines is cutting it close, and retirees should check which before they buy.",
+    "url": "https://finnhub.io/api/news?id=80cc197e1cdfc7013aba5288752f4620abf3747cba166961b582bf1f24f63d11"
    },
    {
-    "time_utc": "2026-11-30T12:00+00:00",
+    "time_utc": "2026-11-30T15:31+00:00",
     "source": "Yahoo",
-    "headline": "Acorns CEO: Cash isn't safe. The real risk is not investing",
-    "summary": "Acorns CEO Noah Kerner explains to Yahoo Finance Executive Editor Brian Sozzi why holding cash is quietly costing you, and why he considers not investing as one of the biggest financial risks.",
-    "url": "https://finnhub.io/api/news?id=3623f29c8552f92e12fce49da84df538e44fe8b898657e243d246ee704c4f0c6"
+    "headline": "The Dividend Stocks Berkshire Hathaway Owns, Ranked by Yield",
+    "summary": "Buffett's biggest dividend check comes from a stock whose payout hasn't grown since 2019, while a safer pick quietly raises its dividend every year. Before you copy Berkshire's playbook, see which of its five payers actually deserves your income dollars.",
+    "url": "https://finnhub.io/api/news?id=f94d8cdaf06faefc63e52e35c39273878c616a68dadaf66cb6d9d79ff400a96f"
    },
    {
-    "time_utc": "2026-11-30T11:00+00:00",
+    "time_utc": "2026-11-30T14:38+00:00",
     "source": "Yahoo",
-    "headline": "Acorns CEO: You should get to decide where your tax dollars go",
-    "summary": "Acorns CEO Noah Kerner explains his bold new startup, Accountable, to Yahoo Finance Executive Editor Brian Sozzi, which shows Americans exactly what their tax dollars fund and eventually lets them direct where that money goes.",
-    "url": "https://finnhub.io/api/news?id=dbaeb2ed3f18e5dddd2e8620390cad0bb3d992a677b6e75b0263086258b1d62e"
+    "headline": "6 Big Funds Bought PepsiCo Last Quarter, While 9 Sold. Who’s Right?",
+    "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, six bought PepsiCo and nine sold.",
+    "url": "https://finnhub.io/api/news?id=4d0e7c7f801529a2c655fae7a767b749e2cf20f4ee66a92e26d76a83c76f86a2"
    },
    {
-    "time_utc": "2026-11-30T00:13+00:00",
+    "time_utc": "2026-11-30T14:28+00:00",
     "source": "Yahoo",
-    "headline": "3 Australian Dividend Stocks With Yield Up To 3%",
-    "summary": "Central banks around the world are talking about further interest rate hikes as they try to keep inflation in check, which puts every income stream under a brighter spotlight. Reliable Australian dividend stocks can appear more attractive when cash rates and bond yields move. This article walks thro",
-    "url": "https://finnhub.io/api/news?id=56867d16167634ce30dfe6fcc69ff511c74cbb79de121594cf0bd382a2510bd6"
+    "headline": "7 Big Funds Bought Morgan Stanley Last Quarter, While 8 Sold. Who’s Right?",
+    "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 7 bought Morgan Stanley and 8 sold it.",
+    "url": "https://finnhub.io/api/news?id=8d138dcc058e8b7c29b705beeac3cd75ee7a86e3870f30643a6eb9b4823c27cc"
    },
    {
-    "time_utc": "2026-11-29T22:48+00:00",
+    "time_utc": "2026-11-30T14:01+00:00",
     "source": "Yahoo",
-    "headline": "Coca-Cola vs. Starbucks: Two Iconic Brands, but One Generates Nearly 6 Times More Profit. Which Stock Wins in 2027?",
-    "summary": "Coca-Cola is outpacing Starbucks in revenue growth and profitability, but their contrasting business models and valuations hold important implications for investors",
-    "url": "https://finnhub.io/api/news?id=ffe4b56d8a486c1ac5e17d1e249fb7f927600fa12553822649957b0f579b7ce1"
+    "headline": "4 Dividend Aristocrats Powering SCHD’s Unstoppable Payouts",
+    "summary": "Four consumer brands share decades of dividend raises, yet their cash cushions look nothing alike. One payout leaves almost no room for error, and another giant is not even in SCHD's latest filing. Which dividend would you trust?",
+    "url": "https://finnhub.io/api/news?id=0de803281dc27e7d77a822697fc0bb4c05ded0139f9e4fa2a984c1a0056b7d8e"
    },
    {
-    "time_utc": "2026-11-29T20:03+00:00",
+    "time_utc": "2026-11-30T13:57+00:00",
     "source": "Yahoo",
-    "headline": "Meet the Dividend Stock That Warren Buffett Backed for Decades. Here's Why Greg Abel Is Still Holding.",
-    "summary": "Does this long-time Berkshire Hathaway stock deserve a place in your portfolio?",
-    "url": "https://finnhub.io/api/news?id=8ea60b01b40e037ea860276a5ed464325b6b7cd4e56fc743f4a5e5e734cf2e39"
+    "headline": "4 ‘Forever’ Dow Dividend Stocks That Have Paid Retirees for Decades",
+    "summary": "Coca-Cola and J&J have surged this year while McDonald's has slid, and yields have shrunk with the rally. After checking payouts against cash flow, debt, and management's own words, one of these four dividends looks far shakier than the others.",
+    "url": "https://finnhub.io/api/news?id=90e77197b89b97dc912e30b21ab2267bc5242a4d6f998a24a1f0def980ed82f1"
    }
   ],
   "CMCSA": [
+   {
+    "time_utc": "2026-11-30T15:00+00:00",
+    "source": "Yahoo",
+    "headline": "Comcast Breaks Ground to Connect More Than 1,600 Connecticut Homes and Businesses",
+    "summary": "BERLIN, Conn., November 30, 2026--Comcast and ConneCTed Communities Grant Program start work to connect nearly 2,000 unserved and underserved homes and businesses across Connecticut",
+    "url": "https://finnhub.io/api/news?id=207caa48240facc957554c2a3f7507ff0efdf4ac359ce7bcc8986346932762e9"
+   },
+   {
+    "time_utc": "2026-11-30T14:33+00:00",
+    "source": "Yahoo",
+    "headline": "How Long Should You Wait For Comcast To Recover?",
+    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+    "url": "https://finnhub.io/api/news?id=1c74df52de12f32b19864591e65da85294525d166b413d845a132ff57457453f"
+   },
    {
     "time_utc": "2026-11-30T13:38+00:00",
     "source": "Yahoo",
     "headline": "David Einhorn and 9 Other Big Funds Bought Comcast Last Quarter, While 8 Sold. Who’s Right?",
     "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for Q3, 10 bought Comcast (CMCSA:NASDAQ) and 8 sold, and three of the sellers bought Netflix (NFLX:NASDAQ) in the same quarter. The buyers have the better case, since Comcast trades at 7.",
     "url": "https://finnhub.io/api/news?id=c5ffcd0e0a2f33d63e74e1b04d71df5859a72cde865dbc86688b3d31bf32efbe"
+   },
+   {
+    "time_utc": "2026-11-30T13:00+00:00",
+    "source": "Yahoo",
+    "headline": "Comcast Corporation (CMCSA) is Attracting Investor Attention: Here is What You Should Know",
+    "summary": "Zacks.com users have recently been watching Comcast (CMCSA) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
+    "url": "https://finnhub.io/api/news?id=5e4b19084a87737186134b2e2f24ba63fa9dd3bf39405866e67ebae466c80461"
    },
    {
     "time_utc": "2026-11-30T12:47+00:00",
@@ -2292,30 +2411,51 @@
     "headline": "Macy's 100-year tradition gets a $1 million advertising twist",
     "summary": "NBC is giving advertisers an unexpected benefit during Macy’s historic centennial parade.",
     "url": "https://finnhub.io/api/news?id=141e60d7f66730a0c4c69679fc0556ca1071500ee65f2bcac201a3d6fbdf394f"
-   },
-   {
-    "time_utc": "2026-11-27T18:29+00:00",
-    "source": "Yahoo",
-    "headline": "David Einhorn Bought These 3 Dividend Stocks Last Quarter",
-    "summary": "Key TakeawaysDavid Einhorn’s Greenlight Capital more than doubled its Comcast stake, added 55% to Viatris and opened a new position in SL Green Realty in the third quarter, its latest 13F shows. Comcast and Viatris both cover their dividends comfortably from free cash flow and trade at about 7x-8x f",
-    "url": "https://finnhub.io/api/news?id=a5d0a20716f816fda5d9a7d218ad56d95eb0b953a22d0f391e5293cc4872b715"
-   },
-   {
-    "time_utc": "2026-11-27T18:19+00:00",
-    "source": "Yahoo",
-    "headline": "Is Charter Stock Worth More Than Its Competitors?",
-    "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-    "url": "https://finnhub.io/api/news?id=eba13dfff2da41f148de1edfdcfdb2240ac0a4a918dd0829c2b3b38b011d082f"
-   },
-   {
-    "time_utc": "2026-11-27T16:30+00:00",
-    "source": "Yahoo",
-    "headline": "Liberty Global (LBTYB) Stock Is Up 9.5% Today in Broad Market Rally",
-    "summary": "Liberty Global's Class B shares rose 9.5% on Friday, Nov. 27, as the broader market rallied, with no company-specific news.",
-    "url": "https://finnhub.io/api/news?id=ba420af40793bb590d86a1fcd023093b49c0aaba07a5a011f388e22d843d68bf"
    }
   ],
   "PEP": [
+   {
+    "time_utc": "2026-11-30T15:47+00:00",
+    "source": "Yahoo",
+    "headline": "The 2026 Roth IRA Deadline Isn’t December 31. These 6 Dividend Stocks Show Why It Matters",
+    "summary": "Most savers assume the 2026 Roth window slams shut at year-end, and that misconception could cost them thousands in taxes. Six familiar dividend payers reveal how much a single account choice quietly takes from your income every year.",
+    "url": "https://finnhub.io/api/news?id=97f2fff03d4ec73ac7657dba44eb0228792ed42f08b57e0fc95b498b48fd928b"
+   },
+   {
+    "time_utc": "2026-11-30T15:32+00:00",
+    "source": "Yahoo",
+    "headline": "Want Reliable Income? These 4 Consumer Staples Giants Have Raised Dividends for Over 50 Years",
+    "summary": "Toothpaste, soda, and snack chips keep selling in any economy, but not every dividend streak is equally safe. One of these four payout machines is cutting it close, and retirees should check which before they buy.",
+    "url": "https://finnhub.io/api/news?id=80cc197e1cdfc7013aba5288752f4620abf3747cba166961b582bf1f24f63d11"
+   },
+   {
+    "time_utc": "2026-11-30T14:39+00:00",
+    "source": "Yahoo",
+    "headline": "PepsiCo vs. Monster Beverage: Which Stock Has the Winning Edge?",
+    "summary": "PepsiCo's diversified portfolio and lower valuation contrast with Monster Beverage's stronger earnings growth prospects, innovation and international momentum.",
+    "url": "https://finnhub.io/api/news?id=322c2d71eeddb97cf060647299979303f446a70e2faac85c736575c4b52a104f"
+   },
+   {
+    "time_utc": "2026-11-30T14:38+00:00",
+    "source": "Yahoo",
+    "headline": "6 Big Funds Bought PepsiCo Last Quarter, While 9 Sold. Who’s Right?",
+    "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, six bought PepsiCo and nine sold.",
+    "url": "https://finnhub.io/api/news?id=4d0e7c7f801529a2c655fae7a767b749e2cf20f4ee66a92e26d76a83c76f86a2"
+   },
+   {
+    "time_utc": "2026-11-30T14:01+00:00",
+    "source": "Yahoo",
+    "headline": "4 Dividend Aristocrats Powering SCHD’s Unstoppable Payouts",
+    "summary": "Four consumer brands share decades of dividend raises, yet their cash cushions look nothing alike. One payout leaves almost no room for error, and another giant is not even in SCHD's latest filing. Which dividend would you trust?",
+    "url": "https://finnhub.io/api/news?id=0de803281dc27e7d77a822697fc0bb4c05ded0139f9e4fa2a984c1a0056b7d8e"
+   },
+   {
+    "time_utc": "2026-11-30T13:42+00:00",
+    "source": "Yahoo",
+    "headline": "Is PepsiCo Stock Ready For Rising Input Costs?",
+    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+    "url": "https://finnhub.io/api/news?id=978f3dae532e43eaf5e29e16220591640c4ea568cd6f089077e13efafa07b049"
+   },
    {
     "time_utc": "2026-11-30T13:33+00:00",
     "source": "Yahoo",
@@ -2329,48 +2469,6 @@
     "headline": "Jones Soda Announces Appointment of Dr. Marianne O'Shea to Board of Directors",
     "summary": "Jones Soda Co. (CSE: JSDA) (OTCQB: JSDA) (\"Jones Soda\" or the \"Company\") announced the appointment of Dr. Marianne O'Shea to its Board of Directors. The appointment supports the Company's evolving strategy to expand its product portfolio into functional health and nutrition, including opportunities ",
     "url": "https://finnhub.io/api/news?id=86031115a5ac06f0a2ef60d173aa7ee3b8fb2fcfcad5815640d2562d70eb0fb4"
-   },
-   {
-    "time_utc": "2026-11-30T07:05+00:00",
-    "source": "SeekingAlpha",
-    "headline": "The One Chart That Completely Changed How I'm Investing For 2027",
-    "summary": "Analyst sees a neglected sector potentially outperforming into 2027, with three areas to capture AI upside and hedge a possible bubble burst.",
-    "url": "https://finnhub.io/api/news?id=364c96ffb1b1cc8be8272590bcf115ecbb2207dbf7778342b1c483b368d17f39"
-   },
-   {
-    "time_utc": "2026-11-29T23:59+00:00",
-    "source": "SeekingAlpha",
-    "headline": "PepsiCo: A 4% Dividend Yield, Discounted Valuation, And Early Signs Of Recovery",
-    "summary": "PepsiCo's North American volumes show early recovery as competitive pricing, marketing, and growth-category investments gain traction.",
-    "url": "https://finnhub.io/api/news?id=b18fe1a7e16ad491e06e1fb1436f5f19b405c1b69f45dd09560f2b9bbbee8300"
-   },
-   {
-    "time_utc": "2026-11-29T19:33+00:00",
-    "source": "Yahoo",
-    "headline": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
-    "summary": "A big check you can see today or a smaller one that gets a raise every year? Six household-name stocks and one uncomfortable inflation test reveal which choice a 62-year-old with $500,000 may regret.",
-    "url": "https://finnhub.io/api/news?id=973f555557678566b68212523032918356f91b3cf0b0d3e682233dfbaa293dfc"
-   },
-   {
-    "time_utc": "2026-11-29T19:17+00:00",
-    "source": "Yahoo",
-    "headline": "Here’s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
-    "summary": "A paid-off house still sends a bill every year, and it never stops growing. Some dividend stocks can cover it with room to spare, but the cheapest route to that income carries a catch that could cost you more than the tax itself.",
-    "url": "https://finnhub.io/api/news?id=cef1d564406e8f3867749844b11e9e25b3266da74995e02dc07c269a148cb3ff"
-   },
-   {
-    "time_utc": "2026-11-29T11:50+00:00",
-    "source": "Yahoo",
-    "headline": "A 72-Year-Old With $750,000 in Kimco Realty, McCormick and PepsiCo Collects $2,605 a Month in Dividends. How Safe Is Each Check?",
-    "summary": "Key TakeawaysA $750,000 portfolio split evenly across Kimco Realty, McCormick and PepsiCo pays about $31,300 a year in dividends at today’s prices. McCormick covers its dividend most comfortably, paying out 55% of its free cash flow over the twelve months to Aug.",
-    "url": "https://finnhub.io/api/news?id=ad50a8b5d496cc720e5c624a5a194e9264ca37a279d7f478e26be8ce43410464"
-   },
-   {
-    "time_utc": "2026-11-29T11:25+00:00",
-    "source": "Yahoo",
-    "headline": "Here's How Many PepsiCo Shares You'd Need for $1,000 a Year in Dividends",
-    "summary": "PepsiCo stock is a Dividend King.",
-    "url": "https://finnhub.io/api/news?id=d12244fe43e4333fc336628df7987e78116971ce973335c864ea51ac045d9655"
    }
   ],
   "ARKK": [
@@ -2477,6 +2575,13 @@
   ],
   "UPS": [
    {
+    "time_utc": "2026-11-30T14:13+00:00",
+    "source": "Yahoo",
+    "headline": "Did UPS Go Quiet On Its Old Business?",
+    "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+    "url": "https://finnhub.io/api/news?id=1809c19b1c42b3fe32a2de75c5ac131261393aa8f97c1063b3b89c380b7c360b"
+   },
+   {
     "time_utc": "2026-11-30T12:47+00:00",
     "source": "Yahoo",
     "headline": "These 3 Dividend Stocks Yield More Than 5%, but Their Core Businesses Are Shrinking",
@@ -2524,13 +2629,6 @@
     "headline": "Should Raised 2026 Outlook Require Action From UPS Investors?",
     "summary": "United Parcel Service raised its full year 2026 revenue outlook to about US$92.6b and adjusted operating profit guidance to US$8.75b after reporting third quarter revenue of US$22.85b across all three units and a 2.9% decline in adjusted earnings. Management highlighted premium services, healthcare ",
     "url": "https://finnhub.io/api/news?id=81d57d19b538c7f504f7ef26af588794dbf959634010b177ff532c56f4ba33a0"
-   },
-   {
-    "time_utc": "2026-11-27T21:52+00:00",
-    "source": "SeekingAlpha",
-    "headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
-    "summary": "Dividend Champions, Contenders and Challengers: this week's roundup lists companies that changed payouts and upcoming ex-dividend dates and pay dates.",
-    "url": "https://finnhub.io/api/news?id=7f5a7e214d69d543468aa4db0db96e64820b5ebff89b1a65861a47c9e5b89edc"
    }
   ],
   "PDD": [
@@ -2690,7 +2788,15 @@
     "url": "https://finnhub.io/api/news?id=55feed9dee46ee62689d896d39f273b01ef675803e7a31d8232b7a0ca41bcc66"
    }
   ],
-  "NCLH": [],
+  "NCLH": [
+   {
+    "time_utc": "2026-11-30T14:14+00:00",
+    "source": "Yahoo",
+    "headline": "2 Cruise Giants, RCL and NCLH: Which Is the Better Buy for Now?",
+    "summary": "Royal Caribbean and Norwegian Cruise Line pursue growth through strong bookings, fleet expansion and pricing strategies, but face different earnings, cost and debt challenges.",
+    "url": "https://finnhub.io/api/news?id=e2d0f982aacfd93e74ac5dcf7300a7c74dd51c0a4e3b5c3d31e751be7a129c50"
+   }
+  ],
   "XLU": [
    {
     "time_utc": "2026-11-30T09:10+00:00",
@@ -2753,6 +2859,20 @@
   ],
   "NEM": [
    {
+    "time_utc": "2026-11-30T14:09+00:00",
+    "source": "Yahoo",
+    "headline": "Gold's Brutal Three-Month Slide Faces Major Turning Point",
+    "summary": "A looming economic report could change the market's trajectory.",
+    "url": "https://finnhub.io/api/news?id=550d8184e1d333f202950faa45a665f8ccdfe80614430908620213c51edafcf4"
+   },
+   {
+    "time_utc": "2026-11-30T13:00+00:00",
+    "source": "Yahoo",
+    "headline": "Investors Heavily Search Newmont Corporation (NEM): Here is What You Need to Know",
+    "summary": "Recently, Zacks.com users have been paying close attention to Newmont (NEM). This makes it worthwhile to examine what the stock has in store.",
+    "url": "https://finnhub.io/api/news?id=0d22a17cf8729d777e3f4538e07cc352ea6fa9fc8fe1749ed5f6a8d0e240041e"
+   },
+   {
     "time_utc": "2026-11-30T12:25+00:00",
     "source": "Yahoo",
     "headline": "Newmont Stock Is Falling Less Than Gold This Time",
@@ -2793,20 +2913,6 @@
     "headline": "How Firm Is Newmont Stock's Floor As Costs Rise?",
     "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
     "url": "https://finnhub.io/api/news?id=085c27800e4146acd6d2f7529cc2cc02ae436491e270d572894e8cae2cbc21ab"
-   },
-   {
-    "time_utc": "2026-11-27T13:47+00:00",
-    "source": "Yahoo",
-    "headline": "Gold Doesn’t Pay Dividends, but These 3 Gold Mining Stocks Do",
-    "summary": "Record bullion prices have turned gold miners into cash machines, yet two of these three payers have cut income for shareholders before. Each runs a different payout policy, and one pays a bonus you should never budget around.",
-    "url": "https://finnhub.io/api/news?id=5e675cb00495168ee64af999cde2ecf19ef7e5169c94a8976f59705fcccb19dc"
-   },
-   {
-    "time_utc": "2026-11-27T11:45+00:00",
-    "source": "SeekingAlpha",
-    "headline": "Bullish Signals Appear Across The Precious Metals Sector",
-    "summary": "There were prominent reversal candles across the metals sector on Wednesday after metals prices dropped to silly oversold extremes at trendline targets.",
-    "url": "https://finnhub.io/api/news?id=18937a343ccd59c831df982683418b38b25c0d9716fdb9c953aebb8854dfa58d"
    }
   ]
  },
