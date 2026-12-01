@@ -1,7 +1,21 @@
 {
- "trigger": "scan-2026-12-01-v2-production",
- "updated_at": "2026-12-01T14:51:49+00:00",
+ "trigger": "scan-2026-12-01-manual-1045",
+ "updated_at": "2026-12-01T15:46:03+00:00",
  "market": [
+  {
+   "time_utc": "2026-12-01T15:28+00:00",
+   "source": "CNBC",
+   "headline": "Job openings rose in October to highest level in more than two years",
+   "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+   "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+  },
+  {
+   "time_utc": "2026-12-01T14:54+00:00",
+   "source": "Reuters",
+   "headline": "At least 100 migrants die as Senegal boat sinks off Mauritania - Reuters",
+   "summary": "At least 100 migrants die as Senegal boat sinks off Mauritania  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnRaNU5Selc5YjUwOEkwNXl2VFdQcW9kZlBhOGFNc3hlWVFyQndxYUcxdzZfeEpLZkNKd29fMDdKSElyNEpXaGU1a1I3WVV3eUR0eHFIaXMzbEdGR1hocU84UXllMDJULVFwMjJSbVozc2UxOVlvVjdxTGNPWWQwZElRRTZHS3I4dHA4a1pja19HNDVDaDdLSGRFMVZYRVhuV2U4aklVVmEtdDdfUWxEd2ZRSkl5SjZM?oc=5"
+  },
   {
    "time_utc": "2026-12-01T14:20+00:00",
    "source": "CNBC",
@@ -22,6 +36,13 @@
    "headline": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
    "summary": "Jensen Huang is testifying before the House on Tuesday, while Nvidia holds its GTC Washington conference.",
    "url": "https://www.cnbc.com/investingclub/2026/12/01/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html"
+  },
+  {
+   "time_utc": "2026-12-01T13:48+00:00",
+   "source": "Reuters",
+   "headline": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier - Reuters",
+   "summary": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5"
   },
   {
    "time_utc": "2026-12-01T13:11+00:00",
@@ -101,6 +122,13 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNREhoNWZtUWFuN0d2bTBZUmFPNUNvWjFLWUJ4cjdTYVAzRUVDWjFlUHJHdVZIb2tIc3UzeGFRT1FtekM5cFRjeF9fejFJRkJvblF6aTRXQUluaExpTWtEd0xGNHRGdTZYTXdHazBkcVRxdlVzc2dTelpYanpTaWtUVlN4SENpdw?oc=5"
   },
   {
+   "time_utc": "2026-12-01T11:32+00:00",
+   "source": "Reuters",
+   "headline": "Iran says three tankers hit naval mines near the Strait of Hormuz - Reuters",
+   "summary": "Iran says three tankers hit naval mines near the Strait of Hormuz  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0F2OTdEd21jeGJpVHFLWjZ5YkE1UG5iVEtlVEVlNDBWT2V1b0JPS3N0SWlxbzdjbmtpLWNtc0hEZzM2bHBGdUw5aHQ3TnRSdXJlRnNmYk5sVVRLLUpPTnhJTHJLME9UeExXcmRUUDgzX215cEk0OWFGOXM2WkRxNmtSSHFNbWJ1UnctdFpQRm9WNUJUZ1UzeXZIemJYeFcwZm1RSzJ3bEJpYVhJRXBuaDJ3?oc=5"
+  },
+  {
    "time_utc": "2026-12-01T11:31+00:00",
    "source": "Reuters",
    "headline": "Russian missile and drone strikes kill four in Kyiv - Reuters",
@@ -157,13 +185,6 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5"
   },
   {
-   "time_utc": "2026-12-01T08:30+00:00",
-   "source": "Reuters",
-   "headline": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier - Reuters",
-   "summary": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier  Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5"
-  },
-  {
    "time_utc": "2026-12-01T07:29+00:00",
    "source": "Reuters",
    "headline": "RBI eases FX curbs, restores half of oil refiners' dollar demand to market - Reuters",
@@ -206,6 +227,13 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5"
   },
   {
+   "time_utc": "2026-12-01T03:59+00:00",
+   "source": "Reuters",
+   "headline": "Vietnam seeks to speed up rooftop solar development as power demand rises - Reuters",
+   "summary": "Vietnam seeks to speed up rooftop solar development as power demand rises  Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVDBvc0IxUXlELVRoeHRibGlFeXEzbHBsQ0tOUk9odmNwbXV5LTREZFZTcTF5eVpIVDh3U25Ga0JPeVc5UUxNblBFdTNCd1BqaHJuLVVlLXhxR2hsQ01JOWhhOUIzUGdrdmhOQzZoSDRRbVRSREtyRlY4MDdsTWowWjh4NVM4WW9TbTd6ak1GdU9lcVdYdXZxVElWZVlnMUgydThDX1cxVXAyeDdtMDVPb3l0NmNsS09hRWdV?oc=5"
+  },
+  {
    "time_utc": "2026-12-01T03:35+00:00",
    "source": "Reuters",
    "headline": "Indian rupee slips after RBI asks oil firms to partly tap market for dollars - Reuters",
@@ -215,8 +243,8 @@
   {
    "time_utc": "2026-12-01T03:11+00:00",
    "source": "Reuters",
-   "headline": "AI demand fires up factories in most of Europe and Asia in November - Reuters",
-   "summary": "AI demand fires up factories in most of Europe and Asia in November  Reuters",
+   "headline": "GLOBAL ECONOMY AI demand fires up factories worldwide in November - Reuters",
+   "summary": "GLOBAL ECONOMY AI demand fires up factories worldwide in November  Reuters",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWU9sdmVOQXM2Wnh5aFM5d2hCRktUal9WU1ZTNjc2OTVKVnZlaXZtbFAxOThzUU15MmwweHd6ZndFbExJbFc1WWRDV00waTl3djNKREhuSDNfZmI1MUZrY2R0OHRmXzhXbFo1SEN4N1gzOEVZYjZNVTJ2bDJXV1l1MGVJTlg1UWVjVkpDV3NaN3lIaFdsVmczdmtNVFdaamkxZk9WN0kxc2pLNjhHZWpTb1hZUmZSRVptd1ItQjljRDhnVkFsWVE?oc=5"
   },
   {
@@ -250,8 +278,8 @@
   {
    "time_utc": "2026-12-01T01:45+00:00",
    "source": "Reuters",
-   "headline": "Oil rises nearly 3% as Mideast disruptions counter supply glut concern - Reuters",
-   "summary": "Oil rises nearly 3% as Mideast disruptions counter supply glut concern  Reuters",
+   "headline": "Oil rises over 3% as Mideast disruptions counter supply glut concern - Reuters",
+   "summary": "Oil rises over 3% as Mideast disruptions counter supply glut concern  Reuters",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28?oc=5"
   },
   {
@@ -393,34 +421,6 @@
    "headline": "Saudi-led coalition says Yemen's Houthis attacked gas facility - Reuters",
    "summary": "Saudi-led coalition says Yemen's Houthis attacked gas facility  Reuters",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlc2Nk9kWklEYjBmdk1udVYtVFJyRjhZaGg2cnN6Q2VVdWhIaVZyWEdNbjhaeVZPZzhCaDQxdHpmdHFENDA2NlRvX0hQVkY3QWhvRTBrOXNncVlmRnFuUlROVzRsS3J1RklzSEltMG9fZm04cnFfUlJPbG4wamluWmFnYXFBYWlTSFVfUmtiTTBYNEFvdjE0bXdVY0szVWN2QjJubFFQckVuZmljOFdHQmk5TkdVdw?oc=5"
-  },
-  {
-   "time_utc": "2026-11-30T20:53+00:00",
-   "source": "CNBC",
-   "headline": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
-   "summary": "Shoppers turned out in force on Friday, a promising sign for retailers heading into the year's most important sales stretch.",
-   "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html"
-  },
-  {
-   "time_utc": "2026-11-30T20:08+00:00",
-   "source": "Reuters",
-   "headline": "US issues advisory saying China is riskier for business - Reuters",
-   "summary": "US issues advisory saying China is riskier for business  Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5"
-  },
-  {
-   "time_utc": "2026-11-30T19:51+00:00",
-   "source": "CNBC",
-   "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-   "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
-   "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
-  },
-  {
-   "time_utc": "2026-11-30T19:32+00:00",
-   "source": "Reuters",
-   "headline": "US farmers won't receive fuel aid until 2027, says farm agency - Reuters",
-   "summary": "US farmers won't receive fuel aid until 2027, says farm agency  Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSE1HekgwbElnMEF6a09kWnJacFloLWp6VDVlSjhUQnI1ckljcHpnbUlQanFhbGxJUXZCMFZnbVpwcXBhSjhRREpYX0U0dGhsbXhDSWpDdGtzemhoZ3p1a1VCY2RNTzVtcFRjWWtPdkdjLXVGLVVMWC0zZ1ZwZHpzbWhDazdpVWZDVHV2MEhlX1pqYTlQYTdRQ0I0d0dYbl9Dd29RMW1XTThqUHplMXRtOHZR?oc=5"
   }
  ],
  "tickers": {
@@ -784,6 +784,13 @@
     "url": "https://finnhub.io/api/news?id=660d7663c1a87bdb3190185d9bd802a72173afeea503de62e683ac14613f04bb"
    },
    {
+    "time_utc": "2026-12-01T10:34+00:00",
+    "source": "Benzinga",
+    "headline": "Supermicro Rises on Tech Rally, Unveils 2.95PB Storage Server and Ramps DCBBS Production",
+    "summary": "Super Micro Computer Inc. (NASDAQ: SMCI) shares are trading higher Tuesday following two product announcements and a broader tech rally.",
+    "url": "https://finnhub.io/api/news?id=a3357915cf1ea442da282bad8ade2a0a9f227a5a7ddb8294385028412959774e"
+   },
+   {
     "time_utc": "2026-12-01T06:41+00:00",
     "source": "Yahoo",
     "headline": "Scott Galloway: Nvidia’s Board “May Go Down as the Second Worst Board in History.” Here’s What It Missed",
@@ -803,13 +810,6 @@
     "headline": "Trump Rules Out Blackwell Chips for China Days Before Huang Testifies. Here’s What Nvidia Still Has at Stake",
     "summary": "Key TakeawaysTrump said China shouldn’t have Nvidia’s Blackwell chips, days before Jensen Huang faces Congress. Nvidia’s outlook already excludes China data-center sales.",
     "url": "https://finnhub.io/api/news?id=f4b4ef14d8e8e00d0ac9b344f088e23777cbef082db508b987a5d8a78bdf4c67"
-   },
-   {
-    "time_utc": "2026-11-30T23:15+00:00",
-    "source": "Yahoo",
-    "headline": "Nvidia Tightens Export Controls a Day Before Huang Faces Lawmakers Who Are “Together Livid” About It",
-    "summary": "Key TakeawaysNvidia expanded its export-control compliance programs on Monday, days after it reportedly told Dell and Supermicro to stop shipping servers to four Southeast Asian countries. Nvidia is now enforcing the new Commerce Department rule itself, so the $44 billion to $62 billion Jefferies se",
-    "url": "https://finnhub.io/api/news?id=b578924e2d7f88d55a0222f467373cf2a127d2f8b145545ee4aa9fe32a01d25f"
    }
   ],
   "UAL": [
@@ -1009,6 +1009,13 @@
     "url": "https://finnhub.io/api/news?id=6737010be08f2163edb916a52788e15e87e2dd1f80b792932ef5a38779c617b6"
    },
    {
+    "time_utc": "2026-12-01T10:41+00:00",
+    "source": "Benzinga",
+    "headline": "Bloom Energy Bulls Vs. Bears: How Much Of The SpaceX Deal Is In The Stock?",
+    "summary": "Bloom Energy stock jumps on a report SpaceX may use its fuel cells for a $24B Texas AI data center, but valuation risks remain.",
+    "url": "https://finnhub.io/api/news?id=448cfc45788807dc6a264ec9230bf4e745fb7dafb345f28a58229df64ff9ca56"
+   },
+   {
     "time_utc": "2026-12-01T10:09+00:00",
     "source": "Yahoo",
     "headline": "Is Oracle (ORCL) Undervalued After Rising Debt And AI Spending Raise Credit Risk?",
@@ -1028,13 +1035,6 @@
     "headline": "Should You Buy Oracle Stock Before Dec. 14?",
     "summary": "The tech giant reports earnings in a few weeks.",
     "url": "https://finnhub.io/api/news?id=2e71613f6798c1e9525d98142e9ca57cb67c572a1e8a66216689d8ef3c1cc021"
-   },
-   {
-    "time_utc": "2026-12-01T06:52+00:00",
-    "source": "Benzinga",
-    "headline": "Why Is Bloom Energy Stock Soaring Tuesday?",
-    "summary": "Bloom Energy (BE) stock climbs nearly 7% premarket after reports SpaceX plans to deploy 4.3 GW of its fuel cells in Texas.",
-    "url": "https://finnhub.io/api/news?id=e969fc5c49ac6bb71aed0202e09bfb85995033f2ccd7fef406026707e49789dd"
    }
   ],
   "XLF": [
