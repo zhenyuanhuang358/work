@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T18:39:53+00:00",
+ "updated_at": "2026-12-01T14:53:09+00:00",
  "source": "BLS API",
  "indicators": {
   "payrolls": {
@@ -8,9 +8,9 @@
    "previous_recomputed": 60.0,
    "unit": "千人",
    "release_et": "2026-12-04T08:30:00-05:00",
-   "forecast": "92K",
+   "forecast": "94K",
    "ff_previous": "165K",
-   "surprise": 73.0
+   "surprise": 71.0
   },
   "unrate": {
    "month": "2026-10",
@@ -52,5 +52,5 @@
   }
  },
  "errors": [],
- "trigger": "scan-2026-11-30-cash-confirmed"
+ "trigger": "scan-2026-12-01-v2-production"
 }
