@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T15:47:21+00:00",
+ "updated_at": "2026-12-02T14:43:19+00:00",
  "schedule": [
   {
    "time": "2026-12-01T10:00:00-05:00",
@@ -17,7 +17,7 @@
   {
    "time": "2026-12-04T08:30:00-05:00",
    "title": "Non-Farm Employment Change",
-   "forecast": "94K",
+   "forecast": "92K",
    "previous": "165K"
   },
   {
@@ -29,7 +29,7 @@
  ],
  "board": [
   {
-   "time_utc": "2026-11-30T22:00+00:00",
+   "time_utc": "2026-11-30T05:00+00:00",
    "title": "Bowman, Supervision and Regulation",
    "where": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C. ",
    "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm"
@@ -41,9 +41,43 @@
    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
   }
  ],
- "headlines": [],
- "errors": [
-  "gnews Bowman: HTTPError('429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bowman%22+Fed+when%3A2d&"
+ "headlines": [
+  {
+   "speaker": "Bowman",
+   "time_utc": "2026-12-01T23:29+00:00",
+   "source": "NewsCord",
+   "headline": "Michelle Bowman Says Fed Stablecoin Rules Likely Won’t Be Final Before GENIUS Act: what 5 outlets left out - NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU2xGLUZXWWpQa29adlYxOTJ2Wk5DZkxqZU9UbDI1ZVlqV3JSX3JFdXhSR0N3bjJWWXUzb0dnbFZFY24zZmY3Q1ZEa09wNV83NnZUTEdOSFhlVEZZRWlqVWtvd3FYcEdyekZmSnZ2RkpzNENuV050ejRvWVRwN05TODJwbjk1UmhMQWdnUFUwNjROaDlrSXI1TmM1b0lDaFlxd3JtUUdnNWFubzJtOUR2M05Nekt6eHpubjk3cmZMcW90NEVFNDFyZHdKRFNwWUV1NTBRZWM1SWJkZXlLTnA5cXNvMGpYeUY4ZHc?oc=5"
+  },
+  {
+   "speaker": "Bowman",
+   "time_utc": "2026-12-01T22:25+00:00",
+   "source": "TradingView",
+   "headline": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQXh6b21ndVJOd0dyN0RkQ2lubVB1WGp0YlFubWFaaXlJQURDSVNMR1pSZkMtLTM2WTFXQUtvR2ZIaW5uQjNleG9PQmJsVG5wLUx3c2dmVGRFREdsOHpHVXhIU2JCWml0di04WnJTWkJYMmtVdWFOUE5uUVI4cVBkbF9VSzBpNURzb1pKQmJkTVNnV3JkcmQ3QVBhUzZGS2l3dDEtMV9uZzhJMHYySXdPdTBIY2p2ZTVmWk9jREpVV0Nub1c0QWRsSldR?oc=5"
+  },
+  {
+   "speaker": "Bowman",
+   "time_utc": "2026-12-01T18:53+00:00",
+   "source": "Latin Times",
+   "headline": "Fed's Bowman Says Final Big-Bank Capital Rules Are Due by Year-End, Though No Vote Date Is Set - Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbUJ4M05ReDlUblo1RHVVQzBxNGdrSW1DdkNPTHNjNlhPVUxSeGdudWRWYXNJSGxtLWJuU1pVd2tSWHRlMEx6RWx3VnZwX2Q4QnJXV1hNZ2dDTWQ4LWlWRll0NFlMZERhWnVsa0RCVTNydVc2T01TUjBLODc1N1lTS3VJcUg4QWxVY3FCU3VB?oc=5"
+  },
+  {
+   "speaker": "Bowman",
+   "time_utc": "2026-12-01T16:25+00:00",
+   "source": "Kitco",
+   "headline": "Bowman: Fed set to finalize 'Basel' bank capital rules by end of year - Kitco",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMURUQW9vZW83THVDbjhEbHFMV1dGWXllLWQxdW9rQ0RHeVFZU1ppZjhvVUJidDRJQ2FiNzItcHpGSUhZQ0tQWHVaWFlJZFFRZ3ZNaWFad20zOUx2aHFjWlpmYTlweFVTOVRwSnNWVktPRk5kT2dEVXd4NnFpeFZpSS1pRVVFNkJvZ0tjX01rSnhEWkpKTlNKRGFIbzJsUDRoOWNyNjA3LV9LVG9F?oc=5"
+  },
+  {
+   "speaker": "Bowman",
+   "time_utc": "2026-11-30T22:18+00:00",
+   "source": "Bloomberg.com",
+   "headline": "Fed’s Bowman to Finalize Basel Plan Soon in Win for Wall Street - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnB0MnFfOVVPeENrSEo3cm4tX2N5RXhvZUpQTU1JV25YbUNPN0o2T2MwVmROejFsYl9GU0VhVHpyN1dYbDBRb0J4MlR0SnFvRkJEa01XVHcyaUdnc1ZfYXBSV1NjeXk5eDNRWkg4R1AzQzhqcWRVYlp3a0lna2pISmFPckdJTTNzenZuY2J4WnNaSGtpLTE0ZDdjekNQam56bFFsSHltX2JJV2JkbkVuVjlfMEs?oc=5"
+  }
  ],
- "trigger": "scan-2026-12-01-manual-1045"
+ "errors": [],
+ "trigger": "scan-2026-12-02-v2-production"
 }
