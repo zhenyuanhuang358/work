@@ -3,8 +3,9 @@
 
 为什么有它：期权报价曾是 COO 期权流水线唯一要用户手动截图的数据（2026-10-29 首跑发现）。
 数据源（2026-10-29 在 Actions 上实测两源同一合约 bid/ask 基本一致，均约 15 分钟延迟）：
-  主：CBOE 官方延迟报价 JSON —— 交易所发布，带报价时间戳与希腊字母
-  兜底：yfinance option_chain —— 抓价脚本已在用，零新依赖；无时间戳
+  主：CBOE 官方延迟报价 JSON —— 交易所发布，带报价时间戳与希腊字母（需浏览器指纹与请求头）
+  备一：Nasdaq 期权链 JSON —— 带 ET 报价时间戳（AS OF ... ET）与双边买卖价，同价口径一致
+  备二：yfinance option_chain —— 抓价脚本已在用，零新依赖；无时间戳（仅供非定价参考）
 只存买卖价等原始字段，不信任任一源自带的 IV（两源算法不同，UBER 同一合约 64% vs 67%）；
 IV 一律由 tools/option_quote.py 从中间价反解，口径与「平台报价反解」一致（profile 1.1x）。
 """
@@ -12,26 +13,113 @@ import json
 import math
 import re
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 import requests
 import yfinance as yf
 
+try:
+    from curl_cffi import requests as _curl_requests
+except ImportError:
+    _curl_requests = None
+
 OCC = re.compile(r"^([A-Z.]+)(\d{6})([CP])(\d{8})$")
+
+
+NASDAQ_OCC = re.compile(r"(\d{6})([CP])(\d{8})$", re.I)
+NASDAQ_LAST = re.compile(
+    r"\$?([\d,]+(?:\.\d+)?)\s*\(AS OF\s+([A-Z]{3}\s+\d{1,2},\s+\d{4}\s+\d{1,2}:\d{2}\s*[AP]M)\s+(?:ET|EST|EDT)\)",
+    re.I,
+)
+NASDAQ_SPOT_ONLY = re.compile(r"\$?([\d,]+(?:\.\d+)?)")
+ET = ZoneInfo("America/New_York")
+ETF_HINTS = {
+    "SPY", "QQQ", "IWM", "TLT", "GLD", "SLV", "HYG", "USO", "XLE", "XLF",
+    "GDX", "XLP", "FXI", "EWZ", "KRE", "EEM", "ARKK", "XLU", "DIA", "SMH",
+}
+CHROME_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+_SESSION = None
+_CBOE_403_STREAK = 0
 
 
 def now():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
+def _get_session(reset=False):
+    global _SESSION
+    if _SESSION is not None and not reset:
+        return _SESSION
+    sess = _curl_requests.Session(impersonate="chrome") if _curl_requests else requests.Session()
+    if not _curl_requests:
+        sess.headers.update(CHROME_HEADERS)
+    _SESSION = sess
+    return _SESSION
+
+
+def _num(val):
+    if val is None:
+        return None
+    s = str(val).strip().replace(",", "")
+    if not s or s == "--":
+        return None
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
+def _int(val, default=0):
+    n = _num(val)
+    return int(round(n)) if n is not None else default
+
+
+def _parse_nasdaq_last(text):
+    if not text:
+        return None, None
+    m = NASDAQ_LAST.search(text)
+    if m:
+        spot = float(m.group(1).replace(",", ""))
+        ts_raw = " ".join(m.group(2).split()).title()
+        try:
+            dt_et = datetime.strptime(ts_raw, "%b %d, %Y %I:%M %p").replace(tzinfo=ET)
+            return spot, dt_et.astimezone(timezone.utc).isoformat(timespec="seconds")
+        except ValueError:
+            return spot, None
+    sm = NASDAQ_SPOT_ONLY.search(text)
+    return (float(sm.group(1).replace(",", "")), None) if sm else (None, None)
+
+
 def from_cboe(t, pick, right, band):
-    # 关注清单扩到 60 只（2026-11-05）：CBOE 会对连续请求回 429，退避重试
+    global _CBOE_403_STREAK
+    if _CBOE_403_STREAK >= 3:
+        raise RuntimeError("CBOE 连续返回 403，跳过以加速切换到备用源")
+    # 关注清单扩到 60 只（2026-11-05）：CBOE 会对连续请求回 429，且 Cloudflare 会拦截裸 UA
+    headers = {**CHROME_HEADERS, "Referer": "https://www.cboe.com/", "Origin": "https://www.cboe.com"}
+    url = f"https://cdn-api.cboe.com/api/global/delayed_quotes/options/{t}.json"
+    r = None
     for i in range(6):
-        r = requests.get(f"https://cdn.cboe.com/api/global/delayed_quotes/options/{t}.json",
-                         timeout=30, headers={"User-Agent": "Mozilla/5.0"})
-        if r.status_code != 429:
-            break
-        time.sleep(2 ** i)
+        sess = _get_session(reset=(i > 0 and r is not None and r.status_code == 403))
+        r = sess.get(url, timeout=30, headers=headers)
+        if r.status_code == 429:
+            time.sleep(2 ** i)
+            continue
+        if r.status_code == 403 and i == 0 and _CBOE_403_STREAK == 0:
+            time.sleep(0.5)
+            continue
+        break
+    if r.status_code == 403:
+        _CBOE_403_STREAK += 1
+    else:
+        _CBOE_403_STREAK = 0
     r.raise_for_status()
     j = r.json()
     data = j["data"]
@@ -53,6 +141,68 @@ def from_cboe(t, pick, right, band):
     # CBOE 顶层 timestamp 是 UTC（2026-10-29 实测：14:39:11 对应运行时刻 14:39:35Z）；
     # 而每个合约的 last_trade_time 是美东时间——两者口径不同，别混用
     return {"source": "cboe", "quote_time_utc": j.get("timestamp"), "spot": spot, "rows": rows}
+
+
+def from_nasdaq(t, pick, right, band, date_range=None):
+    headers = {**CHROME_HEADERS, "Referer": "https://www.nasdaq.com/"}
+    today = datetime.now(timezone.utc).date()
+    lo_d, hi_d = date_range or ((today + timedelta(days=1)).isoformat(), (today + timedelta(days=60)).isoformat())
+    classes = ("etf", "stocks") if t.upper() in ETF_HINTS else ("stocks", "etf")
+    sess = _get_session()
+    data = None
+    raw_rows = []
+    for ac in classes:
+        url = (
+            f"https://api.nasdaq.com/api/quote/{t}/option-chain"
+            f"?assetclass={ac}&limit=9999&fromdate={lo_d}&todate={hi_d}"
+        )
+        r = sess.get(url, timeout=30, headers=headers)
+        r.raise_for_status()
+        payload = (r.json() or {}).get("data") or {}
+        candidate_rows = ((payload.get("table") or {}).get("rows")) or []
+        if candidate_rows:
+            data = payload
+            raw_rows = candidate_rows
+            break
+    if not raw_rows or not data:
+        return {"source": "nasdaq", "quote_time_utc": None, "spot": None, "rows": []}
+
+    spot, quote_time_utc = _parse_nasdaq_last(data.get("lastTrade"))
+    if spot is None:
+        raise ValueError(f"Nasdaq 缺少现价：{data.get('lastTrade')!r}")
+
+    rows = []
+    for nr in raw_rows:
+        dd = nr.get("drillDownURL") or ""
+        m = NASDAQ_OCC.search(dd)
+        if not m:
+            continue
+        ymd, _, k_str = m.groups()
+        e = f"20{ymd[:2]}-{ymd[2:4]}-{ymd[4:]}"
+        if not pick(e):
+            continue
+        k = int(k_str) / 1000
+        if abs(k / spot - 1) > band:
+            continue
+        for rt, prefix in (("P", "p_"), ("C", "c_")):
+            if rt not in right:
+                continue
+            bid = _num(nr.get(prefix + "Bid"))
+            ask = _num(nr.get(prefix + "Ask"))
+            if bid is None and ask is None:
+                continue
+            rows.append({
+                "expiry": e,
+                "right": rt,
+                "strike": k,
+                "bid": bid if bid is not None else 0.0,
+                "ask": ask if ask is not None else 0.0,
+                "delta": None,
+                "oi": _int(nr.get(prefix + "Openinterest"), 0),
+                "volume": _num(nr.get(prefix + "Volume")),
+                "last_trade": None,
+            })
+    return {"source": "nasdaq", "quote_time_utc": quote_time_utc, "spot": spot, "rows": rows}
 
 
 def from_yf(t, pick, right, band):
@@ -114,11 +264,23 @@ def main():
         trig = open("price_fetch_trigger.txt").read().strip()
     except OSError:
         trig = None
+    dates = [datetime.fromisoformat(e).date() for e in fixed]
+    if lo is not None:
+        dates.append(today + timedelta(days=lo))
+    if hi is not None:
+        dates.append(today + timedelta(days=hi))
+    nasdaq_range = (min(dates).isoformat(), max(dates).isoformat()) if dates else None
+
+    def _from_nasdaq(t, pick_fn, rt, bd):
+        return from_nasdaq(t, pick_fn, rt, bd, date_range=nasdaq_range)
+
+    _from_nasdaq.__name__ = "from_nasdaq"
+
     out = {"updated_at": now(), "trigger": trig, "watch": w, "tickers": {}}
     for t in w["tickers"]:
         time.sleep(0.4)
         errs = []
-        for fn in (from_cboe, from_yf):
+        for fn in (from_cboe, _from_nasdaq, from_yf):
             try:
                 res = fn(t, pick, right, band)
                 if res["rows"]:
