@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T14:43:19+00:00",
+ "updated_at": "2026-12-02T15:26:20+00:00",
  "schedule": [
   {
    "time": "2026-12-01T10:00:00-05:00",
@@ -44,17 +44,17 @@
  "headlines": [
   {
    "speaker": "Bowman",
+   "time_utc": "2026-12-01T23:55+00:00",
+   "source": "BigGo Finance",
+   "headline": "Fed's Bowman Signals Stablecoin Rulemaking Could Slip Past GENIUS Act Deadline - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzQW0wbUd2TnJrdmwxN0JYQ255eTBjcUxMOXh1d0t3dDV6aUhrenhkS3dDRGdJb0FwSjM5MGphQzNObTdnejI0U3VIa2dQRmJONGZmQXlObWFlSkpUMlJYcjNDVE92bHdJYzBUVUhwc0NxcF84WHc?oc=5"
+  },
+  {
+   "speaker": "Bowman",
    "time_utc": "2026-12-01T23:29+00:00",
    "source": "NewsCord",
    "headline": "Michelle Bowman Says Fed Stablecoin Rules Likely Won’t Be Final Before GENIUS Act: what 5 outlets left out - NewsCord",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU2xGLUZXWWpQa29adlYxOTJ2Wk5DZkxqZU9UbDI1ZVlqV3JSX3JFdXhSR0N3bjJWWXUzb0dnbFZFY24zZmY3Q1ZEa09wNV83NnZUTEdOSFhlVEZZRWlqVWtvd3FYcEdyekZmSnZ2RkpzNENuV050ejRvWVRwN05TODJwbjk1UmhMQWdnUFUwNjROaDlrSXI1TmM1b0lDaFlxd3JtUUdnNWFubzJtOUR2M05Nekt6eHpubjk3cmZMcW90NEVFNDFyZHdKRFNwWUV1NTBRZWM1SWJkZXlLTnA5cXNvMGpYeUY4ZHc?oc=5"
-  },
-  {
-   "speaker": "Bowman",
-   "time_utc": "2026-12-01T22:25+00:00",
-   "source": "TradingView",
-   "headline": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQXh6b21ndVJOd0dyN0RkQ2lubVB1WGp0YlFubWFaaXlJQURDSVNMR1pSZkMtLTM2WTFXQUtvR2ZIaW5uQjNleG9PQmJsVG5wLUx3c2dmVGRFREdsOHpHVXhIU2JCWml0di04WnJTWkJYMmtVdWFOUE5uUVI4cVBkbF9VSzBpNURzb1pKQmJkTVNnV3JkcmQ3QVBhUzZGS2l3dDEtMV9uZzhJMHYySXdPdTBIY2p2ZTVmWk9jREpVV0Nub1c0QWRsSldR?oc=5"
   },
   {
    "speaker": "Bowman",
@@ -79,5 +79,5 @@
   }
  ],
  "errors": [],
- "trigger": "scan-2026-12-02-v2-production"
+ "trigger": "scan-2026-12-02-manual-1025"
 }
