@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T16:01:03+00:00",
+ "updated_at": "2026-12-04T15:49:05+00:00",
  "schedule": [
   {
    "time": "2026-12-01T10:00:00-05:00",
@@ -42,8 +42,6 @@
   }
  ],
  "headlines": [],
- "errors": [
-  "gnews Bowman: HTTPError('429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bowman%22+Fed+when%3A2d&"
- ],
- "trigger": "scan-2026-12-02-manual-1100"
+ "errors": [],
+ "trigger": "scan-2026-12-04-manual-1047"
 }

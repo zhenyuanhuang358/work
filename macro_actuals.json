@@ -1,36 +1,36 @@
 {
- "updated_at": "2026-12-02T16:01:04+00:00",
+ "updated_at": "2026-12-04T15:49:06+00:00",
  "source": "BLS API",
  "indicators": {
   "payrolls": {
-   "month": "2026-10",
-   "actual": 165.0,
-   "previous_recomputed": 60.0,
+   "month": "2026-11",
+   "actual": -6.0,
+   "previous_recomputed": 144.0,
    "unit": "千人",
    "release_et": "2026-12-04T08:30:00-05:00",
    "forecast": "92K",
    "ff_previous": "165K",
-   "surprise": 73.0
+   "surprise": -98.0
   },
   "unrate": {
-   "month": "2026-10",
-   "actual": 4.1,
-   "previous_recomputed": 4.2,
+   "month": "2026-11",
+   "actual": 4.0,
+   "previous_recomputed": 4.1,
    "unit": "%",
    "release_et": "2026-12-04T08:30:00-05:00",
    "forecast": "4.1%",
    "ff_previous": "4.1%",
-   "surprise": 0.0
+   "surprise": -0.1
   },
   "ahe": {
-   "month": "2026-10",
-   "actual": 0.37,
-   "previous_recomputed": 0.26,
+   "month": "2026-11",
+   "actual": 0.21,
+   "previous_recomputed": 0.37,
    "unit": "% 环比",
    "release_et": "2026-12-04T08:30:00-05:00",
    "forecast": "0.3%",
    "ff_previous": "0.4%",
-   "surprise": 0.07
+   "surprise": -0.09
   },
   "cpi": {
    "month": "2026-10",
@@ -52,5 +52,5 @@
   }
  },
  "errors": [],
- "trigger": "scan-2026-12-02-manual-1100"
+ "trigger": "scan-2026-12-04-manual-1047"
 }

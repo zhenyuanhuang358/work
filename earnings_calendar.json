@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-02T15:59:27+00:00",
+ "updated_at": "2026-12-04T15:47:51+00:00",
  "window": [
-  "2026-12-02",
-  "2027-01-31"
+  "2026-12-04",
+  "2027-02-02"
  ],
  "tickers": {
   "INTC": {
@@ -57,7 +57,12 @@
   },
   "SMCI": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-01",
+     "hour": ""
+    }
+   ],
    "errors": []
   },
   "UAL": {
@@ -107,7 +112,12 @@
   },
   "UBER": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-02",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "NKE": {
@@ -142,7 +152,12 @@
   },
   "PFE": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-01",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "RIVN": {
@@ -212,7 +227,12 @@
   },
   "DIS": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-01",
+     "hour": ""
+    }
+   ],
    "errors": []
   },
   "LYFT": {
@@ -277,7 +297,12 @@
   },
   "PYPL": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-02",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "GM": {
@@ -317,7 +342,12 @@
   },
   "PEP": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-01",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "ARKK": {
