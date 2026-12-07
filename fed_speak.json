@@ -1,30 +1,75 @@
 {
- "updated_at": "2026-12-04T15:49:05+00:00",
+ "updated_at": "2026-12-07T15:34:56+00:00",
  "schedule": [
   {
-   "time": "2026-12-01T10:00:00-05:00",
-   "speaker": "Bowman",
-   "title": "FOMC Member Bowman Speaks"
+   "time": "2026-12-11T09:40:00-05:00",
+   "speaker": "Barkin",
+   "title": "FOMC Member Barkin Speaks"
+  },
+  {
+   "time": "2026-12-11T09:40:00-05:00",
+   "speaker": "Goolsbee",
+   "title": "FOMC Member Goolsbee Speaks"
+  },
+  {
+   "time": "2026-12-11T14:00:00-05:00",
+   "speaker": "Waller",
+   "title": "FOMC Member Waller Speaks"
+  },
+  {
+   "time": "2026-12-11T14:15:00-05:00",
+   "speaker": "Cook",
+   "title": "FOMC Member Cook Speaks"
   }
  ],
  "usd_high": [
   {
-   "time": "2026-12-04T08:30:00-05:00",
-   "title": "Average Hourly Earnings m/m",
-   "forecast": "0.3%",
+   "time": "2026-12-09T14:00:00-05:00",
+   "title": "Federal Funds Rate",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "time": "2026-12-09T14:00:00-05:00",
+   "title": "FOMC Economic Projections",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "time": "2026-12-09T14:00:00-05:00",
+   "title": "FOMC Statement",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "time": "2026-12-09T14:30:00-05:00",
+   "title": "FOMC Press Conference",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "time": "2026-12-10T08:30:00-05:00",
+   "title": "Core CPI m/m",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "time": "2026-12-10T08:30:00-05:00",
+   "title": "Core CPI y/y",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "time": "2026-12-10T08:30:00-05:00",
+   "title": "CPI m/m",
+   "forecast": "-0.1%",
    "previous": "0.4%"
   },
   {
-   "time": "2026-12-04T08:30:00-05:00",
-   "title": "Non-Farm Employment Change",
-   "forecast": "92K",
-   "previous": "165K"
-  },
-  {
-   "time": "2026-12-04T08:30:00-05:00",
-   "title": "Unemployment Rate",
-   "forecast": "4.1%",
-   "previous": "4.1%"
+   "time": "2026-12-10T08:30:00-05:00",
+   "title": "CPI y/y",
+   "forecast": "3.7%",
+   "previous": "3.7%"
   }
  ],
  "board": [
@@ -33,15 +78,9 @@
    "title": "Bowman, Supervision and Regulation",
    "where": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C. ",
    "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm"
-  },
-  {
-   "time_utc": "2026-11-25T12:25+00:00",
-   "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
-   "where": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)",
-   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
   }
  ],
  "headlines": [],
  "errors": [],
- "trigger": "scan-2026-12-04-manual-1047"
+ "trigger": "scan-2026-12-07-manual-live"
 }
