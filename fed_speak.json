@@ -1,6 +1,11 @@
 {
- "updated_at": "2026-12-07T15:34:56+00:00",
+ "updated_at": "2026-12-08T16:43:56+00:00",
  "schedule": [
+  {
+   "time": "2026-12-08T09:30:00-05:00",
+   "speaker": "Bessent",
+   "title": "Treasury Sec Bessent Speaks"
+  },
   {
    "time": "2026-12-11T09:40:00-05:00",
    "speaker": "Barkin",
@@ -80,7 +85,15 @@
    "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm"
   }
  ],
- "headlines": [],
+ "headlines": [
+  {
+   "speaker": "Waller",
+   "time_utc": "2026-12-08T12:02+00:00",
+   "source": "Yahoo",
+   "headline": "Wednesday’s Fed Rate Hike Could Be Bigger Than Wall Street Expects. Here’s Why",
+   "url": "https://finnhub.io/api/news?id=a224877e5d70fdce784f62fd27747db61b31bb9ac3c9a943fac7ce39634dbce8"
+  }
+ ],
  "errors": [],
- "trigger": "scan-2026-12-07-manual-live"
+ "trigger": "scan-2026-12-08-manual-fomc"
 }
