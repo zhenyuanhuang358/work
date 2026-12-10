@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-09T14:55:44+00:00",
+ "updated_at": "2026-12-10T15:29:15+00:00",
  "window": [
-  "2026-12-09",
-  "2027-02-07"
+  "2026-12-10",
+  "2027-02-08"
  ],
  "tickers": {
   "INTC": {
@@ -87,17 +87,17 @@
   },
   "HOOD": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-08",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "ORCL": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2026-12-14",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "XLF": {
@@ -122,12 +122,7 @@
   },
   "NKE": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2026-12-16",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "BABA": {
@@ -197,7 +192,12 @@
   },
   "CLF": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-08",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "KRE": {
@@ -207,7 +207,12 @@
   },
   "F": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-08",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "XYZ": {
@@ -222,7 +227,12 @@
   },
   "CVS": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-08",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "DIS": {
@@ -237,17 +247,17 @@
   },
   "LYFT": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-08",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "CCL": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2026-12-18",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "EEM": {
@@ -332,7 +342,12 @@
   },
   "KO": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-08",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "CMCSA": {

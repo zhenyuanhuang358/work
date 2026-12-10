@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T14:57:01+00:00",
+ "updated_at": "2026-12-10T15:30:54+00:00",
  "source": "BLS API",
  "indicators": {
   "payrolls": {
@@ -21,24 +21,24 @@
    "unit": "% 环比"
   },
   "cpi": {
-   "month": "2026-10",
-   "actual": 0.35,
-   "previous_recomputed": 0.65,
+   "month": "2026-11",
+   "actual": -0.08,
+   "previous_recomputed": 0.35,
    "unit": "% 环比",
    "release_et": "2026-12-10T08:30:00-05:00",
    "forecast": "-0.1%",
    "ff_previous": "0.4%",
-   "surprise": 0.45
+   "surprise": 0.02
   },
   "core_cpi": {
-   "month": "2026-10",
-   "actual": 0.3,
-   "previous_recomputed": 0.33,
+   "month": "2026-11",
+   "actual": 0.24,
+   "previous_recomputed": 0.3,
    "unit": "% 环比",
    "release_et": "2026-12-10T08:30:00-05:00",
    "forecast": "0.2%",
    "ff_previous": "0.3%",
-   "surprise": 0.1
+   "surprise": 0.04
   },
   "ppi": {
    "month": "2026-10",
@@ -48,5 +48,5 @@
   }
  },
  "errors": [],
- "trigger": "scan-2026-12-09-manual-fomc"
+ "trigger": "scan-2026-12-10-manual-cpi"
 }

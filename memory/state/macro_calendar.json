@@ -246,7 +246,7 @@
   },
   {
    "date": "2027-03-17",
-   "sep": false
+   "sep": true
   },
   {
    "date": "2027-04-28",
@@ -254,7 +254,7 @@
   },
   {
    "date": "2027-06-09",
-   "sep": false
+   "sep": true
   },
   {
    "date": "2027-07-28",
@@ -262,7 +262,7 @@
   },
   {
    "date": "2027-09-15",
-   "sep": false
+   "sep": true
   },
   {
    "date": "2027-10-27",
@@ -270,12 +270,12 @@
   },
   {
    "date": "2027-11-17",
-   "sep": false
+   "sep": true
   }
  ],
  "fomc_source": {
   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-  "fetched_at": "2026-12-09T14:55:43+00:00",
+  "fetched_at": "2026-12-10T15:29:15+00:00",
   "error": null
  }
 }
