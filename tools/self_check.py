@@ -549,6 +549,17 @@ def check_tiandao_cards():
     say(f"  共 {n} 张")
 
 
+# ── C17 · 工作流写回只有 scripts/commit_back.sh ──────────────────────────────
+def check_workflow_push():
+    say("\n[C17] 工作流写回 scripts/commit_back.sh")
+    import workflow_push_check as wp
+    bad = wp.scan(REPO)
+    for where, msg in bad:
+        flag("P1", where, msg)
+    if not bad:
+        say("  ✅ 没有内联 git commit / pull / push")
+
+
 def main():
     print("自检器 · " + subprocess.run(["date", "-u", "+%Y-%m-%d %H:%M UTC"],
                                      capture_output=True, text=True).stdout.strip())
@@ -569,6 +580,7 @@ def main():
     check_screens()
     check_macro_calendar()
     check_tiandao_cards()
+    check_workflow_push()
     print("\n" + "=" * 74)
     if not findings:
         print("全部通过。")

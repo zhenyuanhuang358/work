@@ -74,18 +74,10 @@ jobs:
       - name: Commit results
         if: steps.check.outputs.new == 'true'
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-
           git add nvda_transcript.hash nvda_quarter.txt nvda_price.txt || true
           git add NVDA_Copilot_Report.html || true
           git add NVDA_*_Report.html || true
-          # Don't commit raw transcript — it may be large
           git add nvda_transcript_new.txt || true
 
-          git diff --cached --quiet && echo "Nothing to commit" && exit 0
-
           QUARTER="${{ steps.check.outputs.quarter }}"
-          git commit -m "auto: NVDA Earner report — $QUARTER [skip ci]"
-          git push
-          echo "✅ Report committed and pushed"
+          bash scripts/commit_back.sh "auto: NVDA Earner report — $QUARTER [skip ci]"
