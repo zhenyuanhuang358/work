@@ -358,6 +358,20 @@ def check_skill_routing():
 #   ① 流水线写错 skill 名（同 1.2i 路由表写错名）——照着叫叫不中，看起来却像串好了；
 #   ② 运行记录停在「进行中」——跨会话续跑的依据烂在那里，没人知道有活没做完。
 # 用声明不用猜（1.2m）：每个 pipeline spoke 第一行声明 <!-- skills: a, b -->，只核声明。
+def run_record_state(text):
+    """Read 状态： wherever it sits. A bullet used to be reported as 未写状态.
+
+    Only the exact tokens 完成 and 放弃 are closed. 扫描完成 stays open.
+    """
+    match = re.search(r"状态：\s*(\S+)", text)
+    if not match:
+        return "未写状态"
+    state = match.group(1)
+    if state.endswith("。"):
+        state = state[:-1]
+    return state or "未写状态"
+
+
 def check_coo_pipelines():
     say("\n[C10] COO 流水线引用与运行记录")
     import datetime
@@ -399,8 +413,7 @@ def check_coo_pipelines():
             continue
         n += 1
         txt = open(os.path.join(rundir, fn), encoding="utf-8").read()
-        st = re.search(r"^状态：\s*(\S+)", txt, re.M)
-        state = st.group(1) if st else "未写状态"
+        state = run_record_state(txt)
         try:
             d = datetime.date.fromisoformat(fn[:10])
         except ValueError:
