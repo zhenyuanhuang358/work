@@ -156,11 +156,40 @@ class DeliveryReceipt(unittest.TestCase):
         self.assertEqual(manifest["stage"], "DELIVERED")
         self.assertEqual([row["stage"] for row in manifest["history"]].count("DELIVERED"), 1)
 
+    def test_receipt_rejects_local_absolute_paths(self):
+        delivery = deliver_scan.deliver(self.manifest, self.scan, self.report, self.verification, self.delivery)
+        self.assertEqual(deliver_scan.absolute_path_fields(delivery), [])
+        manifest = state.read_json(self.manifest)
+        self.assertEqual(deliver_scan.absolute_path_fields(manifest), [])
+        self.assertTrue(all(os.path.basename(path) == path for path in (
+            delivery["artifacts"]["scan"]["path"],
+            manifest["artifacts"]["delivery"]["path"],
+        )))
+
     def test_changed_report_is_rejected(self):
         with open(self.report, "a", encoding="utf-8") as file:
             file.write("changed\n")
         with self.assertRaisesRegex(ValueError, "验证哈希不一致"):
             deliver_scan.deliver(self.manifest, self.scan, self.report, self.verification, self.delivery)
+
+
+class ReceiptPath(unittest.TestCase):
+    def test_checker_names_the_fix_and_hides_the_path(self):
+        sample = "/opt/example/scan.json"
+        found = deliver_scan.absolute_path_fields({"artifacts": {"scan": {"path": sample}}})
+        self.assertEqual(found, ["receipt.artifacts.scan.path"])
+        self.assertIn("receipt_path()", deliver_scan.ABSOLUTE_PATH_MESSAGE)
+        self.assertNotIn(sample, deliver_scan.ABSOLUTE_PATH_MESSAGE)
+        self.assertNotIn(sample, " ".join(found))
+        self.assertEqual(deliver_scan.absolute_path_fields({"path": r"C:\Users\example\scan.json"}), ["receipt.path"])
+
+    def test_outside_repo_keeps_only_the_file_name(self):
+        self.assertEqual(deliver_scan.receipt_path("/opt/example/scan.json"), "scan.json")
+        self.assertEqual(deliver_scan.receipt_path(r"C:\Users\example\scan.json"), "scan.json")
+
+    def test_inside_repo_stays_relative(self):
+        path = os.path.join(deliver_scan.REPO, "scans", "run.json")
+        self.assertEqual(deliver_scan.receipt_path(path), os.path.join("scans", "run.json"))
 
 
 if __name__ == "__main__":
