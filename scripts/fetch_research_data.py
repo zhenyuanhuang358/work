@@ -39,6 +39,53 @@ def _now() -> str:
     return datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
 
 
+def _frame_empty(frame):
+    if frame is None:
+        return True
+    return bool(getattr(frame, "empty", False))
+
+
+def read_annual_statements(ticker):
+    """Return income, balance, and one error per section that did not load.
+
+    An exception used to be swallowed, so a failed statement was saved as {}.
+    An empty provider frame looks the same, so that is recorded too.
+    """
+    income, balance, errors = {}, {}, []
+
+    try:
+        financials = ticker.financials
+    except Exception as exc:
+        errors.append({"section": "annual_income", "error": str(exc)})
+    else:
+        if _frame_empty(financials):
+            errors.append({
+                "section": "annual_income",
+                "error": "provider returned no annual income statement",
+            })
+        else:
+            for col in list(financials.columns)[:4]:
+                year = str(col)[:10]
+                income[year] = {k: _safe(v) for k, v in financials[col].items()}
+
+    try:
+        sheet = ticker.balance_sheet
+    except Exception as exc:
+        errors.append({"section": "annual_balance", "error": str(exc)})
+    else:
+        if _frame_empty(sheet):
+            errors.append({
+                "section": "annual_balance",
+                "error": "provider returned no annual balance sheet",
+            })
+        else:
+            col = list(sheet.columns)[0]
+            year = str(col)[:10]
+            balance[year] = {k: _safe(v) for k, v in sheet[col].items()}
+
+    return income, balance, errors
+
+
 def _safe(val):
     """Convert provider numeric values without truncating fractions."""
     if val is None or isinstance(val, bool):
@@ -100,29 +147,11 @@ def fetch_via_yfinance(ticker: str) -> dict:
             "annual_balance": {},
         }
 
-        # Annual income statement — last 4 fiscal years
-        try:
-            fin = t.financials
-            if fin is not None and not fin.empty:
-                for col in fin.columns[:4]:
-                    yr = str(col)[:10]
-                    result["annual_income"][yr] = {
-                        k: _safe(v) for k, v in fin[col].items()
-                    }
-        except Exception:
-            pass
-
-        # Balance sheet snapshot
-        try:
-            bs = t.balance_sheet
-            if bs is not None and not bs.empty:
-                col = bs.columns[0]
-                yr = str(col)[:10]
-                result["annual_balance"][yr] = {
-                    k: _safe(v) for k, v in bs[col].items()
-                }
-        except Exception:
-            pass
+        income, balance, statement_errors = read_annual_statements(t)
+        result["annual_income"] = income
+        result["annual_balance"] = balance
+        if statement_errors:
+            result["statement_errors"] = statement_errors
 
         return result
 
@@ -315,6 +344,10 @@ def main():
         path = f"research_cache/{slug}.json"
         ok = "error" not in data
         entry = {"ticker": ticker, "path": path, "ok": ok}
+        if data.get("statement_errors"):
+            entry["statement_errors"] = data["statement_errors"]
+            for item in data["statement_errors"]:
+                print(f"  ! {item['section']}: {item['error']}")
         if ok:
             with open(path, "w", encoding="utf-8") as f:
                 json.dump(data, f, ensure_ascii=False, indent=2, default=str)
