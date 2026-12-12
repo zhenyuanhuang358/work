@@ -6,14 +6,17 @@
 请求：{"tickers": ["SPYI", "SPY"], "start": "2022-08-01"}
 """
 import json
+import sys
 import os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 from datetime import datetime, timezone
 
 import yfinance as yf
 
 
 def main():
-    req = json.load(open("history_request.json"))
+    req = load_json("history_request.json")
     os.makedirs("history", exist_ok=True)
     for t in req["tickers"]:
         h = yf.Ticker(t).history(start=req.get("start", "2015-01-01"), auto_adjust=False, actions=True)

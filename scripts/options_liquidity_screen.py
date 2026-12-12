@@ -16,9 +16,11 @@
 """
 import json
 import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 import re
 import statistics
-import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 
@@ -117,7 +119,7 @@ def main():
     # 清单模式（2026-11-05 用户：先把备选库扩到 60 只，不跑全市场）：只筛 options_seed.json 里的人工候选
     seed = None
     if len(sys.argv) > 1 and sys.argv[1] == "--seed":
-        seed = json.load(open("options_seed.json"))["tickers"]
+        seed = load_json("options_seed.json")["tickers"]
     if seed:
         shares = {t: None for t in seed}
         px = prices(seed)

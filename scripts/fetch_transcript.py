@@ -12,7 +12,10 @@
 """
 import io
 import json
+import sys
 import os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -77,7 +80,7 @@ def speakers(text):
 
 
 def main():
-    req = json.load(open("transcript_request.json"))
+    req = load_json("transcript_request.json")
     os.makedirs("transcripts", exist_ok=True)
     for job in req["jobs"]:
         t, period = job["ticker"].upper(), job["period"]

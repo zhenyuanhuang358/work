@@ -29,6 +29,7 @@
 输出：屏幕摘要 + <ticker>_<as_of>.json（报告用 data-valuation 引用，report_check 核对报告数字与它一致）
 """
 import json
+from json_load import load_json
 import os
 import sys
 
@@ -317,7 +318,7 @@ def run(inp):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     od = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--out=")), "memory/state/valuations")
-    inp = json.load(open(args[0], encoding="utf-8"))
+    inp = load_json(args[0])
     try:
         out = run(inp)
     except NoSource as e:

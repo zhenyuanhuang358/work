@@ -33,6 +33,7 @@ import glob
 import os
 import re
 import sys
+from json_load import load_json
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -154,8 +155,7 @@ def lead_num(val):
 
 def check_declared(path):
     """核 数据表.json 里声明的加总关系：{"parts": ["G4","G5"]}。"""
-    import json
-    d = json.load(open(path, encoding="utf-8"))
+    d = load_json(path)
     rows = d.get("data") if isinstance(d, dict) and isinstance(d.get("data"), list) else None
     items = ({r["id"]: r for r in rows} if rows
              else {k: v for k, v in d.items() if not k.startswith("_")})

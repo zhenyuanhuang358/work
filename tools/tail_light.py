@@ -9,6 +9,7 @@
 用法：python3 tools/tail_light.py          （先触发抓价，读工作分支最新 stock_prices.json）
 """
 import json
+from json_load import load_json
 import os
 import sys
 
@@ -58,7 +59,7 @@ def main():
     rows = rr.load_history()
     if not rows:
         sys.exit("没有 tail_risk 历史（浅克隆？git fetch --unshallow）")
-    r = compute(rows, json.load(open(os.path.join(rr.REPO, "stock_prices.json"))))
+    r = compute(rows, load_json(os.path.join(rr.REPO, "stock_prices.json")))
     if "--json" in sys.argv:
         print(json.dumps(r, ensure_ascii=False))
         return

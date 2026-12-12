@@ -9,6 +9,7 @@ profile 1.1u 的事故（一个吞掉的异常让 37 天数据静默变成 0 天
 退出码：0 = 无 FAIL。
 """
 import json
+from json_load import load_json
 import math
 import os
 import sys
@@ -105,7 +106,7 @@ def main():
     only = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--only=")), None)
     for name, p, fn in (("burry", bp, check_burry), ("ses", sp, check_ses)):
         if (only is None or only == name) and os.path.exists(p):
-            out[name] = fn(json.load(open(p, encoding="utf-8")))
+            out[name] = fn(load_json(p))
     if "--json" in sys.argv:
         print(json.dumps(out, ensure_ascii=False))
     else:

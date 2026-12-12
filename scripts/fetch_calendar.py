@@ -8,7 +8,10 @@ FF 只覆盖本周 + 下周，而新仓持有期 20–45 天——持有期内�
     self_check C15 检查未来 45 天覆盖，缺了就点名补齐——过期不再静默。
 """
 import json
+import sys
 import os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 import re
 from datetime import date, datetime, timezone
 
@@ -55,7 +58,7 @@ def parse_omb(text):
 
 
 def main():
-    cal = json.load(open(PATH)) if os.path.exists(PATH) else {"manual": {}, "fomc": [], "fomc_source": None}
+    cal = load_json(PATH) if os.path.exists(PATH) else {"manual": {}, "fomc": [], "fomc_source": None}
     try:
         r = requests.get("https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", headers=H, timeout=40)
         r.raise_for_status()

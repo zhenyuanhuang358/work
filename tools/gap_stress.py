@@ -15,6 +15,7 @@
 """
 import argparse
 import json
+from json_load import load_json
 import math
 from datetime import datetime, timezone
 from statistics import NormalDist
@@ -100,7 +101,7 @@ def main():
     ap.add_argument("--file", default="options_chain.json")
     ap.add_argument("--asof", help="固定「现在」为该 UTC 时刻（回归测试用）")
     a = ap.parse_args()
-    j = json.load(open(a.file))
+    j = load_json(a.file)
     r = j["tickers"][a.ticker.upper()]
     row = next((x for x in r["rows"] if x["expiry"] == a.expiry and x["strike"] == a.strike
                 and x.get("right", "P") == a.right), None)
