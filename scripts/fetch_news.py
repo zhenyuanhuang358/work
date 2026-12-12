@@ -7,7 +7,10 @@
 数据源：Finnhub /news（general 要闻）与 /company-news（个股，近 3 天），与抓价、财报日历共用 FINNHUB_TOKEN。
 """
 import json
+import sys
 import os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 import time
 from datetime import date, datetime, timedelta, timezone
 
@@ -46,7 +49,7 @@ def main():
         except Exception as e:
             out["errors"].append(f"general: {repr(e)[:160]}")
         frm, to = (date.today() - timedelta(days=3)).isoformat(), date.today().isoformat()
-        for t in json.load(open("options_watch.json"))["tickers"]:
+        for t in load_json("options_watch.json")["tickers"]:
             time.sleep(1.1)  # 免费档 60 次/分钟
             try:
                 rows = sorted(get("company-news", symbol=t, **{"from": frm, "to": to}), key=lambda x: -x.get("datetime", 0))

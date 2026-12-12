@@ -7,7 +7,10 @@ profile 1.1y 规定搜索摘要不是来源、关键事实要看到原文。电�
 """
 import hashlib
 import json
+import sys
 import os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 import re
 from datetime import datetime, timezone
 
@@ -36,10 +39,10 @@ def extract(html):
 
 
 def main():
-    req = json.load(open("pages_request.json"))
+    req = load_json("pages_request.json")
     os.makedirs("pages", exist_ok=True)
     idx_path = "pages/index.json"
-    idx = json.load(open(idx_path)) if os.path.exists(idx_path) else {}
+    idx = load_json(idx_path) if os.path.exists(idx_path) else {}
     for url in req["urls"]:
         slug = re.sub(r"[^a-z0-9]+", "_", url.lower().split("//", 1)[-1])[:60] + "_" + hashlib.md5(url.encode()).hexdigest()[:6]
         rec = {"url": url, "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "file": f"pages/{slug}.txt"}

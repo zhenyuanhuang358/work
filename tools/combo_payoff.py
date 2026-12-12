@@ -17,6 +17,7 @@
 """
 import argparse
 import json
+from json_load import load_json
 import math
 import os
 import sys
@@ -32,11 +33,11 @@ PARITY_WARN = 0.02
 
 def load_chain(ticker, path=None):
     if path:
-        return json.load(open(path))
+        return load_json(path)
     p = os.path.join(ROOT, "chains", f"{ticker}.json")
     if os.path.exists(p):
-        return json.load(open(p))
-    return json.load(open(os.path.join(ROOT, "options_chain.json")))["tickers"][ticker]
+        return load_json(p)
+    return load_json(os.path.join(ROOT, "options_chain.json"))["tickers"][ticker]
 
 
 def index(chain, expiry):

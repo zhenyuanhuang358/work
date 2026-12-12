@@ -17,6 +17,10 @@
 import csv
 import io
 import json
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 import re
 from datetime import datetime, timezone
 
@@ -106,7 +110,7 @@ def main():
     if series:
         out["indicators"] = summarize(series)
     try:  # 预期值：FF 周历（fed_speak.json 的 usd_high）
-        fs = json.load(open("fed_speak.json"))
+        fs = load_json("fed_speak.json")
         for e in fs.get("usd_high", []):
             for pat, k in FF_MAP:
                 if re.search(pat, e["title"]) and k in out["indicators"]:

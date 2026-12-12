@@ -21,6 +21,7 @@ profile 1.2a：规则在有承载物之前不算立住。本工具就是承载�
 import argparse
 import datetime as dt
 import json
+from json_load import load_json
 import os
 import uuid
 
@@ -58,7 +59,7 @@ def cmd_open(a):
     if a.ivhv is not None and a.ivhv < 1.1:
         warn.append(f"IV/HV {a.ivhv:.2f} < 1.1（违反第 14 条）")
     try:
-        sectors = json.load(open(os.path.join(REPO, "memory", "state", "options-screen.json")))["sectors"]
+        sectors = load_json(os.path.join(REPO, "memory", "state", "options-screen.json"))["sectors"]
     except (OSError, KeyError, ValueError):
         sectors = {}
     sec = sectors.get(r["ticker"])

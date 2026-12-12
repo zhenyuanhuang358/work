@@ -11,6 +11,7 @@ import unittest
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, "tools"))
 sys.path.insert(0, os.path.join(REPO, "scripts"))
+from json_load import load_json  # noqa: E402
 import screen_check as sc  # noqa: E402
 
 
@@ -118,13 +119,13 @@ class MacroCalendar(unittest.TestCase):
         ev = oq.macro_events(os.path.join(REPO, "memory", "state", "macro_calendar.json"))
         self.assertEqual(ev.get("2026-12-09"), "FOMC")
         self.assertEqual(ev.get("2026-11-10"), "CPI")
-        screen = json.load(open(os.path.join(REPO, "memory", "state", "options-screen.json")))
+        screen = load_json(os.path.join(REPO, "memory", "state", "options-screen.json"))
         self.assertNotIn("events", screen["rate_sensitive"])
 
 
 class Ses(unittest.TestCase):
     def test_flags_and_window(self):
-        d = json.load(open(os.path.join(REPO, "ses_screen.json")))
+        d = load_json(os.path.join(REPO, "ses_screen.json"))
         self.assertEqual(failed(sc.check_ses(d)), set(), "当前 SES 产物应通过（⚑分部 是合法旗标）")
         bad = copy.deepcopy(d)
         bad["results"][0]["signals"]["window_years"] = 2.0  # F10 基期污染：窗口悄悄变短
