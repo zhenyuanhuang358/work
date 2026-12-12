@@ -6,8 +6,47 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 
 import options_state as state
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ABSOLUTE_PATH_MESSAGE = "delivery receipt stores a local absolute path. Use receipt_path()."
+_DRIVE = re.compile(r"^[A-Za-z]:[\\/]")
+
+
+def _basename(path: str) -> str:
+    return os.path.basename(path.replace("\\", "/"))
+
+
+def is_local_absolute(value: str) -> bool:
+    return os.path.isabs(value) or value.startswith("\\\\") or _DRIVE.match(value) is not None
+
+
+def receipt_path(path: str, root: str | None = None) -> str:
+    """Store a repo-relative path, or only the file name when the file is outside the repo."""
+    text = os.fspath(path)
+    if text.startswith("\\\\") or _DRIVE.match(text):
+        return _basename(text)
+    root = os.path.abspath(root or REPO)
+    absolute = os.path.abspath(text)
+    relative = os.path.relpath(absolute, root)
+    if relative.startswith("..") or os.path.isabs(relative):
+        return _basename(absolute)
+    return relative.replace("\\", "/")
+
+
+def absolute_path_fields(value, where: str = "receipt") -> list[str]:
+    found = []
+    if isinstance(value, dict):
+        for key, item in value.items():
+            found.extend(absolute_path_fields(item, f"{where}.{key}"))
+    elif isinstance(value, list):
+        for index, item in enumerate(value):
+            found.extend(absolute_path_fields(item, f"{where}[{index}]"))
+    elif isinstance(value, str) and is_local_absolute(value):
+        found.append(where)
+    return found
 
 
 def deliver(manifest_path: str, scan_path: str, report_path: str,
@@ -54,15 +93,18 @@ def deliver(manifest_path: str, scan_path: str, report_path: str,
             if gate.get("pass") is not True
         ],
         "artifacts": {
-            "manifest": {"path": os.path.abspath(manifest_path)},
-            "scan": {"path": os.path.abspath(scan_path), "sha256": state.sha256_file(scan_path)},
-            "report": {"path": os.path.abspath(report_path), "sha256": report_sha},
+            "manifest": {"path": receipt_path(manifest_path)},
+            "scan": {"path": receipt_path(scan_path), "sha256": state.sha256_file(scan_path)},
+            "report": {"path": receipt_path(report_path), "sha256": report_sha},
             "verification_receipt": {
-                "path": os.path.abspath(verification_receipt_path),
+                "path": receipt_path(verification_receipt_path),
                 "sha256": state.sha256_file(verification_receipt_path),
             },
         },
     }
+    leaked = absolute_path_fields(stable)
+    if leaked:
+        raise ValueError(ABSOLUTE_PATH_MESSAGE)
     existing = state.read_json(output_path)
     if existing:
         comparable = {key: value for key, value in existing.items() if key != "delivered_at"}
@@ -73,10 +115,11 @@ def deliver(manifest_path: str, scan_path: str, report_path: str,
         delivery = {**stable, "delivered_at": state.utc_now()}
         state.atomic_write_json(output_path, delivery)
 
+    recorded = {"delivery": {"path": receipt_path(output_path), "sha256": state.sha256_file(output_path)}}
+    if absolute_path_fields(recorded):
+        raise ValueError(ABSOLUTE_PATH_MESSAGE)
     if manifest.get("stage") != "DELIVERED":
-        state.transition(manifest_path, "DELIVERED", artifacts={
-            "delivery": {"path": os.path.abspath(output_path), "sha256": state.sha256_file(output_path)}
-        })
+        state.transition(manifest_path, "DELIVERED", artifacts=recorded)
     return delivery
 
 
