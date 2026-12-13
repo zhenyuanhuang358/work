@@ -1,0 +1,6 @@
+interface:
+  display_name: "视觉导演 · Visual Finish"
+  short_description: "从参考与构图到镜头、交互和真实成品验收，保留原作优点"
+  default_prompt: "用 $visual-finish 对照参考打磨作品，优先解决最影响观感的问题，并实际检查交付文件。"
+policy:
+  allow_implicit_invocation: true
