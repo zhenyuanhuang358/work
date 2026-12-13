@@ -12,7 +12,7 @@
 
 | 时机 | 读 |
 |------|----|
-| 每个会话第一次执行任务前 | `profile-core.md`（**必读**，约 3 KB）；`profile.md` 是完整档案，按索引 grep 按需读（2026-11-10 起，省每会话约 4 万 token） |
+| 需要核对偏好、交付约定或历史纠正时 | 先查 profile-core.md 对应主题，再查 profile.md 具体条目。 |
 | 期权扫描 / 持仓相关 | `state/options-journal.md` |
 | 研究某公司前（Merlin / Earner / restaurant-research） | **先 grep `state/research-ledger.md`**，有沉淀就继承，不从零重做 |
 

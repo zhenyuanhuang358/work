@@ -4,12 +4,11 @@
 原来跑在 Claude Code 上；本文件把它依赖的约定写成任何 harness（如接 DeepSeek 的 agent 工具）都能照做的步骤。
 **规则正文不在这里**，在下面列的文件里；本文件只说读什么、按什么顺序读，以及 Claude Code 专有功能怎么替代。
 
-## 1. 开场必读（按顺序）
-
-1. `CLAUDE.md`：全部工作规则。文件名带 Claude，但内容与模型无关，**全部适用**：第一性原理、预测登记、报告路由、COO 流水线、Critic 门控、记忆约定。
-2. `memory/profile-core.md`：用户偏好、交付与数据规则、配置（约 3 KB）。每个会话第一次干活前必读。完整档案 `memory/profile.md` 有 86 KB，不要整读，按核心档案里的索引 grep。
-3. `memory/state/handoff.md`：当前状态、硬约束、待办，以及已排除、不要再提的路线。
-4. `SKILLS.md`：全部 skill 与子代理的索引，由 `tools/skill_index.py` 从 frontmatter 自动生成。
+## 1. 按任务读取
+先适用下列硬约束。接续已有工作按全局要求查工作索引。
+- 涉及用户偏好、数据或交付规范，查 memory/profile-core.md 对应段落。接续项目或排障时核实 memory/state/handoff.md 的相关状态与当前证据。
+- 期权、调研、财报、内容任务先走 COO 及对应流程，查 CLAUDE.md 的适用规则。报告、预测、评审、合规与验收要求继续适用。
+- 新建技能查 CLAUDE.md 技能标准。路由不明再查 SKILLS.md。
 
 ## 2. 硬约束（摘自 handoff §1 与 CLAUDE.md，违反任何一条都比做不完更糟）
 
