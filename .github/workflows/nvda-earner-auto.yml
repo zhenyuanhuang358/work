@@ -49,15 +49,14 @@ jobs:
           QUARTER="${{ steps.check.outputs.quarter }}"
           PRICE="${{ steps.check.outputs.price }}"
 
-          CMD="python earner.py NVDA \"NVIDIA Corporation\" \"$QUARTER\" \
-            --transcript nvda_transcript_new.txt"
-
+          ARGS=(python earner.py NVDA "NVIDIA Corporation" "$QUARTER"
+            --transcript nvda_transcript_new.txt)
           if [ -n "$PRICE" ]; then
-            CMD="$CMD --price $PRICE"
+            ARGS+=(--price "$PRICE")
           fi
 
-          echo "Running: $CMD"
-          eval $CMD
+          echo "Running: ${ARGS[*]}"
+          "${ARGS[@]}"
 
       - name: Rename report with date
         if: steps.check.outputs.new == 'true'
