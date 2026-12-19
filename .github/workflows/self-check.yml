@@ -69,18 +69,8 @@ jobs:
             echo '```'
           } > memory/state/self_check_report.md
 
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add memory/state/self_check_report.md
-          if git diff --staged --quiet; then
-            echo "no change"
-          else
-            git commit -m "chore: self-check $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
-            # ⚠ 必须先 rebase 再 push —— burry-screen.yml 2026-09-01 run#7 就是在这里
-            # 丢了整轮结果：算完了，push 被 (fetch first) 拒绝，产物静默停在上一轮。
-            git pull --rebase origin "$GITHUB_REF_NAME" || true
-            git push origin "HEAD:$GITHUB_REF_NAME"
-          fi
+          bash scripts/commit_back.sh "chore: self-check $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
 
       - name: 有 P1 则让工作流失败（P1 必须当次处理）
         run: |
