@@ -1,12 +1,12 @@
 {
   "trigger": "scan-2026-12-10-manual-cpi",
-  "updated_at": "2026-12-18T21:39:13.594637Z",
+  "updated_at": "2026-12-19T00:53:42.990084Z",
   "vix": 17.39,
   "treasury_10y": 4.98,
   "tail_risk": {
     "vix9d": 14.29,
     "vix3m": 20.29,
-    "skew": 141.01,
+    "skew": 147.39,
     "vvix": 87.58,
     "term_structure": 0.857,
     "short_end_ratio": 0.822
@@ -76,8 +76,8 @@
       "low": 134.57,
       "prevClose": 137.77,
       "extended": {
-        "post": 140.54,
-        "postPct": -0.48
+        "post": 141.9,
+        "postPct": 0.48
       }
     },
     "PLTR": {
@@ -88,8 +88,8 @@
       "low": 194.15,
       "prevClose": 194.8,
       "extended": {
-        "post": 204.7,
-        "postPct": 0.22
+        "post": 205.3,
+        "postPct": 0.51
       }
     },
     "TSLA": {
@@ -108,8 +108,8 @@
       "low": 326.33,
       "prevClose": 328.73,
       "extended": {
-        "post": 337.52,
-        "postPct": -0.07
+        "post": 338.76,
+        "postPct": 0.3
       }
     },
     "AMD": {
@@ -120,8 +120,8 @@
       "low": 491.23,
       "prevClose": 507.18,
       "extended": {
-        "post": 512.64,
-        "postPct": -0.04
+        "post": 514.9,
+        "postPct": 0.4
       }
     },
     "MU": {
@@ -132,8 +132,8 @@
       "low": 764.38,
       "prevClose": 859.81,
       "extended": {
-        "post": 803.71,
-        "postPct": -0.33
+        "post": 805.65,
+        "postPct": -0.09
       }
     },
     "GOOGL": {
@@ -144,8 +144,8 @@
       "low": 276.03,
       "prevClose": 279.92,
       "extended": {
-        "post": 282.94,
-        "postPct": 0.16
+        "post": 284.59,
+        "postPct": 0.74
       }
     },
     "VRT": {
@@ -156,8 +156,8 @@
       "low": 187.46,
       "prevClose": 190.33,
       "extended": {
-        "post": 192.4,
-        "postPct": 0.31
+        "post": 193.7,
+        "postPct": 0.99
       }
     },
     "SNDK": {
@@ -168,8 +168,8 @@
       "low": 85.82,
       "prevClose": 96.55,
       "extended": {
-        "post": 91.8,
-        "postPct": -0.56
+        "post": 92.42,
+        "postPct": 0.11
       }
     },
     "AVGO": {
@@ -180,8 +180,8 @@
       "low": 381.96,
       "prevClose": 389.05,
       "extended": {
-        "post": 389.73,
-        "postPct": -0.34
+        "post": 391.68,
+        "postPct": 0.16
       }
     },
     "GM": {
@@ -200,8 +200,8 @@
       "low": 90.44,
       "prevClose": 92.37,
       "extended": {
-        "post": 90.74,
-        "postPct": 0.09
+        "post": 90.9,
+        "postPct": 0.26
       }
     },
     "SOFI": {
@@ -220,8 +220,8 @@
       "low": 70.83,
       "prevClose": 72.43,
       "extended": {
-        "post": 73.3,
-        "postPct": 0.22
+        "post": 74.55,
+        "postPct": 1.93
       }
     },
     "INTC": {
@@ -232,8 +232,8 @@
       "low": 55.8,
       "prevClose": 58.59,
       "extended": {
-        "post": 58.5,
-        "postPct": -0.51
+        "post": 58.98,
+        "postPct": 0.31
       }
     },
     "F": {
@@ -252,8 +252,8 @@
       "low": 58.72,
       "prevClose": 58.93,
       "extended": {
-        "post": 59.83,
-        "postPct": 0.0
+        "post": 59.87,
+        "postPct": 0.07
       }
     },
     "T": {
