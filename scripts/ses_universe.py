@@ -19,7 +19,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
-import jsonsafe as _jsonsafe
+import sec_cache
 import time
 import urllib.request
 from datetime import datetime, timezone
@@ -64,17 +64,10 @@ def fetch_frame(tag, year, taxonomy="us-gaap", unit="USD"):
     """取一个 frame，落盘缓存。返回 {cik: (val, entityName)}。"""
     os.makedirs(CACHE_DIR, exist_ok=True)
     path = os.path.join(CACHE_DIR, f"{taxonomy}_{tag}_CY{year}.json")
-    if os.path.exists(path):
-        raw = _jsonsafe.load(path)   # 1.1u
-    else:
-        url = f"https://data.sec.gov/api/xbrl/frames/{taxonomy}/{tag}/{unit}/CY{year}.json"
-        try:
-            raw = _get(url)
-        except Exception as e:
-            print(f"    {tag} CY{year}: {type(e).__name__} {e}")
-            raw = {"data": []}
-        with open(path, "w") as f:
-            json.dump(raw, f)
+    cached = os.path.exists(path)
+    url = f"https://data.sec.gov/api/xbrl/frames/{taxonomy}/{tag}/{unit}/CY{year}.json"
+    raw = sec_cache.load_or_fetch_frame(path, lambda: _get(url))
+    if not cached:
         time.sleep(0.15)                 # SEC 限流礼貌等待
     return {str(d["cik"]).zfill(10): (d["val"], d.get("entityName", ""))
             for d in raw.get("data", [])}
@@ -234,18 +227,13 @@ def fetch_sic(cik):
     T1b 同业成本对比需要给全部过筛标的分组，故对全部 rows 调用并落盘缓存。"""
     os.makedirs(SIC_CACHE, exist_ok=True)
     path = os.path.join(SIC_CACHE, f"{cik}.json")
-    if os.path.exists(path):
-        d = _jsonsafe.load(path)   # 1.1u
-        return d.get("sic", ""), d.get("desc", "")
-    try:
-        d = _get(f"https://data.sec.gov/submissions/CIK{cik}.json")
+    cached = os.path.exists(path)
+    sic, desc = sec_cache.load_or_fetch_sic(
+        path, lambda: _get(f"https://data.sec.gov/submissions/CIK{cik}.json")
+    )
+    if not cached:
         time.sleep(0.12)
-        out = {"sic": str(d.get("sic", "")), "desc": d.get("sicDescription", "")}
-    except Exception:
-        out = {"sic": "", "desc": ""}
-    with open(path, "w") as f:
-        json.dump(out, f)
-    return out["sic"], out["desc"]
+    return sic, desc
 
 
 def _t1b(rows):

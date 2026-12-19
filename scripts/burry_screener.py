@@ -21,6 +21,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
 import jsonsafe as _jsonsafe
+import sec_cache
 import statistics
 import time
 import urllib.parse
@@ -218,17 +219,10 @@ def fetch_frame(tag, year, taxonomy="us-gaap", unit="USD", instant=False, period
     if period is None:
         period = f"CY{year}Q4I" if instant else f"CY{year}"
     path = os.path.join(CACHE_DIR, f"{taxonomy}_{tag}_{period}.json")
-    if os.path.exists(path):
-        raw = _jsonsafe.load(path)   # 1.1u
-    else:
-        url = f"https://data.sec.gov/api/xbrl/frames/{taxonomy}/{tag}/{unit}/{period}.json"
-        try:
-            raw = _get(url)
-        except Exception as e:
-            print(f"    {tag} {period}: {type(e).__name__} {e}")
-            raw = {"data": []}
-        with open(path, "w") as f:
-            json.dump(raw, f)
+    cached = os.path.exists(path)
+    url = f"https://data.sec.gov/api/xbrl/frames/{taxonomy}/{tag}/{unit}/{period}.json"
+    raw = sec_cache.load_or_fetch_frame(path, lambda: _get(url))
+    if not cached:
         time.sleep(0.15)
     return {str(d["cik"]).zfill(10): (d["val"], d.get("entityName", ""))
             for d in raw.get("data", [])}
