@@ -122,30 +122,36 @@ def run(report_path, scan_path=None):
     s["delivery_status"] = delivery_status
     s["actionable"] = actionable
     state.atomic_write_json(scan_path, s)
-    receipt_path = report_path + ".receipt.json"
+    receipt_file = report_path + ".receipt.json"
     receipt = {
         "schema_version": 1,
         "run_id": run_id,
-        "scan_path": os.path.abspath(scan_path),
-        "report_path": os.path.abspath(report_path),
+        "scan_path": state.receipt_path(scan_path),
+        "report_path": state.receipt_path(report_path),
         "report_sha256": s["verification"]["report_sha256"],
         "verification_passed": allp,
         "delivery_status": delivery_status,
         "actionable": actionable,
         "gates": s.get("gates"),
     }
-    state.atomic_write_json(receipt_path, receipt)
+    leaked = state.absolute_path_fields(receipt)
+    if leaked:
+        raise ValueError(state.ABSOLUTE_PATH_MESSAGE)
+    state.atomic_write_json(receipt_file, receipt)
     manifest_path = s.get("run_manifest")
     if manifest_path and os.path.exists(manifest_path):
         manifest = state.read_json(manifest_path, {})
         if manifest.get("stage") == "FAILED_VERIFY":
             state.transition(manifest_path, "DRAFTED", detail="报告已修改，重新执行验证")
         if allp:
-            state.transition(manifest_path, "VERIFIED", artifacts={
-                "report": {"path": os.path.abspath(report_path), "sha256": s["verification"]["report_sha256"]},
-                "scan": {"path": os.path.abspath(scan_path), "sha256": state.sha256_file(scan_path)},
-                "delivery_receipt": {"path": os.path.abspath(receipt_path), "sha256": state.sha256_file(receipt_path)},
-            })
+            artifacts = {
+                "report": {"path": state.receipt_path(report_path), "sha256": s["verification"]["report_sha256"]},
+                "scan": {"path": state.receipt_path(scan_path), "sha256": state.sha256_file(scan_path)},
+                "delivery_receipt": {"path": state.receipt_path(receipt_file), "sha256": state.sha256_file(receipt_file)},
+            }
+            if state.absolute_path_fields(artifacts):
+                raise ValueError(state.ABSOLUTE_PATH_MESSAGE)
+            state.transition(manifest_path, "VERIFIED", artifacts=artifacts)
         else:
             state.transition(manifest_path, "FAILED_VERIFY", detail="报告机器验证未通过")
     for r in res:
