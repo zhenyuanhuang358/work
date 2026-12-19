@@ -1,38 +1,38 @@
 # 自检报告（自动生成，勿手改）
 
-> 由 .github/workflows/self-check.yml 生成 · 2026-12-15T10:45:09Z
+> 由 .github/workflows/self-check.yml 生成 · 2026-12-19T17:59:57Z
 > 手动重跑：`python3 tools/self_check.py` 与 `python3 tools/rule_replay.py`
 
 ## 自检器
 ```
-自检器 · 2026-12-15 10:45 UTC
+自检器 · 2026-12-19 17:59 UTC
 ==========================================================================
 
 [C1] Skill spoke 路径校验  (R-E3)
-  humanizer-zh             hub 408 行   spoke 引用  0 处
-  burry                    hub 183 行   spoke 引用  8 处
-  tail-risk-monitor        hub 200 行   spoke 引用 12 处
-  huashu-report            hub 179 行   spoke 引用 15 处
-  sunzi-36ji               hub  65 行   spoke 引用  6 处
-  earner                   hub 132 行   spoke 引用  6 处
-  guizang-page-skill       hub 208 行   spoke 引用  5 处
-  us-options-agent         hub 130 行   spoke 引用 10 处
-  restaurant-risk-radar    hub 152 行   spoke 引用 12 处
-  merlin                   hub 181 行   spoke 引用  1 处
-  viral-content-agent      hub 141 行   spoke 引用  7 处
-  tiandao                  hub 128 行   spoke 引用  6 处
+  pptagent                 hub  57 行   spoke 引用  0 处
   critic                   hub 140 行   spoke 引用  2 处
+  guizang-page-skill       hub 208 行   spoke 引用  5 处
+  burry                    hub 183 行   spoke 引用  8 处
+  us-options-agent         hub 130 行   spoke 引用 10 处
   long-running-agent-sop   hub 109 行   spoke 引用  3 处
   coo                      hub 104 行   spoke 引用 11 处
-  restaurant-research-skill hub 187 行   spoke 引用 16 处
-  buffett-analyst          hub 161 行   spoke 引用 10 处
   guizang-ppt-skill        hub 193 行   spoke 引用 22 处
-  kami                     hub 210 行   spoke 引用 32 处
-  pptagent                 hub  57 行   spoke 引用  0 处
-  michael-polanyi-perspective hub 184 行   spoke 引用 16 处
   sleeper                  hub 164 行   spoke 引用  5 处
+  huashu-report            hub 179 行   spoke 引用 15 处
+  tiandao                  hub 128 行   spoke 引用  6 处
+  kami                     hub 210 行   spoke 引用 32 处
+  merlin                   hub 181 行   spoke 引用  1 处
   expansion-health-tracker hub 140 行   spoke 引用 11 处
+  tail-risk-monitor        hub 200 行   spoke 引用 12 处
+  viral-content-agent      hub 141 行   spoke 引用  7 处
+  buffett-analyst          hub 161 行   spoke 引用 10 处
+  sunzi-36ji               hub  65 行   spoke 引用  6 处
   guizang-social-card-skill hub 338 行   spoke 引用 30 处
+  humanizer-zh             hub 408 行   spoke 引用  0 处
+  restaurant-risk-radar    hub 152 行   spoke 引用 12 处
+  michael-polanyi-perspective hub 184 行   spoke 引用 16 处
+  restaurant-research-skill hub 187 行   spoke 引用 16 处
+  earner                   hub 132 行   spoke 引用  6 处
   合计 224 处 spoke 引用，0 处失效
 
 [C2] 孤儿规则检测：规则存在，但有没有承载物
@@ -90,7 +90,7 @@
   pipeline-earnings.md       ✅ 2 个 skill
   pipeline-options.md        ✅ 2 个 skill
   pipeline-research.md       ✅ 4 个 skill
-  期权基本面名单：上次复核 2026-11-05（40 天前）
+  期权基本面名单：上次复核 2026-11-05（44 天前）
   运行记录：13 份｜超过 2 天未完成 2 份
 
 [C11] 反馈台账 memory/state/feedback.jsonl
@@ -109,11 +109,14 @@
 [C15] 宏观日历 memory/state/macro_calendar.json
   CPI 未来 45 天：['2027-01-13']
   NFP 未来 45 天：['2027-01-08']
-  PPI 未来 45 天：['2026-12-15', '2027-01-14']
+  PPI 未来 45 天：['2027-01-14']
   FOMC 未来 8 次｜来源 2026-12-10T15:29:15+00:00｜错误 None
 
 [C16] 天道决策卡 memory/state/tiandao/cards/
   共 1 张
+
+[C17] 工作流写回 scripts/commit_back.sh
+  ✅ 没有内联 git commit / pull / push
 
 ==========================================================================
 发现 11 项：
@@ -122,16 +125,13 @@
         3 条预测已到验证时点但仍标「待验」：2026-11-13 XLE 收盘不低于 63（11/13 收盘；z 1.33；2026-11-20 UBER 收盘不低于 62（11/20 收盘；z 1.2；2026-11-13 AMD 收盘不低于 442.5（11/13 收盘；用户自
 
   [P2] memory/state/options-screen.json
-        基本面反向名单 40 天未复核——用 buffett-analyst / burry 复核后更新 reviewed
+        基本面反向名单 44 天未复核——用 buffett-analyst / burry 复核后更新 reviewed
 
   [P2] memory/state/runs
-        运行记录烂尾：2026-11-12_options_daily.md（未写状态，33 天） — 续跑或标「放弃」
+        运行记录烂尾：2026-11-12_options_daily.md（未写状态，37 天） — 续跑或标「放弃」
 
   [P2] memory/state/runs
-        运行记录烂尾：2026-11-18_options_intraday_1052ET.md（未写状态，27 天） — 续跑或标「放弃」
-
-  [P3] humanizer-zh/SKILL.md
-        hub 408 行，超 CLAUDE.md 的 200 行目标 208 行
+        运行记录烂尾：2026-11-18_options_intraday_1052ET.md（未写状态，31 天） — 续跑或标「放弃」
 
   [P3] guizang-page-skill/SKILL.md
         hub 208 行，超 CLAUDE.md 的 200 行目标 8 行
@@ -141,6 +141,9 @@
 
   [P3] guizang-social-card-skill/SKILL.md
         hub 338 行，超 CLAUDE.md 的 200 行目标 138 行
+
+  [P3] humanizer-zh/SKILL.md
+        hub 408 行，超 CLAUDE.md 的 200 行目标 208 行
 
   [P3] FB-20261107-B04
         未关闭：burry_screener 债务标签只认 LongTermDebtNoncurrent / LongTermDebt；｜debt_lt / debt_st 追加 LongTermDebtAndCapitalLeaseOb
@@ -155,72 +158,71 @@
 
 ## 规则回放
 ```
-规则回放 · 103 个交易日 · 2026-08-03 至 2026-12-15
+规则回放 · 107 个交易日 · 2026-08-03 至 2026-12-19
 ==============================================================================
 
 [1] 各指标在三档中的停留比例（死条款 / 恒触发条款检测）
-  term_structure   绿  73.8%   黄  14.6%   红  11.7%   观测 0.77–1.18  首档阈值 0.95  距极值 -19.3%
-                   └ 近 20 日非绿档占比 75%（常驻线 80%）
-  skew             绿  15.5%   黄  53.4%   红  31.1%   观测 126.41–168.59  首档阈值 140  距极值 -17.0%
-                   └ 近 20 日非绿档占比 75%（常驻线 80%）
-  vvix             绿  66.0%   黄  28.2%   红   5.8%   观测 82.59–141.93  首档阈值 100  距极值 -29.5%
+  term_structure   绿  73.8%   黄  15.0%   红  11.2%   观测 0.77–1.18  首档阈值 0.95  距极值 -19.3%
+                   └ 近 20 日非绿档占比 60%（常驻线 80%）
+  skew             绿  16.8%   黄  53.3%   红  29.9%   观测 126.41–168.59  首档阈值 140  距极值 -17.0%
                    └ 近 20 日非绿档占比 85%（常驻线 80%）  → 判为常驻项，应剔除出共振计数
-  vix              绿  73.8%   黄  15.5%   红  10.7%   观测 14.21–37.70  首档阈值 20  距极值 -46.9%
-                   └ 近 20 日非绿档占比 90%（常驻线 80%）  → 判为常驻项，应剔除出共振计数
+  vvix             绿  67.3%   黄  27.1%   红   5.6%   观测 82.59–141.93  首档阈值 100  距极值 -29.5%
+                   └ 近 20 日非绿档占比 65%（常驻线 80%）
+  vix              绿  72.9%   黄  16.8%   红  10.3%   观测 14.21–37.70  首档阈值 20  距极值 -46.9%
+                   └ 近 20 日非绿档占比 80%（常驻线 80%）
 
 [2] 灯色分布
-  绿灯   64 天   62.1%
-  黄灯   11 天   10.7%
-  红灯   28 天   27.2%
+  绿灯   67 天   62.6%
+  黄灯   12 天   11.2%
+  红灯   28 天   26.2%
 
 [3] 非绿档由谁贡献（共振规则的真实基础）
-  term_structure    27/103 天贡献非绿档  ( 26.2%)
-  skew              87/103 天贡献非绿档  ( 84.5%)
-  vvix              35/103 天贡献非绿档  ( 34.0%)
-  vix               27/103 天贡献非绿档  ( 26.2%)
+  term_structure    28/107 天贡献非绿档  ( 26.2%)
+  skew              89/107 天贡献非绿档  ( 83.2%)
+  vvix              35/107 天贡献非绿档  ( 32.7%)
+  vix               29/107 天贡献非绿档  ( 27.1%)
 
   非绿档组合分布：
-    skew                                54 天   52.4%
-    skew + term_structure + vix + vvix  20 天   19.4%
-    （全绿）                                11 天   10.7%
-    skew + vvix                          8 天    7.8%
-    term_structure + vix + vvix          4 天    3.9%
+    skew                                56 天   52.3%
+    skew + term_structure + vix + vvix  20 天   18.7%
+    （全绿）                                11 天   10.3%
+    skew + vvix                          8 天    7.5%
+    term_structure + vix + vvix          4 天    3.7%
     skew + term_structure                2 天    1.9%
-    skew + term_structure + vvix         1 天    1.0%
-    skew + vix                           1 天    1.0%
-    skew + vix + vvix                    1 天    1.0%
-    vix + vvix                           1 天    1.0%
+    skew + term_structure + vvix         1 天    0.9%
+    skew + vix                           1 天    0.9%
+    skew + vix + vvix                    1 天    0.9%
+    vix + vvix                           1 天    0.9%
+    term_structure + vix                 1 天    0.9%
+    vix                                  1 天    0.9%
 
 [4] 加速度条款触发率（1.1o 的门槛校准检查）
-  任一触发：17/103 天  (16.5%)
+  任一触发：17/107 天  (15.9%)
     term_structure   1d >10%    2 天    1.9%
     term_structure   3d >20%    0 天    0.0%
     skew             1d >10%    0 天    0.0%
     skew             3d >20%    0 天    0.0%
-    vvix             1d >10%    8 天    7.8%
-    vvix             3d >20%    3 天    2.9%
-    vix              1d >10%   11 天   10.7%
-    vix              3d >20%   12 天   11.7%
+    vvix             1d >10%    8 天    7.5%
+    vvix             3d >20%    3 天    2.8%
+    vix              1d >10%   11 天   10.3%
+    vix              3d >20%   12 天   11.2%
 
   各指标平均单日绝对变动（门槛是否该共用的依据）：
-    term_structure   2.99%   (10% 门槛 = 其常态的 3.3 倍)
-    skew             1.58%   (10% 门槛 = 其常态的 6.3 倍)
-    vvix             4.69%   (10% 门槛 = 其常态的 2.1 倍)
-    vix              6.56%   (10% 门槛 = 其常态的 1.5 倍)
+    term_structure   3.00%   (10% 门槛 = 其常态的 3.3 倍)
+    skew             1.65%   (10% 门槛 = 其常态的 6.1 倍)
+    vvix             4.68%   (10% 门槛 = 其常态的 2.1 倍)
+    vix              6.60%   (10% 门槛 = 其常态的 1.5 倍)
 
 [5] 期限溢价开窗率（VIX3M/VIX ≥ 1.20）
-  开窗 22/103 天  (21.4%)   区间 0.849 – 1.295
+  开窗 22/107 天  (20.6%)   区间 0.849 – 1.295
 
 [6] 阈值漂移检查（本脚本 vs SKILL.md）
   未发现漂移
 
 ==============================================================================
-发现 2 项，按严重度排列：
+发现 1 项，按严重度排列：
 
-  1. [常驻项] vvix
-     近 20 个交易日 85% 处于非绿档（全期 34%）— 它是常态水平不是异常信号，在共振计数里构成常驻 +1，使「≥2 项共振」退化为「≥1 项」。按 SKILL.md「常驻项剔除」应降为观察项
-
-  2. [常驻项] vix
-     近 20 个交易日 90% 处于非绿档（全期 26%）— 它是常态水平不是异常信号，在共振计数里构成常驻 +1，使「≥2 项共振」退化为「≥1 项」。按 SKILL.md「常驻项剔除」应降为观察项
+  1. [常驻项] skew
+     近 20 个交易日 85% 处于非绿档（全期 83%）— 它是常态水平不是异常信号，在共振计数里构成常驻 +1，使「≥2 项共振」退化为「≥1 项」。按 SKILL.md「常驻项剔除」应降为观察项
 
 ```
