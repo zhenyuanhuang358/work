@@ -33,10 +33,47 @@ FAILURE_STAGES = {
     "FAILED_VERIFY",
 }
 RUN_ID_RE = re.compile(r"^[A-Za-z0-9._-]{1,80}$")
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ABSOLUTE_PATH_MESSAGE = "verification receipt stores a local absolute path. Use receipt_path()."
+_DRIVE = re.compile(r"^[A-Za-z]:[\\/]")
 
 
 def utc_now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def _basename(path: str) -> str:
+    return os.path.basename(path.replace("\\", "/"))
+
+
+def is_local_absolute(value: str) -> bool:
+    return os.path.isabs(value) or value.startswith("\\\\") or _DRIVE.match(value) is not None
+
+
+def receipt_path(path: str, root: str | None = None) -> str:
+    """Store a repo-relative path, or only the file name when the file is outside the repo."""
+    text = os.fspath(path)
+    if text.startswith("\\\\") or _DRIVE.match(text):
+        return _basename(text)
+    root = os.path.abspath(root or REPO)
+    absolute = os.path.abspath(text)
+    relative = os.path.relpath(absolute, root)
+    if relative.startswith("..") or os.path.isabs(relative):
+        return _basename(absolute)
+    return relative.replace("\\", "/")
+
+
+def absolute_path_fields(value, where: str = "receipt") -> list[str]:
+    found = []
+    if isinstance(value, dict):
+        for key, item in value.items():
+            found.extend(absolute_path_fields(item, f"{where}.{key}"))
+    elif isinstance(value, list):
+        for index, item in enumerate(value):
+            found.extend(absolute_path_fields(item, f"{where}[{index}]"))
+    elif isinstance(value, str) and is_local_absolute(value):
+        found.append(where)
+    return found
 
 
 def read_json(path: str, default=None):
