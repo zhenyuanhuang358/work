@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:25:46.703308Z",
+  "generated_at": "2026-12-19T18:02:49.857831Z",
   "years": [
     2019,
     2020,
@@ -11,12 +11,12 @@
   ],
   "min_revenue": 1000000000,
   "universe_size": 8605,
-  "screened": 788,
+  "screened": 787,
   "distribution": {
     "赛道外": 247,
     "灰": 407,
     "红": 87,
-    "黄": 37,
+    "黄": 36,
     "绿": 10
   },
   "green": [
@@ -727,7 +727,7 @@
       "sic": "5140",
       "sic_desc": "Wholesale-Groceries & Related Products",
       "t1b": "同业样本不足",
-      "peer_n": 5
+      "peer_n": 4
     },
     {
       "window": "2019-2025",
@@ -851,7 +851,7 @@
       "sic": "5141",
       "sic_desc": "Wholesale-Groceries, General Line",
       "t1b": "同业样本不足",
-      "peer_n": 5
+      "peer_n": 4
     },
     {
       "window": "2019-2025",
@@ -1282,43 +1282,6 @@
       "sic_desc": "Aircraft Engines & Engine Parts",
       "t1b": "同业样本不足",
       "peer_n": 4
-    },
-    {
-      "window": "2021-2025",
-      "years": 4,
-      "revenue_latest": 84553000000,
-      "revenue_cagr": 0.13307192625194864,
-      "gm_trend": 0.0025604747077284107,
-      "gm_latest": 0.18496091209064136,
-      "opm_trend": 0.008392781450312269,
-      "opm_latest": 0.03660426004990953,
-      "sga_trend": null,
-      "sga_latest": null,
-      "gm_series": [
-        0.1824,
-        0.1795,
-        0.1828,
-        0.184,
-        0.185
-      ],
-      "opm_series": [
-        0.0282,
-        0.0342,
-        0.0398,
-        0.038,
-        0.0366
-      ],
-      "notes": [
-        "基期异常已丢弃 1 年（COVID 谷底类），窗口改为 2021-2025"
-      ],
-      "cik": "0000096021",
-      "ticker": "SYY",
-      "name": "Sysco Corporation",
-      "flag": "黄",
-      "sic": "5140",
-      "sic_desc": "Wholesale-Groceries & Related Products",
-      "t1b": "同业样本不足",
-      "peer_n": 5
     },
     {
       "window": "2021-2025",
@@ -4708,13 +4671,13 @@
       "flag": "灰",
       "sic": "5160",
       "sic_desc": "Wholesale-Chemicals & Allied Products",
-      "peer_n": 18,
-      "peer_gm_median": 0.1664,
-      "gm_vs_peer": 0.1346,
+      "peer_n": 17,
+      "peer_gm_median": 0.1638,
+      "gm_vs_peer": 0.1372,
       "peer_sga_median": 0.0859,
       "sga_vs_peer": 0.1027,
       "sga_pctile": 0.21,
-      "gm_pctile": 0.22,
+      "gm_pctile": 0.24,
       "sga_gap_to_best": 0.181,
       "t1b": "✗无成本优势"
     },
@@ -7471,13 +7434,13 @@
       "flag": "灰",
       "sic": "5172",
       "sic_desc": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)",
-      "peer_n": 18,
-      "peer_gm_median": 0.1716,
-      "gm_vs_peer": -0.0616,
+      "peer_n": 17,
+      "peer_gm_median": 0.169,
+      "gm_vs_peer": -0.059,
       "peer_sga_median": 0.1092,
       "sga_vs_peer": -0.1016,
       "sga_pctile": 1.0,
-      "gm_pctile": 0.78,
+      "gm_pctile": 0.76,
       "sga_gap_to_best": 0.0,
       "t1b": "✓成本优势"
     },
@@ -7937,13 +7900,13 @@
       "flag": "灰",
       "sic": "5190",
       "sic_desc": "Wholesale-Miscellaneous Nondurable Goods",
-      "peer_n": 18,
-      "peer_gm_median": 0.1664,
-      "gm_vs_peer": 0.1523,
+      "peer_n": 17,
+      "peer_gm_median": 0.1638,
+      "gm_vs_peer": 0.1549,
       "peer_sga_median": 0.0859,
       "sga_vs_peer": 0.1529,
       "sga_pctile": 0.07,
-      "gm_pctile": 0.17,
+      "gm_pctile": 0.18,
       "sga_gap_to_best": 0.2312,
       "t1b": "✗无成本优势"
     },
@@ -8161,7 +8124,7 @@
       "sic": "5141",
       "sic_desc": "Wholesale-Groceries, General Line",
       "t1b": "同业样本不足",
-      "peer_n": 5
+      "peer_n": 4
     },
     {
       "window": "2019-2025",
@@ -11679,7 +11642,7 @@
       "sic": "5140",
       "sic_desc": "Wholesale-Groceries & Related Products",
       "t1b": "同业样本不足",
-      "peer_n": 5
+      "peer_n": 4
     },
     {
       "window": "2020-2025",
@@ -15078,13 +15041,13 @@
       "flag": "灰",
       "sic": "5171",
       "sic_desc": "Wholesale-Petroleum Bulk Stations & Terminals",
-      "peer_n": 18,
-      "peer_gm_median": 0.1716,
-      "gm_vs_peer": -0.0497,
+      "peer_n": 17,
+      "peer_gm_median": 0.169,
+      "gm_vs_peer": -0.0471,
       "peer_sga_median": 0.1092,
       "sga_vs_peer": -0.0741,
       "sga_pctile": 0.71,
-      "gm_pctile": 0.72,
+      "gm_pctile": 0.71,
       "sga_gap_to_best": 0.0274,
       "t1b": "✗无成本优势"
     },
@@ -16143,7 +16106,7 @@
       "sic": "5140",
       "sic_desc": "Wholesale-Groceries & Related Products",
       "t1b": "同业样本不足",
-      "peer_n": 5
+      "peer_n": 4
     },
     {
       "window": "2020-2025",
@@ -16774,13 +16737,13 @@
       "flag": "灰",
       "sic": "5160",
       "sic_desc": "Wholesale-Chemicals & Allied Products",
-      "peer_n": 18,
-      "peer_gm_median": 0.1664,
-      "gm_vs_peer": 0.0597,
+      "peer_n": 17,
+      "peer_gm_median": 0.1638,
+      "gm_vs_peer": 0.0623,
       "peer_sga_median": 0.0859,
       "sga_vs_peer": 0.0283,
       "sga_pctile": 0.43,
-      "gm_pctile": 0.33,
+      "gm_pctile": 0.35,
       "sga_gap_to_best": 0.1066,
       "t1b": "✗无成本优势"
     },
@@ -30372,43 +30335,6 @@
       "t1b": "✗无成本优势"
     },
     {
-      "window": "2021-2025",
-      "years": 4,
-      "revenue_latest": 84553000000,
-      "revenue_cagr": 0.13307192625194864,
-      "gm_trend": 0.0025604747077284107,
-      "gm_latest": 0.18496091209064136,
-      "opm_trend": 0.008392781450312269,
-      "opm_latest": 0.03660426004990953,
-      "sga_trend": null,
-      "sga_latest": null,
-      "gm_series": [
-        0.1824,
-        0.1795,
-        0.1828,
-        0.184,
-        0.185
-      ],
-      "opm_series": [
-        0.0282,
-        0.0342,
-        0.0398,
-        0.038,
-        0.0366
-      ],
-      "notes": [
-        "基期异常已丢弃 1 年（COVID 谷底类），窗口改为 2021-2025"
-      ],
-      "cik": "0000096021",
-      "ticker": "SYY",
-      "name": "Sysco Corporation",
-      "flag": "黄",
-      "sic": "5140",
-      "sic_desc": "Wholesale-Groceries & Related Products",
-      "t1b": "同业样本不足",
-      "peer_n": 5
-    },
-    {
       "window": "2019-2025",
       "years": 6,
       "revenue_latest": 3008908000,
@@ -32456,7 +32382,7 @@
       "sic": "5141",
       "sic_desc": "Wholesale-Groceries, General Line",
       "t1b": "同业样本不足",
-      "peer_n": 5
+      "peer_n": 4
     },
     {
       "window": "2019-2025",
@@ -32702,7 +32628,7 @@
       "sic": "5140",
       "sic_desc": "Wholesale-Groceries & Related Products",
       "t1b": "同业样本不足",
-      "peer_n": 5
+      "peer_n": 4
     },
     {
       "window": "2020-2025",
