@@ -8,13 +8,15 @@
 import json
 import os
 import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 
 sys.path.insert(0, os.path.dirname(__file__))
 from fetch_options import from_cboe, now  # noqa: E402
 
 
 def main():
-    req = json.load(open("chain_request.json"))
+    req = load_json("chain_request.json")
     os.makedirs("chains", exist_ok=True)
     exp = set(req["expiries"])
     for t in req["tickers"]:

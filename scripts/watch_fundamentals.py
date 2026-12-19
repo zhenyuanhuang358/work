@@ -13,6 +13,8 @@
 import json
 import os
 import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import burry_screener as bs  # noqa: E402
@@ -25,8 +27,8 @@ TAX = 0.21
 
 
 def main():
-    watch = json.load(open("options_watch.json"))["tickers"]
-    prices = json.load(open("stock_prices.json"))["prices"]
+    watch = load_json("options_watch.json")["tickers"]
+    prices = load_json("stock_prices.json")["prices"]
     uni = bs.build_universe()
     tickers = bs.fetch_ticker_map()
     finvals = bs.fetch_financial_values()

@@ -18,6 +18,7 @@
     python3 tools/self_check.py --quiet    # 只输出问题
 """
 import os, sys, re, json, subprocess
+from json_load import load_json
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUIET = "--quiet" in sys.argv
@@ -383,7 +384,7 @@ def check_coo_pipelines():
     # 期权基本面反向名单的复核时效（position-discipline 第 17 条，2026-11-05）
     scr = os.path.join(REPO, "memory/state/options-screen.json")
     if os.path.exists(scr):
-        rv = json.load(open(scr, encoding="utf-8")).get("reviewed", "1970-01-01")
+        rv = load_json(scr).get("reviewed", "1970-01-01")
         age = (datetime.date.today() - datetime.date.fromisoformat(rv)).days
         say(f"  期权基本面名单：上次复核 {rv}（{age} 天前）")
         if age > 35:
@@ -453,7 +454,7 @@ def check_scan_reports():
         n += 1
         jp = os.path.join(d, fn[:-3] + ".json")
         txt = open(os.path.join(d, fn), encoding="utf-8").read()
-        v = json.load(open(jp, encoding="utf-8")).get("verification") if os.path.exists(jp) else None
+        v = load_json(jp).get("verification") if os.path.exists(jp) else None
         if not v:
             flag("P1", f"scans/{fn}", "报告没跑过 verify_scan——python3 tools/scan.py verify <报告>")
         elif v.get("report_sha256") != hashlib.sha256(txt.encode()).hexdigest():
@@ -498,7 +499,7 @@ def check_screens():
         p = os.path.join(REPO, f)
         if not os.path.exists(p):
             continue
-        rs = fn(json.load(open(p, encoding="utf-8")))
+        rs = fn(load_json(p))
         bad = [c for c in rs if not c["pass"] and c["level"] == "FAIL"]
         say(f"  {name}：{len(rs)} 项，FAIL {len(bad)}")
         for c in bad:
@@ -513,7 +514,7 @@ def check_macro_calendar():
     if not os.path.exists(p):
         flag("P1", "macro_calendar.json", "统一宏观日历不存在——option_quote 的利率敏感拦截与 scan 事件闸门会失效")
         return
-    cal = json.load(open(p, encoding="utf-8"))
+    cal = load_json(p)
     today = dt.date.today()
     horizon = (today + dt.timedelta(days=45)).isoformat()
     for name in ("CPI", "NFP", "PPI"):

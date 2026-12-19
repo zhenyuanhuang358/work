@@ -6,7 +6,10 @@
 两源都取不到的标的写 null，并在 errors 里注明——option_quote 会把「无财报数据」当成未核实，不当成「没有财报」。
 """
 import json
+import sys
 import os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 import time
 from datetime import date, datetime, timedelta, timezone
 
@@ -39,7 +42,7 @@ def from_yf(t, frm, to):
 
 
 def main():
-    w = json.load(open("options_watch.json"))
+    w = load_json("options_watch.json")
     frm = date.today().isoformat()
     to = (date.today() + timedelta(days=60)).isoformat()
     out = {"updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),

@@ -12,6 +12,7 @@
 """
 import copy
 import json
+from json_load import load_json
 import os
 import sys
 
@@ -232,7 +233,7 @@ table{{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}} th,td{{
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     od = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--out=")), os.path.join(REPO, "reports"))
-    inp, nar = (json.load(open(p, encoding="utf-8")) for p in args[:2])
+    inp, nar = (load_json(p) for p in args[:2])
     try:
         V, html = build(inp, nar)
     except ov.NoSource as e:

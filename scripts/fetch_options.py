@@ -10,6 +10,10 @@
 IV 一律由 tools/option_quote.py 从中间价反解，口径与「平台报价反解」一致（profile 1.1x）。
 """
 import json
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 import math
 import re
 import time
@@ -248,7 +252,7 @@ def atm_iv(res):
 
 
 def main():
-    w = json.load(open("options_watch.json"))
+    w = load_json("options_watch.json")
     # right：「P」「C」或「PC」（两侧都抓，2026-11-05 起卖 call 纳入策略）
     right, band = w.get("right", "P"), w.get("band", 0.2)
     # 到期日：dte = [最短, 最长] 天（2026-11-05 用户定新仓 20–45 天，每天自动滚动，不用手改日期）；

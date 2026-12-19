@@ -8,6 +8,8 @@ companyfacts 是 SEC 官方 XBRL（每个值带 accession 号与报送日期，�
 import json
 import os
 import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ses_screener as ss  # noqa: E402
@@ -81,7 +83,7 @@ def annual(facts, tags):
 
 
 def main():
-    req = json.load(open("financials_request.json"))
+    req = load_json("financials_request.json")
     os.makedirs("financials", exist_ok=True)
     for t in req["tickers"]:
         cik = ss.get_cik(t)

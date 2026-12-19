@@ -17,6 +17,7 @@ import argparse
 import hashlib
 import html as H
 import json
+from json_load import load_json
 import os
 import re
 import sys
@@ -121,7 +122,7 @@ def run(path, kind=None, pdf=None):
         vp = os.path.join(REPO, vm.group(1)) if vm else None
         chk("B1", "FAIL", "引用 owner_value 估值底稿（data-valuation）且文件存在", vp and os.path.exists(vp), vm.group(1) if vm else "无")
         if vp and os.path.exists(vp):
-            v = json.load(open(vp, encoding="utf-8"))
+            v = load_json(vp)
 
             def shown(x, pct=False):  # 完整数字匹配（11/07 测试抓到：子串匹配让「120.00」冒充「12」）；百分比必须带 %
                 forms = {f"{x:.2f}", f"{x:.1f}", f"{x:,.0f}", f"{round(x):d}"}

@@ -15,6 +15,7 @@
 """
 import argparse
 import json
+from json_load import load_json
 import os
 import sys
 
@@ -24,7 +25,7 @@ LEDGER = os.path.join(REPO, "memory/state/tiandao/ledger.json")
 
 
 def load(path, default):
-    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else default
+    return load_json(path) if os.path.exists(path) else default
 
 
 def lend(r, led, amount):

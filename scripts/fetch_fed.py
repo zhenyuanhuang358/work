@@ -11,6 +11,10 @@
 实测 0/60）——路透 / 彭博 / CNBC 的「Fed's X says …」就是当天讲了什么。标题只作标注原料，鹰鸽判断由扫描会话读标题后写明出处。
 """
 import json
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+from json_load import load_json
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -67,7 +71,7 @@ def main():
     names = {s["speaker"] for s in out["schedule"]} | {b["title"].split(",")[0] for b in out["board"]}
     names |= {"Powell", "Jefferson", "Barr", "Bowman", "Cook", "Waller", "Miran"}  # 理事会常驻成员，日程不全时兜底
     try:
-        news = json.load(open("news.json"))
+        news = load_json("news.json")
         items = news.get("market", []) + [x for v in news.get("tickers", {}).values() for x in v]
         seen = set()
         for x in items:
