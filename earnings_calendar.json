@@ -1,18 +1,13 @@
 {
- "updated_at": "2026-12-10T15:29:15+00:00",
+ "updated_at": "2026-12-22T15:54:25+00:00",
  "window": [
-  "2026-12-10",
-  "2027-02-08"
+  "2026-12-22",
+  "2027-02-20"
  ],
  "tickers": {
   "INTC": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-20",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "TLT": {
@@ -27,12 +22,7 @@
   },
   "DAL": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-11",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "HYG": {
@@ -67,22 +57,12 @@
   },
   "UAL": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-18",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "SOFI": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-28",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "HOOD": {
@@ -132,17 +112,17 @@
   },
   "WMT": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-18",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "AAL": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-25",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "PFE": {
@@ -157,7 +137,12 @@
   },
   "RIVN": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-10",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "XLP": {
@@ -167,7 +152,12 @@
   },
   "OXY": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-15",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "FXI": {
@@ -182,12 +172,7 @@
   },
   "BAC": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-15",
-     "hour": "bmo"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "CLF": {
@@ -222,7 +207,12 @@
   },
   "KHC": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-09",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "CVS": {
@@ -277,37 +267,27 @@
   },
   "WFC": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-14",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "C": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-14",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "DKNG": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-10",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "VZ": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-28",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "PYPL": {
@@ -322,22 +302,12 @@
   },
   "GM": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-27",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "T": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-27",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "KO": {
@@ -354,7 +324,7 @@
    "source": "finnhub",
    "earnings": [
     {
-     "date": "2027-01-27",
+     "date": "2027-01-28",
      "hour": "amc"
     }
    ],
@@ -364,7 +334,7 @@
    "source": "finnhub",
    "earnings": [
     {
-     "date": "2027-02-01",
+     "date": "2027-02-10",
      "hour": "amc"
     }
    ],
@@ -382,12 +352,7 @@
   },
   "UPS": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-26",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "PDD": {
@@ -402,27 +367,22 @@
   },
   "SLB": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-21",
-     "hour": "amc"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "SCHW": {
    "source": "finnhub",
-   "earnings": [
-    {
-     "date": "2027-01-19",
-     "hour": "bmo"
-    }
-   ],
+   "earnings": [],
    "errors": []
   },
   "DVN": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-15",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   },
   "NCLH": {
@@ -442,7 +402,12 @@
   },
   "NEM": {
    "source": "finnhub",
-   "earnings": [],
+   "earnings": [
+    {
+     "date": "2027-02-17",
+     "hour": "amc"
+    }
+   ],
    "errors": []
   }
  }

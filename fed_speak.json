@@ -1,99 +1,47 @@
 {
- "updated_at": "2026-12-10T15:30:52+00:00",
- "schedule": [
-  {
-   "time": "2026-12-08T09:30:00-05:00",
-   "speaker": "Bessent",
-   "title": "Treasury Sec Bessent Speaks"
-  },
-  {
-   "time": "2026-12-11T09:40:00-05:00",
-   "speaker": "Barkin",
-   "title": "FOMC Member Barkin Speaks"
-  },
-  {
-   "time": "2026-12-11T09:40:00-05:00",
-   "speaker": "Goolsbee",
-   "title": "FOMC Member Goolsbee Speaks"
-  },
-  {
-   "time": "2026-12-11T14:00:00-05:00",
-   "speaker": "Waller",
-   "title": "FOMC Member Waller Speaks"
-  },
-  {
-   "time": "2026-12-11T14:15:00-05:00",
-   "speaker": "Cook",
-   "title": "FOMC Member Cook Speaks"
-  }
- ],
+ "updated_at": "2026-12-22T15:55:40+00:00",
+ "schedule": [],
  "usd_high": [
   {
-   "time": "2026-12-09T14:00:00-05:00",
-   "title": "Federal Funds Rate",
-   "forecast": "4.25%",
-   "previous": "4.00%"
-  },
-  {
-   "time": "2026-12-09T14:00:00-05:00",
-   "title": "FOMC Economic Projections",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "time": "2026-12-09T14:00:00-05:00",
-   "title": "FOMC Statement",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "time": "2026-12-09T14:30:00-05:00",
-   "title": "FOMC Press Conference",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "time": "2026-12-10T08:30:00-05:00",
-   "title": "Core CPI m/m",
+   "time": "2026-12-23T08:30:00-05:00",
+   "title": "Core PCE Price Index m/m",
    "forecast": "0.2%",
    "previous": "0.3%"
   },
   {
-   "time": "2026-12-10T08:30:00-05:00",
-   "title": "Core CPI y/y",
-   "forecast": "2.9%",
-   "previous": "2.6%"
-  },
-  {
-   "time": "2026-12-10T08:30:00-05:00",
-   "title": "CPI m/m",
-   "forecast": "-0.1%",
-   "previous": "0.4%"
-  },
-  {
-   "time": "2026-12-10T08:30:00-05:00",
-   "title": "CPI y/y",
-   "forecast": "3.7%",
-   "previous": "3.7%"
+   "time": "2026-12-23T08:30:00-05:00",
+   "title": "Final GDP q/q",
+   "forecast": "4.3%",
+   "previous": "4.3%"
   }
  ],
- "board": [],
- "headlines": [
+ "board": [
   {
-   "speaker": "Waller",
-   "time_utc": "2026-12-10T00:46+00:00",
-   "source": "Moomoo",
-   "headline": "Fed Hikes Rates by 25 bps: Waller Sets Hawkish Tone, BTC Rebounds to $50,000 - Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2pzRWlGNlV2VEhUbjlqTHRQWVVfQ0FiSlIxYk5XRDhWVGd4LTFqWlk0MmZXWlQ0ZGMxaVAzeGN5NnVRQzVzY0sxVDZOTVdNMU05bDVBUDRrZzJhUEtMRHM0R1BNZVNzRWNkMllpVDktS3dxNEdqSk5xX24zYTJyc2lPZVJ2Z242eVdHVHJJVi1vdXc4U2pUdERn?oc=5"
+   "time_utc": "2026-12-18T16:00+00:00",
+   "title": "Bowman, Opening Remarks",
+   "where": "Speech At the Policy Roundtable: A Discussion with Federal and State  Financial Regulators and Industry Leaders, Little Rock, Arkansas ",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm"
   },
   {
-   "speaker": "Cook",
-   "time_utc": "2026-12-09T11:00+00:00",
-   "source": "Bloomberg.com",
-   "headline": "Lisa Cook Should Defend Herself — and Fed Independence - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWVaSjJOTDRIM0JqVGtvakw2bnBYc1U4bFUzWlA4NUhUYnR0X3J1eTlrTVVIT1F6b3pucmJreTI2NjNJeTZnaExzOGczYVFiQlpCWU5FT2QwNFpmTURYcWZfcEZtZVlWSE1xV0VsM3JPN21OY2hZeVpxNEk0UXIzNmd2Vjh5c0lvOEEtNnM3dGdHanpSbERBS082Xy1leEhrQlF4Xzk0Zk9QMHFzbVE3d01RVjd2Zw?oc=5"
+   "time_utc": "2026-12-16T14:00+00:00",
+   "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+   "where": "Speech At &quot;Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies&quot; Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+  },
+  {
+   "time_utc": "2026-12-14T21:00+00:00",
+   "title": "Bowman, Supervision and Regulation",
+   "where": "Testimony Before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate, Washington, D.C.",
+   "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm"
+  },
+  {
+   "time_utc": "2026-12-15T12:00+00:00",
+   "title": "Bowman, Introductory Remarks",
+   "where": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm"
   }
  ],
+ "headlines": [],
  "errors": [],
- "trigger": "scan-2026-12-10-manual-cpi"
+ "trigger": "scan-2026-12-22-manual-live"
 }
